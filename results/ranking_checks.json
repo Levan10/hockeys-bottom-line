@@ -1,0 +1,27 @@
+{
+ "event_overrides": 14,
+ "played_games_checked": 401,
+ "teams_checked": 22,
+ "within_team_corr_price_vs_fill": 0.4463581598008617,
+ "p_value": 4.97103620185622e-21,
+ "fill_by_predicted_price_third": [
+  92.3,
+  94.6,
+  97.0
+ ],
+ "pct_under_90_full_by_third": [
+  30.1,
+  21.4,
+  6.1
+ ],
+ "team_price_vs_forbes_revenue_rank_corr": 0.42828320603037845,
+ "scenario": {
+  "flex": 0.25,
+  "capture": 0.5,
+  "top_n": 10,
+  "median_team_upside_usd": 542560.1414033002,
+  "league_upside_usd": 21269789.16406198,
+  "upside_pct_of_gate_value": 1.224842473532494,
+  "avg_top_n_share_of_gate_value_pct": 34.472232943355095
+ }
+}

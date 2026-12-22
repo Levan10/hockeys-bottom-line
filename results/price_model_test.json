@@ -1,0 +1,120 @@
+{
+ "n_games": 741,
+ "chosen": "Ridge + LightGBM",
+ "gain_vs_team_weekday": {
+  "cross_validation": {
+   "error_reduction_pct": 17.850478712933683,
+   "ci95": [
+    12.009016761902854,
+    24.02593504836225
+   ]
+  },
+  "leave_one_month_out": {
+   "error_reduction_pct": 6.849060379054267,
+   "ci95": [
+    0.9759372765309258,
+    13.241367807752447
+   ]
+  }
+ },
+ "cross_validation": {
+  "League average": {
+   "mae_usd": 29.858443587593467,
+   "median_abs_pct_err": 42.02421191856016,
+   "r2_log": -0.0018780290892275175,
+   "r2_within_team": -1.0251833681561608,
+   "rank_corr_within_team": -0.07889817657018597,
+   "top5_hit_rate": 0.1875
+  },
+  "Home team average": {
+   "mae_usd": 21.198521532018614,
+   "median_abs_pct_err": 31.130088357241846,
+   "r2_log": 0.45571562055116277,
+   "r2_within_team": -0.1002094474604085,
+   "rank_corr_within_team": -0.6600045322633936,
+   "top5_hit_rate": 0.018750000000000003
+  },
+  "Team + weekday": {
+   "mae_usd": 17.553971083804765,
+   "median_abs_pct_err": 21.905079028807208,
+   "r2_log": 0.6257755482782819,
+   "r2_within_team": 0.24354750420753535,
+   "rank_corr_within_team": 0.5100033142631298,
+   "top5_hit_rate": 0.40625
+  },
+  "Ridge regression": {
+   "mae_usd": 15.807072456635334,
+   "median_abs_pct_err": 18.97721022713781,
+   "r2_log": 0.7192725538027624,
+   "r2_within_team": 0.4325411492051333,
+   "rank_corr_within_team": 0.702447307020666,
+   "top5_hit_rate": 0.55
+  },
+  "LightGBM": {
+   "mae_usd": 14.839815621862007,
+   "median_abs_pct_err": 16.697140259471578,
+   "r2_log": 0.7471803897636444,
+   "r2_within_team": 0.4889536900416539,
+   "rank_corr_within_team": 0.7334823844470044,
+   "top5_hit_rate": 0.5625
+  },
+  "Ridge + LightGBM": {
+   "mae_usd": 14.848999008527429,
+   "median_abs_pct_err": 17.435655108901106,
+   "r2_log": 0.7430665470065585,
+   "r2_within_team": 0.4806380211788144,
+   "rank_corr_within_team": 0.730671253094561,
+   "top5_hit_rate": 0.55625
+  }
+ },
+ "leave_one_month_out": {
+  "League average": {
+   "mae_usd": 29.97516405401038,
+   "median_abs_pct_err": 42.0808313926649,
+   "r2_log": -0.008428972005362967,
+   "r2_within_team": -1.038425359949871,
+   "rank_corr_within_team": -0.19954519429321288,
+   "top5_hit_rate": 0.19375000000000003
+  },
+  "Home team average": {
+   "mae_usd": 21.38223068813025,
+   "median_abs_pct_err": 31.788458348884685,
+   "r2_log": 0.4472972183776498,
+   "r2_within_team": -0.11722629738948265,
+   "rank_corr_within_team": -0.36627262344169015,
+   "top5_hit_rate": 0.10625000000000001
+  },
+  "Team + weekday": {
+   "mae_usd": 18.168121592312147,
+   "median_abs_pct_err": 23.969114216382525,
+   "r2_log": 0.5921715026129306,
+   "r2_within_team": 0.17562071830317183,
+   "rank_corr_within_team": 0.47286658561124517,
+   "top5_hit_rate": 0.40625
+  },
+  "Ridge regression": {
+   "mae_usd": 18.274645883546096,
+   "median_abs_pct_err": 20.9397306194562,
+   "r2_log": 0.6313965639091291,
+   "r2_within_team": 0.2549097529416313,
+   "rank_corr_within_team": 0.6000750315466339,
+   "top5_hit_rate": 0.51875
+  },
+  "LightGBM": {
+   "mae_usd": 17.37373176318783,
+   "median_abs_pct_err": 20.588084588250076,
+   "r2_log": 0.6304490810845689,
+   "r2_within_team": 0.25299452334062134,
+   "rank_corr_within_team": 0.557669544469445,
+   "top5_hit_rate": 0.5625
+  },
+  "Ridge + LightGBM": {
+   "mae_usd": 17.208045697692786,
+   "median_abs_pct_err": 20.36731187392946,
+   "r2_log": 0.6487997955688172,
+   "r2_within_team": 0.2900884216877746,
+   "rank_corr_within_team": 0.5900368614264535,
+   "top5_hit_rate": 0.5125
+  }
+ }
+}

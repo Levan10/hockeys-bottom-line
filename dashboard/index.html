@@ -1,0 +1,259 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.tk{display:grid;gap:44px;max-width:1160px;margin:0 auto;font:400 16px/1.5 var(--font-anthropic-sans);color:var(--color-fg)}
+.tk h1,.tk h2,.tk h3,.tk p,.tk ul{margin:0}
+.tk h1{font:400 clamp(30px,5vw,46px)/1.08 var(--font-anthropic-serif);max-width:20ch;text-wrap:balance}
+.tk h2{font-size:22px;line-height:1.25;font-weight:600;text-wrap:balance}
+.tk h3{font-size:16px;font-weight:600}
+.tk .lede{font-size:18px;max-width:66ch;margin-top:14px}
+.tk .sub{color:var(--color-fg-muted);max-width:70ch;margin-top:6px}
+.tk .kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.tk .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:18px;min-width:0}
+.tk .big{font:400 34px/1.1 var(--font-anthropic-serif);display:block;margin-bottom:6px}
+.tk .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px;margin-top:18px}
+.tk .bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin-top:16px}
+.tk label{display:grid;gap:4px;font-size:14px;color:var(--color-fg-muted)}
+.tk select{min-height:44px;font-size:16px;min-width:210px}
+.tk input[type=range]{width:200px;min-height:32px;accent-color:var(--color-fg)}
+.tk .plot{position:relative;min-height:230px;margin-top:10px}
+.tk .plot svg{display:block;width:100%}
+.tk svg text{fill:var(--cds-text-secondary);font:13px var(--font-anthropic-sans)}
+.tk svg text.v{fill:var(--color-fg)}
+.tk .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.4;max-width:240px;white-space:pre-line;z-index:3}
+.tk .key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--color-fg-muted);margin-top:10px}
+.tk .key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.tk .scroll{overflow-x:auto;margin-top:10px}
+.tk table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.tk th{font-weight:500;color:var(--color-fg-muted);font-size:13px}
+.tk th,.tk td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.tk th.n,.tk td.n{text-align:right;white-space:nowrap}
+.tk ul{padding-left:20px;display:grid;gap:8px;margin-top:10px}
+.tk .note{font-size:14px;color:var(--color-fg-muted);margin-top:10px;max-width:75ch}
+@media print{.tk .bar{display:none}}
+</style>
+<div class="tk">
+<header>
+  <h1 id="top">Full buildings hide which NHL games are worth the most</h1>
+  <p class="lede">The business question: which home games are worth the most and least to each team, and what should the team do about it? Teams don't publish revenue by game, so this ranks games by <b>gate value</b>: estimated resale price times expected crowd.</p>
+  <p class="sub">Resale prices collected <span data-draw="pdate" data-source="summary" data-field="price_date" data-row="0">—</span>. Attendance covers ten seasons.</p>
+</header>
+
+<section class="kp" aria-label="Key findings">
+  <div class="card" id="k-sat" data-embeddable><span class="big" data-draw="ksat" data-source="drivers" data-field="pct" data-where="driver=Saturday (vs Mon-Thu)">—</span>Saturday price premium over Monday to Thursday, for the same matchup</div>
+  <div class="card" id="k-opp" data-embeddable><span class="big" data-draw="kopp" data-source="opponents" data-field="pct" data-row="0">—</span>price lift when <span data-draw="koppn" data-source="opponents" data-field="team_name" data-row="0">—</span> visit, the biggest draw in the league</div>
+  <div class="card" id="k-top" data-embeddable><span class="big" data-draw="ktop" data-source="topshare">—</span>of an average team's gate value comes from its 10 best home games, 24% of the schedule</div>
+  <div class="card" id="k-soft" data-embeddable><span class="big"><span data-draw="ksoftlo" data-source="played" data-field="soft_pct" data-row="0">—</span> vs <span data-draw="ksofthi" data-source="played" data-field="soft_pct" data-row="2">—</span></span>of played games were under 90% full: the model's lowest-rated third vs its highest</div>
+</section>
+
+<section id="team">
+  <h2>Best and worst home games for each team</h2>
+  <p class="sub">A demand index of 100 is the team's average home game. 150 means the game is worth half again as much.</p>
+  <div class="bar">
+    <label>Team<select class="dash-select" id="teamsel" data-draw="teamsel" data-source="games" aria-label="Team"></select></label>
+    <label>Games in the tables<select class="dash-select" id="whensel"><option value="all">Whole season</option><option value="next">Still to play</option></select></label>
+  </div>
+  <div class="card" id="season-chart" data-embeddable style="margin-top:16px">
+    <h3>Demand index by home game, in schedule order</h3>
+    <div class="plot dash-skeleton" data-draw="season" data-source="games"></div>
+    <div class="key"><span><i style="background:var(--color-ok)"></i>10 highest</span><span><i style="background:var(--cds-chart-muted)"></i>Middle</span><span><i style="background:var(--color-bad)"></i>10 lowest</span></div>
+  </div>
+  <div class="two">
+    <div class="card" id="best"><h3>Highest value</h3>
+      <div class="scroll"><table data-source="games" data-row-key="game_id"><thead><tr><th data-field="date">Date</th><th data-field="opponent">Visitor</th><th class="n" data-field="demand_index">Index</th><th class="n" data-field="pred_price">Est. price</th><th class="n" data-field="market_price">Listed now</th></tr></thead><tbody data-draw="bestrows"></tbody></table></div>
+      <ul><li>Raise single-game prices and hold back seats for late sale.</li><li>Sell hospitality, suites and sponsor activations here first.</li><li>Make these the anchor of multi-game packs.</li></ul></div>
+    <div class="card" id="worst"><h3>Lowest value</h3>
+      <div class="scroll"><table data-source="games" data-row-key="game_id"><thead><tr><th data-field="date">Date</th><th data-field="opponent">Visitor</th><th class="n" data-field="demand_index">Index</th><th class="n" data-field="pred_price">Est. price</th><th class="n" data-field="market_price">Listed now</th></tr></thead><tbody data-draw="worstrows"></tbody></table></div>
+      <ul><li>Bundle with a top game instead of cutting the public price.</li><li>Aim group sales, student nights and giveaways here.</li><li>Staff concessions to the expected crowd.</li></ul></div>
+  </div>
+  <p class="note">Est. price is for the cheapest resale seat, in US dollars. For games already played it is the model's prediction. For upcoming games it is the midpoint of the prediction and the cheapest Vivid Seats listing (Listed now). Where the listing is over twice the prediction, the listing is used alone, because the market knows about one-off events the schedule doesn't show, such as Alex Ovechkin's last scheduled home game or the last regular-season night at the Saddledome.</p>
+</section>
+
+<section id="upside">
+  <h2>What better pricing could be worth</h2>
+  <p class="sub">A what-if for the selected team's 10 best games, compared with charging its average price every night. The two sliders are assumptions, not data.</p>
+  <div class="card" style="margin-top:16px">
+    <div class="bar" style="margin-top:0">
+      <label for="flex"><span>Seats the team can still reprice: <b data-draw="flexv">—</b></span><input type="range" id="flex" min="5" max="60" step="5" value="25"></label>
+      <label for="capt"><span>Share of the price gap it captures: <b data-draw="captv">—</b></span><input type="range" id="capt" min="10" max="100" step="10" value="50"></label>
+    </div>
+    <p style="margin-top:16px"><span class="big" data-draw="upv" data-source="upside">—</span>per season for the <span data-draw="upteam" data-source="games">—</span></p>
+    <p class="note">Most teams already vary prices by game, so the real gain is smaller. As a sense check, a study of the 1996 baseball season put the gain from variable pricing at about 2.8% of ticket revenue (<a href="https://core.ac.uk/download/216977934.pdf">Rascher and others, 2007</a>).</p>
+  </div>
+</section>
+
+<section id="why">
+  <h2>What moves the price</h2>
+  <p class="sub">Effect on the cheapest resale seat, holding the home team, visitor, month and the other factors equal. Lines show 95% confidence intervals. An interval that crosses zero is not a clear effect.</p>
+  <div class="two">
+    <div class="card" id="effects" data-embeddable><h3>Schedule factors</h3><div class="plot dash-skeleton" data-draw="eff" data-source="drivers"></div></div>
+    <div class="card" id="visitors" data-embeddable><h3>Visiting team, against the average visitor</h3><div class="plot dash-skeleton" data-draw="opp" data-source="opponents"></div></div>
+  </div>
+</section>
+
+<section id="hidden">
+  <h2>Attendance alone misses it</h2>
+  <p class="sub"><span data-draw="fulln" data-source="fullteams">—</span> teams reported a full building at every home game since the start of last season. Their prices still move from night to night.</p>
+  <div class="card" id="spread" data-embeddable style="margin-top:16px"><h3>Cheapest resale seat: typical low game to typical high game, US$</h3>
+    <div class="plot dash-skeleton" data-draw="spread" data-source="spread"></div>
+    <div class="key"><span><i style="background:var(--color-fg)"></i>Always full</span><span><i style="background:var(--cds-chart-muted)"></i>Other teams</span><span>Line runs from the 10th to the 90th percentile. Dot is the median.</span></div>
+  </div>
+</section>
+
+<section id="model">
+  <h2>How well the model performed</h2>
+  <p class="sub">Every score is on games the model had not seen. The final model averages a ridge regression and gradient-boosted trees.</p>
+  <div class="two">
+    <div class="card"><h3>Price model, tested on <span data-draw="npriced" data-source="summary" data-field="priced_games" data-row="0">—</span> upcoming games</h3>
+      <div class="scroll"><table data-source="tests" data-row-key="model,test"><thead><tr><th data-field="model">Model</th><th class="n" data-field="median_abs_pct_err">Typical error</th><th class="n" data-field="rank_corr_within_team">Ranking match</th><th class="n" data-field="top5_hit_rate">Top 5 found</th></tr></thead><tbody data-draw="testrows"></tbody></table></div>
+      <p class="note">Ranking match is the rank correlation inside each team's schedule, where 1 is perfect. The final model cut error by <span data-draw="ec" data-source="summary" data-field="err_cut" data-row="0">—</span>% against the team and weekday rule (95% interval <span data-draw="el" data-source="summary" data-field="err_lo" data-row="0">—</span>% to <span data-draw="eh" data-source="summary" data-field="err_hi" data-row="0">—</span>%). With whole months held out, the gain shrank to <span data-draw="mc" data-source="summary" data-field="month_cut" data-row="0">—</span>% (<span data-draw="ml" data-source="summary" data-field="month_lo" data-row="0">—</span>% to <span data-draw="mh" data-source="summary" data-field="month_hi" data-row="0">—</span>%).</p></div>
+    <div class="card" id="played" data-embeddable><h3>Check on <span data-draw="nplayed" data-source="summary" data-field="checked_games" data-row="0">—</span> games already played</h3>
+      <p class="note">The price model never saw attendance. Games it rated higher still drew fuller buildings. Always-full teams are left out.</p>
+      <div class="plot dash-skeleton" style="min-height:150px" data-draw="thirds" data-source="played"></div>
+      <p class="note">A second model predicts how full the building will be. Trained on past seasons and tested on the next, it was off by <span data-draw="am" data-source="summary" data-field="att_mae" data-row="0">—</span> points of capacity, against <span data-draw="ab" data-source="summary" data-field="att_base" data-row="0">—</span> for using the team's own average.</p></div>
+  </div>
+</section>
+
+<section id="data">
+  <h2>Where the data came from, and how far to trust it</h2>
+  <div class="two">
+    <div class="card"><h3>Sources</h3><ul>
+      <li><b>Attendance:</b> ESPN game pages, 2016-17 to now, without 2020-21. Teams report tickets distributed, not people through the door.</li>
+      <li><b>Prices:</b> the cheapest Vivid Seats listing for each upcoming game, as shown by ESPN. Games with under 50 listings were dropped.</li>
+      <li><b>Schedule and team strength:</b> the NHL and the Frozen Forecast model.</li>
+      <li>Outdoor and neutral-site games are left out.</li></ul></div>
+    <div class="card"><h3>Limits</h3><ul>
+      <li>This is demand, not booked revenue. Season tickets are sold in advance at fixed prices, and team price lists are not public.</li>
+      <li>Game costs are assumed to be about the same every night, so ranking by value stands in for ranking by profit.</li>
+      <li>Prices are one day's snapshot. They move as games get closer.</li>
+      <li>Giveaways, promotions and TV income are not in the data.</li>
+      <li>Played games had no price collected, so theirs is a prediction.</li></ul></div>
+  </div>
+</section>
+</div>
+
+<script>
+const usd = (v) => '$' + d3.format(',.0f')(v), pct = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(Math.round(v)) + '%';
+const day = (s) => d3.utcFormat('%a, %b %-d')(new Date(s + 'T00:00:00Z'));
+const P = () => { const p = dash.params(); return {team: p.team || 'BOS', when: p.when || 'all', flex: +(p.flex || 25), capt: +(p.capt || 50)}; };
+const mine = (rows) => rows.filter((r) => r.home === P().team);
+
+dash.calc('topshare', {inputs: ['games'], title: 'Share of gate value from top 10 games', description: 'For each team, gate value of its 10 best home games divided by the total, then averaged across teams.',
+  fn: (games) => { const t = {}; for (const g of games) { const x = t[g.home] ??= {top: 0, all: 0}; x.all += +g.gate_value; if (+g.rank <= 10) x.top += +g.gate_value; }
+    const s = Object.values(t).map((x) => x.top / x.all * 100); return s.reduce((a, b) => a + b, 0) / s.length; }});
+dash.calc('fullteams', {inputs: ['spread'], title: 'Teams always full', description: 'Teams whose lowest game since the start of last season was still 100% of capacity.',
+  fn: (spread) => spread.filter((r) => +r.min_fill_pct >= 100).length});
+dash.calc('upside', {inputs: ['games'], title: 'Pricing what-if', description: 'Over the selected team\'s 10 best games: (estimated price minus the team average) x expected crowd x share of seats that can be repriced x share of the gap captured.',
+  fn: (games) => { const p = dash.params(), team = p.team || 'BOS', f = +(p.flex || 25) / 100, c = +(p.capt || 50) / 100;
+    return games.filter((g) => g.home === team && +g.rank <= 10).reduce((s, g) => s + Math.max(0, g.pred_price - g.avg_price) * g.exp_att * f * c, 0); }});
+
+const put = (name, id, f) => dash.draw(name, (el) => { const s = dash.data(id); el.textContent = s.status === 'ok' ? f(s.data) : '—'; });
+put('pdate', 'summary', (d) => d3.utcFormat('%B %-d, %Y')(new Date(d[0].price_date + 'T00:00:00Z')));
+put('ksat', 'drivers', (d) => pct(+d.find((r) => r.driver.startsWith('Saturday')).pct));
+put('kopp', 'opponents', (d) => pct(+d[0].pct)); put('koppn', 'opponents', (d) => 'the ' + d[0].team_name);
+put('ktop', 'topshare', (v) => Math.round(v) + '%');
+put('ksoftlo', 'played', (d) => Math.round(d[0].soft_pct) + '%'); put('ksofthi', 'played', (d) => Math.round(d[2].soft_pct) + '%');
+put('fulln', 'fullteams', (v) => ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine'][v] ?? String(v));
+for (const [n, k] of [['npriced', 'priced_games'], ['nplayed', 'checked_games'], ['ec', 'err_cut'], ['el', 'err_lo'], ['eh', 'err_hi'], ['mc', 'month_cut'], ['ml', 'month_lo'], ['mh', 'month_hi'], ['am', 'att_mae'], ['ab', 'att_base']]) put(n, 'summary', (d) => d[0][k]);
+put('upteam', 'games', (d) => mine(d)[0]?.team_name ?? '—');
+put('upv', 'upside', (v) => v >= 1e6 ? '$' + (v / 1e6).toFixed(1) + 'M' : usd(Math.round(v / 1e4) * 1e4));
+dash.draw('flexv', (el) => { el.textContent = P().flex + '%'; });
+dash.draw('captv', (el) => { el.textContent = P().capt + '%'; });
+
+dash.draw('teamsel', (sel) => {
+  const g = dash.data('games'); if (g.status !== 'ok') return;
+  const t = [...new Map(g.data.map((r) => [r.home, r.team_name]))].sort((a, b) => a[1].localeCompare(b[1]));
+  sel.replaceChildren(...t.map(([k, n]) => new Option(n, k))); sel.value = P().team; sel.onchange = () => dash.setParams({team: sel.value});
+});
+document.querySelectorAll('#whensel').forEach((s) => s.addEventListener('change', () => dash.setParams({when: s.value})));
+document.querySelectorAll('#flex').forEach((s) => s.addEventListener('input', () => dash.setParams({flex: +s.value})));
+document.querySelectorAll('#capt').forEach((s) => s.addEventListener('input', () => dash.setParams({capt: +s.value})));
+
+function table(el, asc) {
+  const g = dash.data('games'); if (g.status !== 'ok') { el.replaceChildren(); return; }
+  const rows = mine(g.data).filter((r) => P().when === 'all' || r.played !== 'True').sort((a, b) => asc ? b.rank - a.rank : a.rank - b.rank).slice(0, 5);
+  d3.select(el).selectAll('tr').data(rows).join('tr').attr('data-key', (r) => r.game_id).each(function (r) {
+    const c = [[day(r.date)], [r.opponent], [Math.round(r.demand_index), 'n'], [usd(+r.pred_price), 'n'], [r.market_price ? usd(+r.market_price) : '', 'n']];
+    d3.select(this).selectAll('td').data(c).join('td').attr('class', (x) => x[1] || null).text((x) => x[0]);
+  });
+}
+dash.draw('bestrows', (el) => table(el, false)); dash.draw('worstrows', (el) => table(el, true));
+dash.draw('testrows', (el) => {
+  const t = dash.data('tests'); if (t.status !== 'ok') { el.replaceChildren(); return; }
+  const rows = t.data.filter((r) => r.test === 'cross_validation' && !['League average', 'Home team average'].includes(r.model));
+  d3.select(el).selectAll('tr').data(rows).join('tr').attr('data-key', (r) => encodeURIComponent(r.model) + ',' + encodeURIComponent(r.test)).each(function (r) {
+    const c = [[r.model], [Math.round(r.median_abs_pct_err) + '%', 'n'], [(+r.rank_corr_within_team).toFixed(2), 'n'], [Math.round(r.top5_hit_rate * 100) + '%', 'n']];
+    d3.select(this).selectAll('td').data(c).join('td').attr('class', (x) => x[1] || null).style('font-weight', r.model === 'Ridge + LightGBM' ? 600 : null).text((x) => x[0]);
+  });
+});
+
+/* charts */
+function frame(el, id, h, label) {
+  const s = dash.data(id); if (s.status !== 'loading') el.classList.remove('dash-skeleton');
+  if (s.status !== 'ok') { el.textContent = s.status === 'error' ? 'This chart could not load.' : '—'; return null; }
+  const w = el.clientWidth; el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${w} ${h}`).attr('height', h).attr('role', 'img').attr('aria-label', label);
+  const tip = d3.select(el).append('div').attr('class', 'tip').attr('hidden', '');
+  const hover = (sel, text) => sel.on('pointerenter pointermove', (e, d) => { tip.attr('hidden', null).text(text(d));
+      const [x, y] = d3.pointer(e, el), b = tip.node(); tip.style('left', Math.max(0, Math.min(w - b.offsetWidth, x + 12)) + 'px').style('top', Math.max(0, y - b.offsetHeight - 10) + 'px'); })
+    .on('pointerleave', () => tip.attr('hidden', ''));
+  return {data: s.data, w, svg, hover};
+}
+const line = (s, x1, x2, y1, y2, c, sw = 1) => s.append('line').attr('x1', x1).attr('x2', x2).attr('y1', y1).attr('y2', y2).style('stroke', c).attr('stroke-width', sw);
+
+dash.draw('season', (el) => {
+  const H = 270, f = frame(el, 'games', H, 'Bars of demand index for each home game of the selected team in date order'); if (!f) return;
+  const rows = mine(f.data).sort((a, b) => a.date < b.date ? -1 : 1), n = rows.length, L = 34, B = 26;
+  const x = d3.scaleBand(rows.map((r) => r.game_id), [L, f.w]).padding(.22), y = d3.scaleLinear([0, Math.max(160, d3.max(rows, (r) => +r.demand_index))], [H - B, 12]).nice();
+  for (const t of y.ticks(4)) { line(f.svg, L, f.w, y(t), y(t), 'var(--cds-chart-grid)'); f.svg.append('text').attr('x', L - 6).attr('y', y(t) + 4).attr('text-anchor', 'end').text(t); }
+  f.svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (r) => x(r.game_id)).attr('width', x.bandwidth()).attr('y', (r) => y(r.demand_index)).attr('height', (r) => y(0) - y(r.demand_index)).attr('rx', Math.min(3, x.bandwidth() / 3))
+    .style('fill', (r) => +r.rank <= 10 ? 'var(--color-ok)' : +r.rank > n - 10 ? 'var(--color-bad)' : 'var(--cds-chart-muted)');
+  line(f.svg, L, f.w, y(100), y(100), 'var(--cds-chart-reference)', 1.5).attr('stroke-dasharray', '4 4');
+  let last = '', px = -99;
+  for (const r of rows) { const m = r.date.slice(0, 7), at = x(r.game_id); if (m !== last && at - px > 34) { f.svg.append('text').attr('x', at).attr('y', H - 6).text(d3.utcFormat('%b')(new Date(r.date + 'T00:00:00Z'))); px = at; } last = m; }
+  f.hover(f.svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (r) => x(r.game_id) - x.step() * .11).attr('width', x.step()).attr('y', 0).attr('height', H - B).attr('fill', 'transparent'),
+    (r) => `${day(r.date)} vs ${r.opponent}\nIndex ${Math.round(r.demand_index)}, rank ${r.rank} of ${r.games}\nEstimated price ${usd(+r.pred_price)}${r.market_price ? ', listed ' + usd(+r.market_price) : ''}\n${r.played === 'True' ? 'Crowd' : 'Expected crowd'} ${d3.format(',')(+r.exp_att)}${r.event === 'True' ? '\nOne-off event: uses the listed price' : ''}`);
+});
+
+function effects(el, id, key, name, rowH) {
+  const src = dash.data(id), n = src.status === 'ok' ? src.data.length : 6, H = n * rowH + 26;
+  const f = frame(el, id, H, 'Percent effect on price with 95 percent intervals'); if (!f) return;
+  const small = f.w < 460, L = Math.min(f.w * .46, name === 'team' ? 46 : 215), R = 50;
+  const x = d3.scaleLinear([Math.min(0, d3.min(f.data, (r) => +r.lo)), d3.max(f.data, (r) => +r.hi)], [L + 8, f.w - R]);
+  for (const t of x.ticks(f.w < 620 ? 3 : 5)) { line(f.svg, x(t), x(t), 0, H - 22, t === 0 ? 'var(--cds-chart-reference)' : 'var(--cds-chart-grid)', t === 0 ? 1.5 : 1); f.svg.append('text').attr('x', x(t)).attr('y', H - 5).attr('text-anchor', 'middle').text(pct(t)); }
+  const g = f.svg.append('g').selectAll('g').data(f.data).join('g').attr('transform', (r, i) => `translate(0,${i * rowH + rowH / 2})`);
+  const clear = (r) => +r.lo > 0 || +r.hi < 0, c = (r) => clear(r) ? dash.colors[0] : 'var(--cds-chart-muted)';
+  g.append('line').attr('x1', (r) => x(r.lo)).attr('x2', (r) => x(r.hi)).style('stroke', c).attr('stroke-width', 2);
+  g.append('circle').attr('cx', (r) => x(r.pct)).attr('r', 4.5).style('fill', c);
+  g.append('text').attr('class', 'v').attr('y', 4).text((r) => small && key === 'driver' ? r.driver.replace(' (vs Mon-Thu)', '').replace('Last home game of the season', 'Last home game').replace('Holiday or holiday week', 'Holiday week').replace('Opponent within 400 km', 'Within 400 km') : r[key]);
+  g.append('text').attr('class', 'v').attr('x', f.w).attr('y', 4).attr('text-anchor', 'end').text((r) => pct(+r.pct));
+  f.hover(g.append('rect').attr('y', -rowH / 2).attr('width', f.w).attr('height', rowH).attr('fill', 'transparent'), (r) => `${r.team_name || r.driver}\n${pct(+r.pct)} (${pct(+r.lo)} to ${pct(+r.hi)})`);
+}
+dash.draw('eff', (el) => effects(el, 'drivers', 'driver', 'driver', 44));
+dash.draw('opp', (el) => effects(el, 'opponents', 'team', 'team', 20));
+
+dash.draw('spread', (el) => {
+  const src = dash.data('spread'), n = src.status === 'ok' ? src.data.length : 10, rowH = 20, H = n * rowH + 26;
+  const f = frame(el, 'spread', H, 'Range of resale price by team'); if (!f) return;
+  const rows = [...f.data].sort((a, b) => (b.min_fill_pct >= 100) - (a.min_fill_pct >= 100) || b.p90_price / b.p10_price - a.p90_price / a.p10_price), L = 46, R = 84;
+  const x = d3.scaleLinear([0, d3.max(rows, (r) => +r.p90_price)], [L + 8, f.w - R]);
+  for (const t of x.ticks(f.w < 460 ? 3 : 6)) { line(f.svg, x(t), x(t), 0, H - 22, 'var(--cds-chart-grid)'); f.svg.append('text').attr('x', x(t)).attr('y', H - 5).attr('text-anchor', 'middle').text('$' + t); }
+  const g = f.svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (r, i) => `translate(0,${i * rowH + rowH / 2})`), c = (r) => +r.min_fill_pct >= 100 ? 'var(--color-fg)' : 'var(--cds-chart-muted)';
+  g.append('line').attr('x1', (r) => x(r.p10_price)).attr('x2', (r) => x(r.p90_price)).style('stroke', c).attr('stroke-width', 4).attr('stroke-linecap', 'round');
+  g.append('circle').attr('cx', (r) => x(r.median_price)).attr('r', 5).style('fill', c).style('stroke', 'var(--color-panel)').attr('stroke-width', 2);
+  g.append('text').attr('class', 'v').attr('y', 4).text((r) => r.home);
+  g.append('text').attr('class', 'v').attr('x', f.w).attr('y', 4).attr('text-anchor', 'end').text((r) => (+r.price_spread).toFixed(1) + 'x range');
+  f.hover(g.append('rect').attr('y', -rowH / 2).attr('width', f.w).attr('height', rowH).attr('fill', 'transparent'), (r) => `${r.team_name}\nLow ${usd(+r.p10_price)}, median ${usd(+r.median_price)}, high ${usd(+r.p90_price)}\nAverage ${r.avg_fill_pct}% full`);
+});
+
+dash.draw('thirds', (el) => {
+  const f = frame(el, 'played', 150, 'Share of played games under 90 percent full by predicted price third'); if (!f) return;
+  const L = 105, x = d3.scaleLinear([0, d3.max(f.data, (r) => +r.soft_pct)], [0, f.w - L - 50]);
+  f.svg.append('text').attr('y', 13).text('Games under 90% full');
+  const g = f.svg.append('g').selectAll('g').data(f.data).join('g').attr('transform', (r, i) => `translate(0,${26 + i * 42})`);
+  g.append('rect').attr('x', L).attr('width', (r) => x(r.soft_pct)).attr('height', 24).attr('rx', 3).style('fill', dash.colors[0]);
+  g.append('text').attr('class', 'v').attr('y', 17).text((r) => r.third);
+  g.append('text').attr('class', 'v').attr('x', (r) => L + x(r.soft_pct) + 8).attr('y', 17).text((r) => Math.round(r.soft_pct) + '%');
+  f.hover(g.append('rect').attr('width', f.w).attr('height', 34).attr('fill', 'transparent'), (r) => `${r.third} by predicted price\n${r.soft_pct}% of games under 90% full\nAverage ${r.avg_fill}% full`);
+});
+</script>

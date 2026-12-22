@@ -1,0 +1,9 @@
+driver,pct,lo,hi,p
+Friday (vs Mon-Thu),35.0605,24.4825,46.5373,0.0
+Saturday (vs Mon-Thu),56.971,46.3301,68.3856,0.0
+Sunday (vs Mon-Thu),29.1794,16.977,42.6546,0.0
+Holiday or holiday week,17.0439,6.63,28.4748,0.0009
+Afternoon start,5.0858,-1.5576,12.1776,0.1365
+Division opponent,5.6897,0.4511,11.2016,0.0329
+Opponent within 400 km,19.4286,5.9578,34.6119,0.0036
+Last home game of the season,16.0101,-2.0546,37.4067,0.0855

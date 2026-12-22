@@ -1,0 +1,761 @@
+espn_id,season_type,start_utc,status,home,away,home_name,away_name,attendance,venue,city,neutral,national_tv,note,min_price,listings
+401892978,2,2026-12-21T19:00Z,STATUS_FINAL,TOR,WSH,Toronto Maple Leafs,Washington Capitals,19088,Scotiabank Arena,Toronto,False,ESPN+|NHL Net,,,
+401892979,2,2026-12-22T00:00Z,STATUS_IN_PROGRESS,FLA,STL,Florida Panthers,St. Louis Blues,0,Amerant Bank Arena,Sunrise,False,ESPN+,,,
+401892980,2,2026-12-22T00:00Z,STATUS_IN_PROGRESS,PHI,CBJ,Philadelphia Flyers,Columbus Blue Jackets,0,Xfinity Mobile Arena,Philadelphia,False,ESPN+,,,
+401892981,2,2026-12-22T02:00Z,STATUS_SCHEDULED,VAN,UTA,Vancouver Canucks,Utah Mammoth,0,Rogers Arena,Vancouver,False,ESPN+,,50,819
+401892982,2,2026-12-22T03:00Z,STATUS_SCHEDULED,VGK,CAR,Vegas Golden Knights,Carolina Hurricanes,0,T-Mobile Arena,Las Vegas,False,ESPN+,,99,627
+401892983,2,2026-12-23T00:00Z,STATUS_SCHEDULED,TB,STL,Tampa Bay Lightning,St. Louis Blues,0,Benchmark International Arena,Tampa,False,TNT|truTV,,65,610
+401892984,2,2026-12-23T00:00Z,STATUS_SCHEDULED,NYI,BOS,New York Islanders,Boston Bruins,0,UBS Arena,Elmont,False,ESPN+,,60,914
+401892985,2,2026-12-23T00:00Z,STATUS_SCHEDULED,NYR,NJ,New York Rangers,New Jersey Devils,0,Madison Square Garden,New York,False,ESPN+,,207,586
+401892986,2,2026-12-23T00:00Z,STATUS_SCHEDULED,PIT,BUF,Pittsburgh Penguins,Buffalo Sabres,0,PPG Paints Arena,Pittsburgh,False,ESPN+,,50,984
+401892987,2,2026-12-23T00:00Z,STATUS_SCHEDULED,CBJ,MTL,Columbus Blue Jackets,Montreal Canadiens,0,Nationwide Arena,Columbus,False,ESPN+,,27,697
+401892988,2,2026-12-23T00:00Z,STATUS_SCHEDULED,DET,TOR,Detroit Red Wings,Toronto Maple Leafs,0,Little Caesars Arena,Detroit,False,ESPN+,,42,1207
+401892989,2,2026-12-23T01:00Z,STATUS_SCHEDULED,NSH,WPG,Nashville Predators,Winnipeg Jets,0,Bridgestone Arena,Nashville,False,ESPN+,,40,1970
+401892990,2,2026-12-23T01:00Z,STATUS_SCHEDULED,DAL,CGY,Dallas Stars,Calgary Flames,0,American Airlines Center,Dallas,False,ESPN+,,75,684
+401892991,2,2026-12-23T01:00Z,STATUS_SCHEDULED,MIN,LA,Minnesota Wild,Los Angeles Kings,0,Grand Casino Arena,Saint Paul,False,Disney+|ESPN+|Hulu,,108,441
+401892993,2,2026-12-23T02:30Z,STATUS_SCHEDULED,ANA,VGK,Anaheim Ducks,Vegas Golden Knights,0,Honda Center,Anaheim,False,TNT|truTV,,54,717
+401892992,2,2026-12-23T02:40Z,STATUS_SCHEDULED,SEA,SJ,Seattle Kraken,San Jose Sharks,0,Climate Pledge Arena,Seattle,False,ESPN+,,74,492
+401892994,2,2026-12-26T23:00Z,STATUS_SCHEDULED,FLA,TB,Florida Panthers,Tampa Bay Lightning,0,Amerant Bank Arena,Sunrise,False,ESPN+,,97,2470
+401892995,2,2026-12-27T00:00Z,STATUS_SCHEDULED,BOS,NYI,Boston Bruins,New York Islanders,0,TD Garden,Boston,False,ESPN+,,70,1445
+401892996,2,2026-12-27T00:00Z,STATUS_SCHEDULED,BUF,NJ,Buffalo Sabres,New Jersey Devils,0,KeyBank Center,Buffalo,False,ESPN+,,74,1033
+401892997,2,2026-12-27T00:00Z,STATUS_SCHEDULED,MTL,TOR,Montreal Canadiens,Toronto Maple Leafs,0,Bell Centre,Montreal,False,ESPN+,,232,1348
+401892999,2,2026-12-27T00:00Z,STATUS_SCHEDULED,CAR,PIT,Carolina Hurricanes,Pittsburgh Penguins,0,Lenovo Center,Raleigh,False,ESPN+,,150,634
+401893000,2,2026-12-27T00:00Z,STATUS_SCHEDULED,NSH,DET,Nashville Predators,Detroit Red Wings,0,Bridgestone Arena,Nashville,False,ESPN+,,92,2095
+401893001,2,2026-12-27T00:00Z,STATUS_SCHEDULED,MIN,WPG,Minnesota Wild,Winnipeg Jets,0,Grand Casino Arena,Saint Paul,False,ESPN+,,117,889
+401892998,2,2026-12-27T01:00Z,STATUS_SCHEDULED,WSH,CBJ,Washington Capitals,Columbus Blue Jackets,0,Capital One Arena,Washington,False,ESPN+,,,
+401893002,2,2026-12-27T03:00Z,STATUS_SCHEDULED,CGY,VAN,Calgary Flames,Vancouver Canucks,0,Scotiabank Saddledome,Calgary,False,ESPN+,,68,1150
+401893003,2,2026-12-27T03:00Z,STATUS_SCHEDULED,LA,UTA,Los Angeles Kings,Utah Mammoth,0,crypto.com Arena,Los Angeles,False,ESPN+,,50,1860
+401893004,2,2026-12-27T03:00Z,STATUS_SCHEDULED,SJ,VGK,San Jose Sharks,Vegas Golden Knights,0,SAP Center at San Jose,San Jose,False,ESPN+,,108,1211
+401893005,2,2026-12-27T20:00Z,STATUS_SCHEDULED,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,0,United Center,Chicago,False,ESPN+,,104,1622
+401893007,2,2026-12-27T22:00Z,STATUS_SCHEDULED,STL,NYR,St. Louis Blues,New York Rangers,0,Enterprise Center,St. Louis,False,ESPN+,,86,1031
+401893006,2,2026-12-27T23:00Z,STATUS_SCHEDULED,CBJ,EDM,Columbus Blue Jackets,Edmonton Oilers,0,Nationwide Arena,Columbus,False,ESPN+,,42,1129
+401893008,2,2026-12-28T00:00Z,STATUS_SCHEDULED,MTL,DAL,Montreal Canadiens,Dallas Stars,0,Bell Centre,Montreal,False,ESPN+,,204,1214
+401893009,2,2026-12-28T00:00Z,STATUS_SCHEDULED,NJ,BOS,New Jersey Devils,Boston Bruins,0,Prudential Center,Newark,False,ESPN+,,108,1409
+401893010,2,2026-12-28T00:00Z,STATUS_SCHEDULED,NYI,OTT,New York Islanders,Ottawa Senators,0,UBS Arena,Elmont,False,ESPN+,,67,1313
+401893011,2,2026-12-28T01:00Z,STATUS_SCHEDULED,ANA,COL,Anaheim Ducks,Colorado Avalanche,0,Honda Center,Anaheim,False,ESPN+,,71,947
+401893012,2,2026-12-28T19:00Z,STATUS_SCHEDULED,MIN,VGK,Minnesota Wild,Vegas Golden Knights,0,Grand Casino Arena,Saint Paul,False,ESPN+,,146,569
+401893013,2,2026-12-29T00:00Z,STATUS_SCHEDULED,BUF,DET,Buffalo Sabres,Detroit Red Wings,0,KeyBank Center,Buffalo,False,ESPN+,,73,1179
+401893014,2,2026-12-29T00:00Z,STATUS_SCHEDULED,FLA,NSH,Florida Panthers,Nashville Predators,0,Amerant Bank Arena,Sunrise,False,ESPN+,,53,2991
+401893015,2,2026-12-29T00:00Z,STATUS_SCHEDULED,WSH,EDM,Washington Capitals,Edmonton Oilers,0,Capital One Arena,Washington,False,ESPN+,,115,1771
+401893016,2,2026-12-29T00:00Z,STATUS_SCHEDULED,CAR,TB,Carolina Hurricanes,Tampa Bay Lightning,0,Lenovo Center,Raleigh,False,ESPN+,,115,703
+401893017,2,2026-12-29T01:00Z,STATUS_SCHEDULED,WPG,SJ,Winnipeg Jets,San Jose Sharks,0,Canada Life Centre,Winnipeg,False,ESPN+,,111,499
+401893018,2,2026-12-29T02:30Z,STATUS_SCHEDULED,VAN,LA,Vancouver Canucks,Los Angeles Kings,0,Rogers Arena,Vancouver,False,ESPN+,,72,831
+401893019,2,2026-12-30T00:00Z,STATUS_SCHEDULED,MTL,CBJ,Montreal Canadiens,Columbus Blue Jackets,0,Bell Centre,Montreal,False,ESPN+,,213,897
+401893020,2,2026-12-30T00:00Z,STATUS_SCHEDULED,OTT,DAL,Ottawa Senators,Dallas Stars,0,Canadian Tire Centre,Ottawa,False,ESPN+,,70,730
+401893021,2,2026-12-30T00:00Z,STATUS_SCHEDULED,TB,NSH,Tampa Bay Lightning,Nashville Predators,0,Benchmark International Arena,Tampa,False,ESPN+,,67,1484
+401893022,2,2026-12-30T00:00Z,STATUS_SCHEDULED,NYR,DET,New York Rangers,Detroit Red Wings,0,Madison Square Garden,New York,False,ESPN+,,181,1126
+401893023,2,2026-12-30T00:00Z,STATUS_SCHEDULED,PIT,CAR,Pittsburgh Penguins,Carolina Hurricanes,0,PPG Paints Arena,Pittsburgh,False,ESPN+,,82,1254
+401893024,2,2026-12-30T01:00Z,STATUS_SCHEDULED,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,0,United Center,Chicago,False,ESPN+,,75,2466
+401893025,2,2026-12-30T01:00Z,STATUS_SCHEDULED,CGY,SJ,Calgary Flames,San Jose Sharks,0,Scotiabank Saddledome,Calgary,False,ESPN+,,76,812
+401893026,2,2026-12-30T02:00Z,STATUS_SCHEDULED,COL,STL,Colorado Avalanche,St. Louis Blues,0,Ball Arena,Denver,False,ESPN+,,90,1173
+401893027,2,2026-12-30T02:00Z,STATUS_SCHEDULED,UTA,NJ,Utah Mammoth,New Jersey Devils,0,Delta Center,Salt Lake City,False,ESPN+,,103,1334
+401893028,2,2026-12-30T02:40Z,STATUS_SCHEDULED,SEA,PHI,Seattle Kraken,Philadelphia Flyers,0,Climate Pledge Arena,Seattle,False,ESPN+,,91,1013
+401893029,2,2026-12-30T03:00Z,STATUS_SCHEDULED,ANA,TOR,Anaheim Ducks,Toronto Maple Leafs,0,Honda Center,Anaheim,False,ESPN+,,66,1298
+401893030,2,2026-12-30T21:00Z,STATUS_SCHEDULED,NYI,WSH,New York Islanders,Washington Capitals,0,UBS Arena,Elmont,False,ESPN+,,77,2693
+401893031,2,2026-12-31T00:00Z,STATUS_SCHEDULED,FLA,BUF,Florida Panthers,Buffalo Sabres,0,Amerant Bank Arena,Sunrise,False,ESPN+,,59,3090
+401893032,2,2026-12-31T00:30Z,STATUS_SCHEDULED,BOS,EDM,Boston Bruins,Edmonton Oilers,0,TD Garden,Boston,False,ESPN+,,217,1158
+401893033,2,2026-12-31T02:30Z,STATUS_SCHEDULED,VAN,SEA,Vancouver Canucks,Seattle Kraken,0,Rogers Arena,Vancouver,False,ESPN+,,58,1353
+401893034,2,2026-12-31T03:00Z,STATUS_SCHEDULED,LA,TOR,Los Angeles Kings,Toronto Maple Leafs,0,crypto.com Arena,Los Angeles,False,ESPN+,,58,2183
+401893035,2,2026-12-31T19:00Z,STATUS_SCHEDULED,OTT,PIT,Ottawa Senators,Pittsburgh Penguins,0,Canadian Tire Centre,Ottawa,False,ESPN+,,86,597
+401893036,2,2026-12-31T19:00Z,STATUS_SCHEDULED,DET,CAR,Detroit Red Wings,Carolina Hurricanes,0,Little Caesars Arena,Detroit,False,ESPN+,,61,2273
+401893037,2,2026-12-31T19:00Z,STATUS_SCHEDULED,TB,MTL,Tampa Bay Lightning,Montreal Canadiens,0,Benchmark International Arena,Tampa,False,ESPN+,,93,1643
+401893038,2,2026-12-31T19:00Z,STATUS_SCHEDULED,CBJ,WSH,Columbus Blue Jackets,Washington Capitals,0,Nationwide Arena,Columbus,False,ESPN+,,37,1793
+401893039,2,2026-12-31T20:00Z,STATUS_SCHEDULED,VGK,STL,Vegas Golden Knights,St. Louis Blues,0,T-Mobile Arena,Las Vegas,False,ESPN+,,86,1682
+401891812,2,2026-12-31T23:00Z,STATUS_SCHEDULED,UTA,COL,Utah Mammoth,Colorado Avalanche,0,Rice-Eccles Stadium,Salt Lake City,False,TNT|truTV,NHL Winter Classic,218,2875
+401893040,2,2027-01-01T01:00Z,STATUS_SCHEDULED,CGY,WPG,Calgary Flames,Winnipeg Jets,0,Scotiabank Saddledome,Calgary,False,ESPN+,,76,1006
+401893041,2,2027-01-01T02:00Z,STATUS_SCHEDULED,DAL,NYR,Dallas Stars,New York Rangers,0,American Airlines Center,Dallas,False,ESPN+,,86,1508
+401893042,2,2027-01-01T19:00Z,STATUS_SCHEDULED,NSH,FLA,Nashville Predators,Florida Panthers,0,Bridgestone Arena,Nashville,False,,,62,3089
+401893043,2,2027-01-01T20:00Z,STATUS_SCHEDULED,CHI,BOS,Chicago Blackhawks,Boston Bruins,0,United Center,Chicago,False,,,389,2
+401893044,2,2027-01-01T21:00Z,STATUS_SCHEDULED,ANA,NJ,Anaheim Ducks,New Jersey Devils,0,Honda Center,Anaheim,False,,,61,1172
+401893045,2,2027-01-01T21:00Z,STATUS_SCHEDULED,SJ,PHI,San Jose Sharks,Philadelphia Flyers,0,SAP Center at San Jose,San Jose,False,,,73,1825
+401893046,2,2027-01-01T23:00Z,STATUS_SCHEDULED,PIT,MIN,Pittsburgh Penguins,Minnesota Wild,0,PPG Paints Arena,Pittsburgh,False,,,75,1512
+401893048,2,2027-01-02T18:00Z,STATUS_SCHEDULED,FLA,MTL,Florida Panthers,Montreal Canadiens,0,Amerant Bank Arena,Sunrise,False,,,148,2573
+401893047,2,2027-01-02T20:30Z,STATUS_SCHEDULED,DET,EDM,Detroit Red Wings,Edmonton Oilers,0,Little Caesars Arena,Detroit,False,,,74,1638
+401893049,2,2027-01-03T00:00Z,STATUS_SCHEDULED,TB,BUF,Tampa Bay Lightning,Buffalo Sabres,0,Benchmark International Arena,Tampa,False,,,68,1844
+401893050,2,2027-01-03T00:00Z,STATUS_SCHEDULED,WSH,OTT,Washington Capitals,Ottawa Senators,0,Capital One Arena,Washington,False,,,93,2739
+401893051,2,2027-01-03T00:00Z,STATUS_SCHEDULED,CAR,NSH,Carolina Hurricanes,Nashville Predators,0,Lenovo Center,Raleigh,False,,,94,661
+401893052,2,2027-01-03T00:00Z,STATUS_SCHEDULED,CBJ,BOS,Columbus Blue Jackets,Boston Bruins,0,Nationwide Arena,Columbus,False,,,54,1141
+401893053,2,2027-01-03T00:00Z,STATUS_SCHEDULED,MIN,STL,Minnesota Wild,St. Louis Blues,0,Grand Casino Arena,Saint Paul,False,,,137,806
+401893054,2,2027-01-03T00:00Z,STATUS_SCHEDULED,WPG,CGY,Winnipeg Jets,Calgary Flames,0,Canada Life Centre,Winnipeg,False,,,77,661
+401893055,2,2027-01-03T00:00Z,STATUS_SCHEDULED,SJ,TOR,San Jose Sharks,Toronto Maple Leafs,0,SAP Center at San Jose,San Jose,False,,,99,1161
+401893056,2,2027-01-03T01:00Z,STATUS_SCHEDULED,DAL,CHI,Dallas Stars,Chicago Blackhawks,0,American Airlines Center,Dallas,False,,,100,1185
+401893057,2,2027-01-03T02:00Z,STATUS_SCHEDULED,LA,NJ,Los Angeles Kings,New Jersey Devils,0,crypto.com Arena,Los Angeles,False,,,43,2123
+401893058,2,2027-01-03T03:00Z,STATUS_SCHEDULED,UTA,VAN,Utah Mammoth,Vancouver Canucks,0,Delta Center,Salt Lake City,False,,,87,1456
+401893059,2,2027-01-03T03:00Z,STATUS_SCHEDULED,VGK,COL,Vegas Golden Knights,Colorado Avalanche,0,T-Mobile Arena,Las Vegas,False,,,101,1809
+401893060,2,2027-01-03T03:00Z,STATUS_SCHEDULED,SEA,NYI,Seattle Kraken,New York Islanders,0,Climate Pledge Arena,Seattle,False,,,85,1293
+401893061,2,2027-01-03T20:00Z,STATUS_SCHEDULED,PIT,EDM,Pittsburgh Penguins,Edmonton Oilers,0,PPG Paints Arena,Pittsburgh,False,,,64,1123
+401893062,2,2027-01-03T23:00Z,STATUS_SCHEDULED,NYR,CBJ,New York Rangers,Columbus Blue Jackets,0,Madison Square Garden,New York,False,,,89,1312
+401893063,2,2027-01-04T00:00Z,STATUS_SCHEDULED,STL,CGY,St. Louis Blues,Calgary Flames,0,Enterprise Center,St. Louis,False,,,49,1149
+401893064,2,2027-01-04T01:00Z,STATUS_SCHEDULED,ANA,PHI,Anaheim Ducks,Philadelphia Flyers,0,Honda Center,Anaheim,False,,,57,1101
+401893065,2,2027-01-04T01:00Z,STATUS_SCHEDULED,SEA,VAN,Seattle Kraken,Vancouver Canucks,0,Climate Pledge Arena,Seattle,False,,,73,1671
+401893066,2,2027-01-05T00:30Z,STATUS_SCHEDULED,BUF,WPG,Buffalo Sabres,Winnipeg Jets,0,KeyBank Center,Buffalo,False,,,33,1326
+401893067,2,2027-01-05T00:30Z,STATUS_SCHEDULED,MTL,CHI,Montreal Canadiens,Chicago Blackhawks,0,Bell Centre,Montreal,False,,,185,1372
+401893068,2,2027-01-05T00:30Z,STATUS_SCHEDULED,WSH,TOR,Washington Capitals,Toronto Maple Leafs,0,Capital One Arena,Washington,False,,,52,1791
+401893069,2,2027-01-05T01:00Z,STATUS_SCHEDULED,DAL,DET,Dallas Stars,Detroit Red Wings,0,American Airlines Center,Dallas,False,,,30,1555
+401893070,2,2027-01-05T02:00Z,STATUS_SCHEDULED,COL,VGK,Colorado Avalanche,Vegas Golden Knights,0,Ball Arena,Denver,False,,,61,1324
+401893071,2,2027-01-05T03:00Z,STATUS_SCHEDULED,LA,PHI,Los Angeles Kings,Philadelphia Flyers,0,crypto.com Arena,Los Angeles,False,,,30,2201
+401893072,2,2027-01-05T03:00Z,STATUS_SCHEDULED,SJ,NJ,San Jose Sharks,New Jersey Devils,0,SAP Center at San Jose,San Jose,False,,,37,1016
+401893073,2,2027-01-06T00:00Z,STATUS_SCHEDULED,CAR,STL,Carolina Hurricanes,St. Louis Blues,0,Lenovo Center,Raleigh,False,,,79,732
+401893074,2,2027-01-06T00:00Z,STATUS_SCHEDULED,CBJ,NYR,Columbus Blue Jackets,New York Rangers,0,Nationwide Arena,Columbus,False,,,23,1283
+401893075,2,2027-01-06T00:30Z,STATUS_SCHEDULED,BOS,BUF,Boston Bruins,Buffalo Sabres,0,TD Garden,Boston,False,TNT|truTV,,70,1804
+401893076,2,2027-01-06T00:30Z,STATUS_SCHEDULED,NSH,EDM,Nashville Predators,Edmonton Oilers,0,Bridgestone Arena,Nashville,False,Disney+|ESPN+|Hulu,,21,3935
+401893077,2,2027-01-06T01:00Z,STATUS_SCHEDULED,CGY,FLA,Calgary Flames,Florida Panthers,0,Scotiabank Saddledome,Calgary,False,,,26,1049
+401893078,2,2027-01-06T02:00Z,STATUS_SCHEDULED,UTA,OTT,Utah Mammoth,Ottawa Senators,0,Delta Center,Salt Lake City,False,,,61,1296
+401893079,2,2027-01-06T02:00Z,STATUS_SCHEDULED,VAN,NYI,Vancouver Canucks,New York Islanders,0,Rogers Arena,Vancouver,False,,,36,1290
+401893080,2,2027-01-06T02:40Z,STATUS_SCHEDULED,SEA,TB,Seattle Kraken,Tampa Bay Lightning,0,Climate Pledge Arena,Seattle,False,,,46,1752
+401893081,2,2027-01-06T03:00Z,STATUS_SCHEDULED,ANA,MIN,Anaheim Ducks,Minnesota Wild,0,Honda Center,Anaheim,False,Disney+|ESPN+|Hulu,,45,1153
+401893082,2,2027-01-07T00:30Z,STATUS_SCHEDULED,MTL,BOS,Montreal Canadiens,Boston Bruins,0,Bell Centre,Montreal,False,TNT|truTV,,205,1581
+401893083,2,2027-01-07T02:30Z,STATUS_SCHEDULED,COL,OTT,Colorado Avalanche,Ottawa Senators,0,Ball Arena,Denver,False,,,40,1796
+401893084,2,2027-01-07T03:00Z,STATUS_SCHEDULED,LA,WSH,Los Angeles Kings,Washington Capitals,0,crypto.com Arena,Los Angeles,False,,,34,2553
+401893085,2,2027-01-07T03:00Z,STATUS_SCHEDULED,SJ,DAL,San Jose Sharks,Dallas Stars,0,SAP Center at San Jose,San Jose,False,,,42,1173
+401893086,2,2027-01-08T00:00Z,STATUS_SCHEDULED,DET,UTA,Detroit Red Wings,Utah Mammoth,0,Little Caesars Arena,Detroit,False,,,23,2106
+401893087,2,2027-01-08T00:00Z,STATUS_SCHEDULED,NJ,CBJ,New Jersey Devils,Columbus Blue Jackets,0,Prudential Center,Newark,False,,,34,1594
+401893088,2,2027-01-08T00:00Z,STATUS_SCHEDULED,NYR,CHI,New York Rangers,Chicago Blackhawks,0,Madison Square Garden,New York,False,ESPN,,95,1251
+401893089,2,2027-01-08T00:00Z,STATUS_SCHEDULED,PHI,TOR,Philadelphia Flyers,Toronto Maple Leafs,0,Xfinity Mobile Arena,Philadelphia,False,,,52,1819
+401893090,2,2027-01-08T00:00Z,STATUS_SCHEDULED,CAR,PIT,Carolina Hurricanes,Pittsburgh Penguins,0,Lenovo Center,Raleigh,False,,,92,2027
+401893091,2,2027-01-08T00:00Z,STATUS_SCHEDULED,WPG,NSH,Winnipeg Jets,Nashville Predators,0,Canada Life Centre,Winnipeg,False,,,41,723
+401893092,2,2027-01-08T01:00Z,STATUS_SCHEDULED,CGY,NYI,Calgary Flames,New York Islanders,0,Scotiabank Saddledome,Calgary,False,,,19,1250
+401893093,2,2027-01-08T01:00Z,STATUS_SCHEDULED,EDM,FLA,Edmonton Oilers,Florida Panthers,0,Rogers Place,Edmonton,False,,,71,809
+401893094,2,2027-01-08T02:00Z,STATUS_SCHEDULED,VAN,TB,Vancouver Canucks,Tampa Bay Lightning,0,Rogers Arena,Vancouver,False,,,34,1232
+401893095,2,2027-01-08T02:30Z,STATUS_SCHEDULED,VGK,MIN,Vegas Golden Knights,Minnesota Wild,0,T-Mobile Arena,Las Vegas,False,ESPN,,63,2437
+401893096,2,2027-01-09T00:00Z,STATUS_SCHEDULED,CBJ,BUF,Columbus Blue Jackets,Buffalo Sabres,0,Nationwide Arena,Columbus,False,,,28,991
+401893097,2,2027-01-09T01:00Z,STATUS_SCHEDULED,STL,OTT,St. Louis Blues,Ottawa Senators,0,Enterprise Center,St. Louis,False,,,48,1265
+401893098,2,2027-01-09T02:00Z,STATUS_SCHEDULED,COL,SEA,Colorado Avalanche,Seattle Kraken,0,Ball Arena,Denver,False,,,73,1466
+401893099,2,2027-01-09T03:00Z,STATUS_SCHEDULED,ANA,DAL,Anaheim Ducks,Dallas Stars,0,Honda Center,Anaheim,False,,,55,1255
+401893100,2,2027-01-09T03:00Z,STATUS_SCHEDULED,SJ,WSH,San Jose Sharks,Washington Capitals,0,SAP Center at San Jose,San Jose,False,,,84,2006
+401893101,2,2027-01-09T17:00Z,STATUS_SCHEDULED,NJ,CHI,New Jersey Devils,Chicago Blackhawks,0,Prudential Center,Newark,False,,,90,1074
+401893102,2,2027-01-09T20:30Z,STATUS_SCHEDULED,CGY,TB,Calgary Flames,Tampa Bay Lightning,0,Scotiabank Saddledome,Calgary,False,,,34,1127
+401893103,2,2027-01-09T20:30Z,STATUS_SCHEDULED,EDM,NYI,Edmonton Oilers,New York Islanders,0,Rogers Place,Edmonton,False,,,92,731
+401893104,2,2027-01-10T00:00Z,STATUS_SCHEDULED,BUF,CAR,Buffalo Sabres,Carolina Hurricanes,0,KeyBank Center,Buffalo,False,,,58,803
+401893105,2,2027-01-10T00:00Z,STATUS_SCHEDULED,TOR,PHI,Toronto Maple Leafs,Philadelphia Flyers,0,Scotiabank Arena,Toronto,False,,,143,769
+401893106,2,2027-01-10T00:00Z,STATUS_SCHEDULED,MTL,PIT,Montreal Canadiens,Pittsburgh Penguins,0,Bell Centre,Montreal,False,,,255,910
+401893107,2,2027-01-10T00:00Z,STATUS_SCHEDULED,DET,BOS,Detroit Red Wings,Boston Bruins,0,Little Caesars Arena,Detroit,False,,,57,1994
+401893108,2,2027-01-10T00:00Z,STATUS_SCHEDULED,WPG,UTA,Winnipeg Jets,Utah Mammoth,0,Canada Life Centre,Winnipeg,False,,,57,672
+401893109,2,2027-01-10T01:00Z,STATUS_SCHEDULED,MIN,NSH,Minnesota Wild,Nashville Predators,0,Grand Casino Arena,Saint Paul,False,,,113,907
+401893110,2,2027-01-10T02:00Z,STATUS_SCHEDULED,LA,DAL,Los Angeles Kings,Dallas Stars,0,crypto.com Arena,Los Angeles,False,,,41,1987
+401893111,2,2027-01-10T03:00Z,STATUS_SCHEDULED,VAN,FLA,Vancouver Canucks,Florida Panthers,0,Rogers Arena,Vancouver,False,,,57,1159
+401893112,2,2027-01-10T03:00Z,STATUS_SCHEDULED,VGK,SEA,Vegas Golden Knights,Seattle Kraken,0,T-Mobile Arena,Las Vegas,False,,,70,2147
+401893113,2,2027-01-10T03:00Z,STATUS_SCHEDULED,SJ,NYR,San Jose Sharks,New York Rangers,0,SAP Center at San Jose,San Jose,False,,,79,1603
+401893116,2,2027-01-10T20:30Z,STATUS_SCHEDULED,ANA,WSH,Anaheim Ducks,Washington Capitals,0,Honda Center,Anaheim,False,,,56,1199
+401893114,2,2027-01-11T00:30Z,STATUS_SCHEDULED,PHI,CHI,Philadelphia Flyers,Chicago Blackhawks,0,Xfinity Mobile Arena,Philadelphia,False,,,49,2127
+401893115,2,2027-01-11T01:00Z,STATUS_SCHEDULED,COL,NSH,Colorado Avalanche,Nashville Predators,0,Ball Arena,Denver,False,,,43,1713
+401893117,2,2027-01-12T00:30Z,STATUS_SCHEDULED,TOR,WPG,Toronto Maple Leafs,Winnipeg Jets,0,Scotiabank Arena,Toronto,False,,,100,882
+401893118,2,2027-01-12T01:30Z,STATUS_SCHEDULED,EDM,TB,Edmonton Oilers,Tampa Bay Lightning,0,Rogers Place,Edmonton,False,,,58,967
+401893119,2,2027-01-12T03:00Z,STATUS_SCHEDULED,LA,NYR,Los Angeles Kings,New York Rangers,0,crypto.com Arena,Los Angeles,False,,,34,2473
+401893120,2,2027-01-13T00:00Z,STATUS_SCHEDULED,BOS,CAR,Boston Bruins,Carolina Hurricanes,0,TD Garden,Boston,False,,,69,1949
+401893121,2,2027-01-13T00:00Z,STATUS_SCHEDULED,BUF,NJ,Buffalo Sabres,New Jersey Devils,0,KeyBank Center,Buffalo,False,,,31,1586
+401893122,2,2027-01-13T00:00Z,STATUS_SCHEDULED,PIT,COL,Pittsburgh Penguins,Colorado Avalanche,0,PPG Paints Arena,Pittsburgh,False,Disney+|ESPN+|Hulu,,45,1160
+401893123,2,2027-01-13T00:00Z,STATUS_SCHEDULED,WSH,VGK,Washington Capitals,Vegas Golden Knights,0,Capital One Arena,Washington,False,,,62,2222
+401893124,2,2027-01-13T01:00Z,STATUS_SCHEDULED,CHI,UTA,Chicago Blackhawks,Utah Mammoth,0,United Center,Chicago,False,,,29,3171
+401893125,2,2027-01-13T01:00Z,STATUS_SCHEDULED,NSH,PHI,Nashville Predators,Philadelphia Flyers,0,Bridgestone Arena,Nashville,False,,,17,4254
+401893126,2,2027-01-13T01:00Z,STATUS_SCHEDULED,DAL,OTT,Dallas Stars,Ottawa Senators,0,American Airlines Center,Dallas,False,,,28,1585
+401893127,2,2027-01-13T01:00Z,STATUS_SCHEDULED,CGY,CBJ,Calgary Flames,Columbus Blue Jackets,0,Scotiabank Saddledome,Calgary,False,,,17,1354
+401893128,2,2027-01-13T02:40Z,STATUS_SCHEDULED,SEA,FLA,Seattle Kraken,Florida Panthers,0,Climate Pledge Arena,Seattle,False,,,44,1620
+401893129,2,2027-01-13T03:00Z,STATUS_SCHEDULED,ANA,NYR,Anaheim Ducks,New York Rangers,0,Honda Center,Anaheim,False,,,45,1329
+401893130,2,2027-01-14T00:00Z,STATUS_SCHEDULED,MTL,NJ,Montreal Canadiens,New Jersey Devils,0,Bell Centre,Montreal,False,,,164,982
+401893131,2,2027-01-14T00:30Z,STATUS_SCHEDULED,NYI,PIT,New York Islanders,Pittsburgh Penguins,0,UBS Arena,Elmont,False,TNT,,30,2252
+401893132,2,2027-01-14T02:00Z,STATUS_SCHEDULED,UTA,DET,Utah Mammoth,Detroit Red Wings,0,Delta Center,Salt Lake City,False,,,57,1230
+401893133,2,2027-01-14T02:00Z,STATUS_SCHEDULED,EDM,SJ,Edmonton Oilers,San Jose Sharks,0,Rogers Place,Edmonton,False,,,57,877
+401893134,2,2027-01-14T03:00Z,STATUS_SCHEDULED,LA,STL,Los Angeles Kings,St. Louis Blues,0,crypto.com Arena,Los Angeles,False,,,29,2235
+401893135,2,2027-01-15T00:00Z,STATUS_SCHEDULED,BOS,DAL,Boston Bruins,Dallas Stars,0,TD Garden,Boston,False,,,58,1786
+401893137,2,2027-01-15T00:00Z,STATUS_SCHEDULED,TOR,CHI,Toronto Maple Leafs,Chicago Blackhawks,0,Scotiabank Arena,Toronto,False,,,100,742
+401893138,2,2027-01-15T00:00Z,STATUS_SCHEDULED,OTT,WPG,Ottawa Senators,Winnipeg Jets,0,Canadian Tire Centre,Ottawa,False,,,25,901
+401893139,2,2027-01-15T00:00Z,STATUS_SCHEDULED,TB,VGK,Tampa Bay Lightning,Vegas Golden Knights,0,Benchmark International Arena,Tampa,False,,,44,2571
+401893140,2,2027-01-15T00:00Z,STATUS_SCHEDULED,WSH,CAR,Washington Capitals,Carolina Hurricanes,0,Capital One Arena,Washington,False,,,186,72
+401893136,2,2027-01-15T00:30Z,STATUS_SCHEDULED,BUF,COL,Buffalo Sabres,Colorado Avalanche,0,KeyBank Center,Buffalo,False,,,52,1240
+401893141,2,2027-01-15T01:00Z,STATUS_SCHEDULED,NSH,MTL,Nashville Predators,Montreal Canadiens,0,Bridgestone Arena,Nashville,False,,,17,3773
+401893142,2,2027-01-15T01:00Z,STATUS_SCHEDULED,CGY,SJ,Calgary Flames,San Jose Sharks,0,Scotiabank Saddledome,Calgary,False,,,25,1208
+401893144,2,2027-01-15T02:00Z,STATUS_SCHEDULED,VAN,SEA,Vancouver Canucks,Seattle Kraken,0,Rogers Arena,Vancouver,False,,,32,1232
+401893143,2,2027-01-15T02:30Z,STATUS_SCHEDULED,MIN,FLA,Minnesota Wild,Florida Panthers,0,Grand Casino Arena,Saint Paul,False,ESPN,,85,1036
+401893145,2,2027-01-15T03:00Z,STATUS_SCHEDULED,ANA,STL,Anaheim Ducks,St. Louis Blues,0,Honda Center,Anaheim,False,,,37,1281
+401893146,2,2027-01-16T00:00Z,STATUS_SCHEDULED,NYI,DAL,New York Islanders,Dallas Stars,0,UBS Arena,Elmont,False,,,38,1687
+401893147,2,2027-01-16T00:00Z,STATUS_SCHEDULED,CAR,PHI,Carolina Hurricanes,Philadelphia Flyers,0,Lenovo Center,Raleigh,False,,,107,770
+401893148,2,2027-01-16T01:00Z,STATUS_SCHEDULED,EDM,CBJ,Edmonton Oilers,Columbus Blue Jackets,0,Rogers Place,Edmonton,False,,,59,1065
+401893149,2,2027-01-16T02:00Z,STATUS_SCHEDULED,UTA,LA,Utah Mammoth,Los Angeles Kings,0,Delta Center,Salt Lake City,False,,,92,1300
+401893150,2,2027-01-16T17:00Z,STATUS_SCHEDULED,NYR,BOS,New York Rangers,Boston Bruins,0,Madison Square Garden,New York,False,ABC,,201,1138
+401893151,2,2027-01-16T20:30Z,STATUS_SCHEDULED,TB,OTT,Tampa Bay Lightning,Ottawa Senators,0,Benchmark International Arena,Tampa,False,,,50,1949
+401893152,2,2027-01-16T23:00Z,STATUS_SCHEDULED,FLA,VGK,Florida Panthers,Vegas Golden Knights,0,Amerant Bank Arena,Sunrise,False,,,48,2894
+401893153,2,2027-01-17T00:00Z,STATUS_SCHEDULED,BUF,NSH,Buffalo Sabres,Nashville Predators,0,KeyBank Center,Buffalo,False,,,51,1794
+401893154,2,2027-01-17T00:00Z,STATUS_SCHEDULED,TOR,PIT,Toronto Maple Leafs,Pittsburgh Penguins,0,Scotiabank Arena,Toronto,False,,,179,393
+401893155,2,2027-01-17T00:00Z,STATUS_SCHEDULED,NJ,NYI,New Jersey Devils,New York Islanders,0,Prudential Center,Newark,False,,,93,1485
+401893156,2,2027-01-17T00:00Z,STATUS_SCHEDULED,PHI,MTL,Philadelphia Flyers,Montreal Canadiens,0,Xfinity Mobile Arena,Philadelphia,False,,,56,1847
+401893157,2,2027-01-17T00:00Z,STATUS_SCHEDULED,WSH,COL,Washington Capitals,Colorado Avalanche,0,Capital One Arena,Washington,False,,,116,1792
+401893158,2,2027-01-17T00:00Z,STATUS_SCHEDULED,CHI,DET,Chicago Blackhawks,Detroit Red Wings,0,United Center,Chicago,False,,,76,1998
+401893159,2,2027-01-17T00:00Z,STATUS_SCHEDULED,STL,MIN,St. Louis Blues,Minnesota Wild,0,Enterprise Center,St. Louis,False,,,57,1480
+401893160,2,2027-01-17T00:00Z,STATUS_SCHEDULED,WPG,ANA,Winnipeg Jets,Anaheim Ducks,0,Canada Life Centre,Winnipeg,False,,,50,752
+401893161,2,2027-01-17T03:00Z,STATUS_SCHEDULED,CGY,LA,Calgary Flames,Los Angeles Kings,0,Scotiabank Saddledome,Calgary,False,,,29,1439
+401893162,2,2027-01-17T03:00Z,STATUS_SCHEDULED,VAN,CBJ,Vancouver Canucks,Columbus Blue Jackets,0,Rogers Arena,Vancouver,False,,,44,1368
+401893163,2,2027-01-17T03:00Z,STATUS_SCHEDULED,SEA,SJ,Seattle Kraken,San Jose Sharks,0,Climate Pledge Arena,Seattle,False,,,103,1426
+401893164,2,2027-01-17T22:00Z,STATUS_SCHEDULED,DET,MIN,Detroit Red Wings,Minnesota Wild,0,Little Caesars Arena,Detroit,False,,,50,2224
+401893165,2,2027-01-17T23:00Z,STATUS_SCHEDULED,NYR,DAL,New York Rangers,Dallas Stars,0,Madison Square Garden,New York,False,,,105,1674
+401893166,2,2027-01-17T23:00Z,STATUS_SCHEDULED,CAR,VGK,Carolina Hurricanes,Vegas Golden Knights,0,Lenovo Center,Raleigh,False,,,119,832
+401893167,2,2027-01-18T00:00Z,STATUS_SCHEDULED,EDM,WPG,Edmonton Oilers,Winnipeg Jets,0,Rogers Place,Edmonton,False,,,68,1567
+401893169,2,2027-01-18T18:30Z,STATUS_SCHEDULED,BOS,TB,Boston Bruins,Tampa Bay Lightning,0,TD Garden,Boston,False,TNT|truTV,,116,1788
+401893168,2,2027-01-18T19:00Z,STATUS_SCHEDULED,BUF,MTL,Buffalo Sabres,Montreal Canadiens,0,KeyBank Center,Buffalo,False,,,89,1283
+401893170,2,2027-01-18T20:00Z,STATUS_SCHEDULED,NYI,NSH,New York Islanders,Nashville Predators,0,UBS Arena,Elmont,False,,,40,2050
+401893171,2,2027-01-18T20:00Z,STATUS_SCHEDULED,COL,VAN,Colorado Avalanche,Vancouver Canucks,0,Ball Arena,Denver,False,,,49,2079
+401893172,2,2027-01-18T21:00Z,STATUS_SCHEDULED,PIT,WSH,Pittsburgh Penguins,Washington Capitals,0,PPG Paints Arena,Pittsburgh,False,TNT|truTV,,82,1731
+401893173,2,2027-01-18T21:00Z,STATUS_SCHEDULED,SJ,UTA,San Jose Sharks,Utah Mammoth,0,SAP Center at San Jose,San Jose,False,,,48,1688
+401893174,2,2027-01-18T21:00Z,STATUS_SCHEDULED,SEA,CBJ,Seattle Kraken,Columbus Blue Jackets,0,Climate Pledge Arena,Seattle,False,,,62,1750
+401893175,2,2027-01-19T00:30Z,STATUS_SCHEDULED,TOR,STL,Toronto Maple Leafs,St. Louis Blues,0,Scotiabank Arena,Toronto,False,,,97,968
+401893176,2,2027-01-19T00:30Z,STATUS_SCHEDULED,FLA,OTT,Florida Panthers,Ottawa Senators,0,Amerant Bank Arena,Sunrise,False,,,21,3106
+401893177,2,2027-01-19T01:30Z,STATUS_SCHEDULED,CHI,CGY,Chicago Blackhawks,Calgary Flames,0,United Center,Chicago,False,,,27,3904
+401893178,2,2027-01-20T00:00Z,STATUS_SCHEDULED,DET,ANA,Detroit Red Wings,Anaheim Ducks,0,Little Caesars Arena,Detroit,False,,,23,1939
+401893179,2,2027-01-20T00:00Z,STATUS_SCHEDULED,NJ,DAL,New Jersey Devils,Dallas Stars,0,Prudential Center,Newark,False,Disney+|ESPN+|Hulu,,35,1920
+401893180,2,2027-01-20T00:00Z,STATUS_SCHEDULED,NYR,PHI,New York Rangers,Philadelphia Flyers,0,Madison Square Garden,New York,False,,,97,1779
+401893181,2,2027-01-20T00:00Z,STATUS_SCHEDULED,WSH,MTL,Washington Capitals,Montreal Canadiens,0,Capital One Arena,Washington,False,,,49,2082
+401893182,2,2027-01-20T01:30Z,STATUS_SCHEDULED,WPG,MIN,Winnipeg Jets,Minnesota Wild,0,Canada Life Centre,Winnipeg,False,,,45,666
+401893183,2,2027-01-20T03:00Z,STATUS_SCHEDULED,LA,SEA,Los Angeles Kings,Seattle Kraken,0,crypto.com Arena,Los Angeles,False,Disney+|ESPN+|Hulu,,44,2534
+401893184,2,2027-01-20T19:00Z,STATUS_SCHEDULED,NSH,VAN,Nashville Predators,Vancouver Canucks,0,Bridgestone Arena,Nashville,False,,,15,3983
+401893185,2,2027-01-21T00:00Z,STATUS_SCHEDULED,NYI,BUF,New York Islanders,Buffalo Sabres,0,UBS Arena,Elmont,False,,,33,2411
+401893186,2,2027-01-21T00:30Z,STATUS_SCHEDULED,OTT,TOR,Ottawa Senators,Toronto Maple Leafs,0,Canadian Tire Centre,Ottawa,False,,,84,965
+401893188,2,2027-01-21T00:30Z,STATUS_SCHEDULED,CHI,DAL,Chicago Blackhawks,Dallas Stars,0,United Center,Chicago,False,TNT,,26,2519
+401893187,2,2027-01-21T02:00Z,STATUS_SCHEDULED,COL,BOS,Colorado Avalanche,Boston Bruins,0,Ball Arena,Denver,False,,,79,1611
+401893189,2,2027-01-21T03:00Z,STATUS_SCHEDULED,VGK,EDM,Vegas Golden Knights,Edmonton Oilers,0,T-Mobile Arena,Las Vegas,False,TNT,,82,1998
+401893190,2,2027-01-22T00:00Z,STATUS_SCHEDULED,BUF,SEA,Buffalo Sabres,Seattle Kraken,0,KeyBank Center,Buffalo,False,,,37,1601
+401893191,2,2027-01-22T00:00Z,STATUS_SCHEDULED,MTL,STL,Montreal Canadiens,St. Louis Blues,0,Bell Centre,Montreal,False,,,197,824
+401893192,2,2027-01-22T00:00Z,STATUS_SCHEDULED,FLA,CAR,Florida Panthers,Carolina Hurricanes,0,Amerant Bank Arena,Sunrise,False,,,25,2559
+401893193,2,2027-01-22T00:00Z,STATUS_SCHEDULED,NJ,TB,New Jersey Devils,Tampa Bay Lightning,0,Prudential Center,Newark,False,,,34,1802
+401893194,2,2027-01-22T00:00Z,STATUS_SCHEDULED,PHI,NSH,Philadelphia Flyers,Nashville Predators,0,Xfinity Mobile Arena,Philadelphia,False,,,47,2003
+401893195,2,2027-01-22T00:00Z,STATUS_SCHEDULED,PIT,ANA,Pittsburgh Penguins,Anaheim Ducks,0,PPG Paints Arena,Pittsburgh,False,,,64,5
+401893196,2,2027-01-22T00:00Z,STATUS_SCHEDULED,CBJ,CGY,Columbus Blue Jackets,Calgary Flames,0,Nationwide Arena,Columbus,False,,,18,1323
+401893197,2,2027-01-22T00:00Z,STATUS_SCHEDULED,WPG,NYR,Winnipeg Jets,New York Rangers,0,Canada Life Centre,Winnipeg,False,,,52,785
+401893198,2,2027-01-22T02:00Z,STATUS_SCHEDULED,MIN,DET,Minnesota Wild,Detroit Red Wings,0,Grand Casino Arena,Saint Paul,False,ESPN,,84,1197
+401893199,2,2027-01-22T03:00Z,STATUS_SCHEDULED,LA,EDM,Los Angeles Kings,Edmonton Oilers,0,crypto.com Arena,Los Angeles,False,,,37,2288
+401893200,2,2027-01-23T00:00Z,STATUS_SCHEDULED,WSH,NYI,Washington Capitals,New York Islanders,0,Capital One Arena,Washington,False,,,78,2164
+401893201,2,2027-01-23T01:00Z,STATUS_SCHEDULED,CHI,VAN,Chicago Blackhawks,Vancouver Canucks,0,United Center,Chicago,False,,,57,3141
+401893202,2,2027-01-23T01:00Z,STATUS_SCHEDULED,DAL,COL,Dallas Stars,Colorado Avalanche,0,American Airlines Center,Dallas,False,,,88,1274
+401893203,2,2027-01-23T03:00Z,STATUS_SCHEDULED,VGK,BOS,Vegas Golden Knights,Boston Bruins,0,T-Mobile Arena,Las Vegas,False,,,87,1911
+401893204,2,2027-01-23T17:30Z,STATUS_SCHEDULED,DET,TB,Detroit Red Wings,Tampa Bay Lightning,0,Little Caesars Arena,Detroit,False,,,65,1686
+401893205,2,2027-01-23T20:30Z,STATUS_SCHEDULED,OTT,CBJ,Ottawa Senators,Columbus Blue Jackets,0,Canadian Tire Centre,Ottawa,False,,,39,757
+401893206,2,2027-01-23T22:00Z,STATUS_SCHEDULED,NSH,LA,Nashville Predators,Los Angeles Kings,0,Bridgestone Arena,Nashville,False,,,50,3254
+401893207,2,2027-01-24T00:00Z,STATUS_SCHEDULED,MTL,CGY,Montreal Canadiens,Calgary Flames,0,Bell Centre,Montreal,False,,,223,1288
+401893208,2,2027-01-24T00:00Z,STATUS_SCHEDULED,PIT,VAN,Pittsburgh Penguins,Vancouver Canucks,0,PPG Paints Arena,Pittsburgh,False,,,92,1663
+401893209,2,2027-01-24T00:00Z,STATUS_SCHEDULED,CAR,ANA,Carolina Hurricanes,Anaheim Ducks,0,Lenovo Center,Raleigh,False,,,84,668
+401893210,2,2027-01-24T00:00Z,STATUS_SCHEDULED,STL,TOR,St. Louis Blues,Toronto Maple Leafs,0,Enterprise Center,St. Louis,False,,,52,1538
+401893211,2,2027-01-24T00:30Z,STATUS_SCHEDULED,NYI,SEA,New York Islanders,Seattle Kraken,0,UBS Arena,Elmont,False,,,62,1682
+401893212,2,2027-01-24T00:30Z,STATUS_SCHEDULED,PHI,NJ,Philadelphia Flyers,New Jersey Devils,0,Xfinity Mobile Arena,Philadelphia,False,,,71,1055
+401893213,2,2027-01-24T01:00Z,STATUS_SCHEDULED,MIN,NYR,Minnesota Wild,New York Rangers,0,Grand Casino Arena,Saint Paul,False,,,129,1130
+401893214,2,2027-01-24T02:00Z,STATUS_SCHEDULED,UTA,BOS,Utah Mammoth,Boston Bruins,0,Delta Center,Salt Lake City,False,,,150,1242
+401893215,2,2027-01-24T03:00Z,STATUS_SCHEDULED,SJ,EDM,San Jose Sharks,Edmonton Oilers,0,SAP Center at San Jose,San Jose,False,,,76,1661
+401893216,2,2027-01-24T20:00Z,STATUS_SCHEDULED,WPG,BUF,Winnipeg Jets,Buffalo Sabres,0,Canada Life Centre,Winnipeg,False,,,55,720
+401893217,2,2027-01-24T22:00Z,STATUS_SCHEDULED,CBJ,ANA,Columbus Blue Jackets,Anaheim Ducks,0,Nationwide Arena,Columbus,False,,,35,1116
+401893218,2,2027-01-24T22:00Z,STATUS_SCHEDULED,COL,DAL,Colorado Avalanche,Dallas Stars,0,Ball Arena,Denver,False,,,87,1767
+401893219,2,2027-01-24T23:00Z,STATUS_SCHEDULED,FLA,LA,Florida Panthers,Los Angeles Kings,0,Amerant Bank Arena,Sunrise,False,,,32,2710
+401893220,2,2027-01-25T00:00Z,STATUS_SCHEDULED,NJ,WSH,New Jersey Devils,Washington Capitals,0,Prudential Center,Newark,False,,,72,2154
+401893221,2,2027-01-25T00:00Z,STATUS_SCHEDULED,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,0,United Center,Chicago,False,,,56,3053
+401893222,2,2027-01-26T00:00Z,STATUS_SCHEDULED,DET,PIT,Detroit Red Wings,Pittsburgh Penguins,0,Little Caesars Arena,Detroit,False,,,33,1780
+401893223,2,2027-01-26T00:00Z,STATUS_SCHEDULED,NYR,SEA,New York Rangers,Seattle Kraken,0,Madison Square Garden,New York,False,,,86,1737
+401893224,2,2027-01-26T00:30Z,STATUS_SCHEDULED,OTT,CAR,Ottawa Senators,Carolina Hurricanes,0,Canadian Tire Centre,Ottawa,False,,,28,955
+401893225,2,2027-01-26T02:00Z,STATUS_SCHEDULED,UTA,MIN,Utah Mammoth,Minnesota Wild,0,Delta Center,Salt Lake City,False,,,70,1367
+401893226,2,2027-01-27T00:00Z,STATUS_SCHEDULED,BOS,CBJ,Boston Bruins,Columbus Blue Jackets,0,TD Garden,Boston,False,,,69,1987
+401893227,2,2027-01-27T00:00Z,STATUS_SCHEDULED,TOR,CGY,Toronto Maple Leafs,Calgary Flames,0,Scotiabank Arena,Toronto,False,,,411,7
+401893228,2,2027-01-27T00:00Z,STATUS_SCHEDULED,MTL,CAR,Montreal Canadiens,Carolina Hurricanes,0,Bell Centre,Montreal,False,,,180,1041
+401893229,2,2027-01-27T00:00Z,STATUS_SCHEDULED,TB,LA,Tampa Bay Lightning,Los Angeles Kings,0,Benchmark International Arena,Tampa,False,,,35,1440
+401893230,2,2027-01-27T00:00Z,STATUS_SCHEDULED,NJ,SEA,New Jersey Devils,Seattle Kraken,0,Prudential Center,Newark,False,,,33,1854
+401893231,2,2027-01-27T00:00Z,STATUS_SCHEDULED,PHI,FLA,Philadelphia Flyers,Florida Panthers,0,Xfinity Mobile Arena,Philadelphia,False,,,38,1210
+401893232,2,2027-01-27T00:00Z,STATUS_SCHEDULED,PIT,NYI,Pittsburgh Penguins,New York Islanders,0,PPG Paints Arena,Pittsburgh,False,,,45,1639
+401893233,2,2027-01-27T01:00Z,STATUS_SCHEDULED,STL,CHI,St. Louis Blues,Chicago Blackhawks,0,Enterprise Center,St. Louis,False,Disney+|ESPN+|Hulu,,36,1440
+401893234,2,2027-01-27T01:00Z,STATUS_SCHEDULED,NSH,VGK,Nashville Predators,Vegas Golden Knights,0,Bridgestone Arena,Nashville,False,,,18,3537
+401893235,2,2027-01-27T01:00Z,STATUS_SCHEDULED,DAL,ANA,Dallas Stars,Anaheim Ducks,0,American Airlines Center,Dallas,False,,,38,1486
+401893236,2,2027-01-27T01:00Z,STATUS_SCHEDULED,MIN,VAN,Minnesota Wild,Vancouver Canucks,0,Grand Casino Arena,Saint Paul,False,,,82,1228
+401893237,2,2027-01-27T02:00Z,STATUS_SCHEDULED,COL,EDM,Colorado Avalanche,Edmonton Oilers,0,Ball Arena,Denver,False,,,67,1638
+401893238,2,2027-01-28T00:30Z,STATUS_SCHEDULED,DET,TOR,Detroit Red Wings,Toronto Maple Leafs,0,Little Caesars Arena,Detroit,False,,,58,2249
+401893239,2,2027-01-28T00:30Z,STATUS_SCHEDULED,NYR,FLA,New York Rangers,Florida Panthers,0,Madison Square Garden,New York,False,TNT,,89,1801
+401893240,2,2027-01-28T02:00Z,STATUS_SCHEDULED,UTA,BUF,Utah Mammoth,Buffalo Sabres,0,Delta Center,Salt Lake City,False,,,38,1568
+401893243,2,2027-01-28T23:30Z,STATUS_SCHEDULED,CAR,NYI,Carolina Hurricanes,New York Islanders,0,Lenovo Center,Raleigh,False,TNT|truTV,,70,1129
+401893241,2,2027-01-29T00:00Z,STATUS_SCHEDULED,OTT,BOS,Ottawa Senators,Boston Bruins,0,Canadian Tire Centre,Ottawa,False,,,35,645
+401893244,2,2027-01-29T00:00Z,STATUS_SCHEDULED,CBJ,WPG,Columbus Blue Jackets,Winnipeg Jets,0,Nationwide Arena,Columbus,False,,,15,1272
+401893242,2,2027-01-29T00:30Z,STATUS_SCHEDULED,PHI,LA,Philadelphia Flyers,Los Angeles Kings,0,Xfinity Mobile Arena,Philadelphia,False,Disney+|ESPN+|Hulu,,43,1377
+401893245,2,2027-01-29T01:00Z,STATUS_SCHEDULED,STL,COL,St. Louis Blues,Colorado Avalanche,0,Enterprise Center,St. Louis,False,,,32,1671
+401893246,2,2027-01-29T01:00Z,STATUS_SCHEDULED,DAL,VAN,Dallas Stars,Vancouver Canucks,0,American Airlines Center,Dallas,False,,,35,1503
+401893247,2,2027-01-29T01:00Z,STATUS_SCHEDULED,CGY,MTL,Calgary Flames,Montreal Canadiens,0,Scotiabank Saddledome,Calgary,False,,,106,1034
+401893249,2,2027-01-29T01:00Z,STATUS_SCHEDULED,MIN,SEA,Minnesota Wild,Seattle Kraken,0,Grand Casino Arena,Saint Paul,False,,,74,1350
+401893248,2,2027-01-29T02:00Z,STATUS_SCHEDULED,EDM,NJ,Edmonton Oilers,New Jersey Devils,0,Rogers Place,Edmonton,False,TNT|truTV,,53,846
+401893250,2,2027-01-29T03:00Z,STATUS_SCHEDULED,VGK,BUF,Vegas Golden Knights,Buffalo Sabres,0,T-Mobile Arena,Las Vegas,False,,,43,2374
+401893251,2,2027-01-29T03:00Z,STATUS_SCHEDULED,ANA,CHI,Anaheim Ducks,Chicago Blackhawks,0,Honda Center,Anaheim,False,Disney+|ESPN+|Hulu,,88,95
+401893252,2,2027-01-29T03:00Z,STATUS_SCHEDULED,SJ,NSH,San Jose Sharks,Nashville Predators,0,SAP Center at San Jose,San Jose,False,,,41,1805
+401893253,2,2027-01-30T00:00Z,STATUS_SCHEDULED,DET,FLA,Detroit Red Wings,Florida Panthers,0,Little Caesars Arena,Detroit,False,,,47,1799
+401893254,2,2027-01-30T00:00Z,STATUS_SCHEDULED,PIT,NYR,Pittsburgh Penguins,New York Rangers,0,PPG Paints Arena,Pittsburgh,False,,,86,1178
+401893255,2,2027-01-30T02:00Z,STATUS_SCHEDULED,UTA,WSH,Utah Mammoth,Washington Capitals,0,Delta Center,Salt Lake City,False,,,124,1401
+401893256,2,2027-01-30T18:00Z,STATUS_SCHEDULED,PHI,WPG,Philadelphia Flyers,Winnipeg Jets,0,Xfinity Mobile Arena,Philadelphia,False,,,67,1630
+401893257,2,2027-01-30T20:30Z,STATUS_SCHEDULED,STL,VAN,St. Louis Blues,Vancouver Canucks,0,Enterprise Center,St. Louis,False,,,49,1251
+401893258,2,2027-01-30T20:30Z,STATUS_SCHEDULED,CGY,NJ,Calgary Flames,New Jersey Devils,0,Scotiabank Saddledome,Calgary,False,,,39,1277
+401893259,2,2027-01-30T21:00Z,STATUS_SCHEDULED,SJ,CHI,San Jose Sharks,Chicago Blackhawks,0,SAP Center at San Jose,San Jose,False,,,78,1471
+401893260,2,2027-01-30T22:00Z,STATUS_SCHEDULED,COL,BUF,Colorado Avalanche,Buffalo Sabres,0,Ball Arena,Denver,False,,,83,1721
+401893261,2,2027-01-31T00:00Z,STATUS_SCHEDULED,BOS,TOR,Boston Bruins,Toronto Maple Leafs,0,TD Garden,Boston,False,,,182,1491
+401893262,2,2027-01-31T00:00Z,STATUS_SCHEDULED,OTT,NYR,Ottawa Senators,New York Rangers,0,Canadian Tire Centre,Ottawa,False,,,41,1036
+401893263,2,2027-01-31T00:00Z,STATUS_SCHEDULED,TB,NYI,Tampa Bay Lightning,New York Islanders,0,Benchmark International Arena,Tampa,False,,,79,1660
+401893264,2,2027-01-31T00:00Z,STATUS_SCHEDULED,CAR,LA,Carolina Hurricanes,Los Angeles Kings,0,Lenovo Center,Raleigh,False,,,69,756
+401893265,2,2027-01-31T00:00Z,STATUS_SCHEDULED,CBJ,DET,Columbus Blue Jackets,Detroit Red Wings,0,Nationwide Arena,Columbus,False,,,53,792
+401893266,2,2027-01-31T00:00Z,STATUS_SCHEDULED,EDM,MTL,Edmonton Oilers,Montreal Canadiens,0,Rogers Place,Edmonton,False,,,211,499
+401893267,2,2027-01-31T02:00Z,STATUS_SCHEDULED,MIN,DAL,Minnesota Wild,Dallas Stars,0,Grand Casino Arena,Saint Paul,False,,,143,879
+401893268,2,2027-01-31T03:00Z,STATUS_SCHEDULED,VGK,WSH,Vegas Golden Knights,Washington Capitals,0,T-Mobile Arena,Las Vegas,False,,,90,2376
+401893269,2,2027-01-31T03:00Z,STATUS_SCHEDULED,ANA,NSH,Anaheim Ducks,Nashville Predators,0,Honda Center,Anaheim,False,,,123,967
+401893270,2,2027-01-31T17:00Z,STATUS_SCHEDULED,PIT,PHI,Pittsburgh Penguins,Philadelphia Flyers,0,PPG Paints Arena,Pittsburgh,False,ABC,,102,1060
+401893271,2,2027-01-31T21:00Z,STATUS_SCHEDULED,SEA,NJ,Seattle Kraken,New Jersey Devils,0,Climate Pledge Arena,Seattle,False,,,81,1079
+401893272,2,2027-02-01T01:00Z,STATUS_SCHEDULED,UTA,NSH,Utah Mammoth,Nashville Predators,0,Delta Center,Salt Lake City,False,,,68,1569
+401893273,2,2027-02-01T19:00Z,STATUS_SCHEDULED,FLA,NYI,Florida Panthers,New York Islanders,0,Amerant Bank Arena,Sunrise,False,,,21,2735
+401893274,2,2027-02-02T00:30Z,STATUS_SCHEDULED,CGY,VGK,Calgary Flames,Vegas Golden Knights,0,Scotiabank Saddledome,Calgary,False,,,26,1237
+401893275,2,2027-02-02T01:30Z,STATUS_SCHEDULED,VAN,MTL,Vancouver Canucks,Montreal Canadiens,0,Rogers Arena,Vancouver,False,,,102,1222
+401893276,2,2027-02-02T23:00Z,STATUS_SCHEDULED,WSH,WPG,Washington Capitals,Winnipeg Jets,0,Capital One Arena,Washington,False,,,42,1990
+401893277,2,2027-02-03T00:00Z,STATUS_SCHEDULED,PIT,TB,Pittsburgh Penguins,Tampa Bay Lightning,0,PPG Paints Arena,Pittsburgh,False,,,40,976
+401893278,2,2027-02-03T02:00Z,STATUS_SCHEDULED,UTA,NSH,Utah Mammoth,Nashville Predators,0,Delta Center,Salt Lake City,False,,,60,1594
+401893279,2,2027-02-04T00:00Z,STATUS_SCHEDULED,BUF,NYI,Buffalo Sabres,New York Islanders,0,KeyBank Center,Buffalo,False,,,39,1970
+401893280,2,2027-02-04T00:00Z,STATUS_SCHEDULED,FLA,WSH,Florida Panthers,Washington Capitals,0,Amerant Bank Arena,Sunrise,False,,,72,3107
+401893281,2,2027-02-04T00:30Z,STATUS_SCHEDULED,NYR,WPG,New York Rangers,Winnipeg Jets,0,Madison Square Garden,New York,False,,,80,1905
+401893282,2,2027-02-04T00:30Z,STATUS_SCHEDULED,PHI,TB,Philadelphia Flyers,Tampa Bay Lightning,0,Xfinity Mobile Arena,Philadelphia,False,TNT|truTV,,47,1237
+401893283,2,2027-02-04T02:00Z,STATUS_SCHEDULED,CGY,UTA,Calgary Flames,Utah Mammoth,0,Scotiabank Saddledome,Calgary,False,,,411,7
+401893284,2,2027-02-04T02:00Z,STATUS_SCHEDULED,EDM,VGK,Edmonton Oilers,Vegas Golden Knights,0,Rogers Place,Edmonton,False,,,63,1142
+401893285,2,2027-02-04T02:00Z,STATUS_SCHEDULED,VAN,NJ,Vancouver Canucks,New Jersey Devils,0,Rogers Arena,Vancouver,False,,,40,1392
+401893286,2,2027-02-04T02:40Z,STATUS_SCHEDULED,SEA,MTL,Seattle Kraken,Montreal Canadiens,0,Climate Pledge Arena,Seattle,False,,,67,1426
+401893287,2,2027-02-09T00:30Z,STATUS_SCHEDULED,TOR,CBJ,Toronto Maple Leafs,Columbus Blue Jackets,0,Scotiabank Arena,Toronto,False,,,94,1115
+401893288,2,2027-02-09T01:00Z,STATUS_SCHEDULED,DAL,LA,Dallas Stars,Los Angeles Kings,0,American Airlines Center,Dallas,False,,,33,1220
+401893289,2,2027-02-10T00:00Z,STATUS_SCHEDULED,OTT,CBJ,Ottawa Senators,Columbus Blue Jackets,0,Canadian Tire Centre,Ottawa,False,,,25,1102
+401893290,2,2027-02-10T00:30Z,STATUS_SCHEDULED,CAR,COL,Carolina Hurricanes,Colorado Avalanche,0,Lenovo Center,Raleigh,False,Disney+|ESPN+|Hulu,,76,1277
+401893291,2,2027-02-10T01:00Z,STATUS_SCHEDULED,STL,LA,St. Louis Blues,Los Angeles Kings,0,Enterprise Center,St. Louis,False,,,19,1797
+401893292,2,2027-02-10T03:00Z,STATUS_SCHEDULED,ANA,DET,Anaheim Ducks,Detroit Red Wings,0,Honda Center,Anaheim,False,,,49,1159
+401893293,2,2027-02-11T00:30Z,STATUS_SCHEDULED,TOR,BOS,Toronto Maple Leafs,Boston Bruins,0,Scotiabank Arena,Toronto,False,TNT|truTV,,130,1018
+401893294,2,2027-02-11T03:00Z,STATUS_SCHEDULED,SJ,CHI,San Jose Sharks,Chicago Blackhawks,0,SAP Center at San Jose,San Jose,False,TNT|truTV,,36,1281
+401893295,2,2027-02-12T00:00Z,STATUS_SCHEDULED,CBJ,OTT,Columbus Blue Jackets,Ottawa Senators,0,Nationwide Arena,Columbus,False,,,16,1341
+401893296,2,2027-02-12T00:30Z,STATUS_SCHEDULED,CAR,MIN,Carolina Hurricanes,Minnesota Wild,0,Lenovo Center,Raleigh,False,TNT|truTV,,86,2236
+401893297,2,2027-02-12T03:00Z,STATUS_SCHEDULED,ANA,CHI,Anaheim Ducks,Chicago Blackhawks,0,Honda Center,Anaheim,False,,,44,1189
+401893298,2,2027-02-12T03:00Z,STATUS_SCHEDULED,LA,DET,Los Angeles Kings,Detroit Red Wings,0,crypto.com Arena,Los Angeles,False,,,57,2901
+401893299,2,2027-02-13T00:00Z,STATUS_SCHEDULED,TB,DAL,Tampa Bay Lightning,Dallas Stars,0,Benchmark International Arena,Tampa,False,,,45,1478
+401893300,2,2027-02-13T00:00Z,STATUS_SCHEDULED,FLA,COL,Florida Panthers,Colorado Avalanche,0,Amerant Bank Arena,Sunrise,False,,,41,2711
+401893301,2,2027-02-13T00:00Z,STATUS_SCHEDULED,NYR,NYI,New York Rangers,New York Islanders,0,Madison Square Garden,New York,False,,,169,1566
+401893302,2,2027-02-13T01:00Z,STATUS_SCHEDULED,EDM,STL,Edmonton Oilers,St. Louis Blues,0,Rogers Place,Edmonton,False,,,69,1195
+401893303,2,2027-02-13T02:00Z,STATUS_SCHEDULED,UTA,CGY,Utah Mammoth,Calgary Flames,0,Delta Center,Salt Lake City,False,,,89,1521
+401893304,2,2027-02-13T18:00Z,STATUS_SCHEDULED,MTL,WSH,Montreal Canadiens,Washington Capitals,0,Bell Centre,Montreal,False,,,277,1511
+401893305,2,2027-02-13T18:00Z,STATUS_SCHEDULED,NSH,ANA,Nashville Predators,Anaheim Ducks,0,Bridgestone Arena,Nashville,False,,,53,3252
+401893306,2,2027-02-13T21:00Z,STATUS_SCHEDULED,SJ,DET,San Jose Sharks,Detroit Red Wings,0,SAP Center at San Jose,San Jose,False,,,66,1282
+401893307,2,2027-02-13T23:00Z,STATUS_SCHEDULED,FLA,DAL,Florida Panthers,Dallas Stars,0,Amerant Bank Arena,Sunrise,False,,,44,2518
+401893308,2,2027-02-13T23:00Z,STATUS_SCHEDULED,LA,CHI,Los Angeles Kings,Chicago Blackhawks,0,crypto.com Arena,Los Angeles,False,,,74,2366
+401893309,2,2027-02-14T00:00Z,STATUS_SCHEDULED,BOS,CBJ,Boston Bruins,Columbus Blue Jackets,0,TD Garden,Boston,False,,,69,1967
+401893310,2,2027-02-14T00:00Z,STATUS_SCHEDULED,OTT,TOR,Ottawa Senators,Toronto Maple Leafs,0,Canadian Tire Centre,Ottawa,False,,,136,1025
+401893311,2,2027-02-14T00:00Z,STATUS_SCHEDULED,TB,COL,Tampa Bay Lightning,Colorado Avalanche,0,Benchmark International Arena,Tampa,False,,,80,1250
+401893312,2,2027-02-14T00:00Z,STATUS_SCHEDULED,NYI,MIN,New York Islanders,Minnesota Wild,0,UBS Arena,Elmont,False,,,96,1303
+401893313,2,2027-02-14T00:00Z,STATUS_SCHEDULED,CAR,BUF,Carolina Hurricanes,Buffalo Sabres,0,Lenovo Center,Raleigh,False,,,99,3057
+401893314,2,2027-02-14T00:00Z,STATUS_SCHEDULED,EDM,PIT,Edmonton Oilers,Pittsburgh Penguins,0,Rogers Place,Edmonton,False,,,148,729
+401893315,2,2027-02-14T00:30Z,STATUS_SCHEDULED,PHI,NJ,Philadelphia Flyers,New Jersey Devils,0,Xfinity Mobile Arena,Philadelphia,False,,,55,1380
+401893316,2,2027-02-14T03:00Z,STATUS_SCHEDULED,VAN,WPG,Vancouver Canucks,Winnipeg Jets,0,Rogers Arena,Vancouver,False,,,63,1441
+401893317,2,2027-02-14T03:00Z,STATUS_SCHEDULED,VGK,CGY,Vegas Golden Knights,Calgary Flames,0,T-Mobile Arena,Las Vegas,False,,,60,2430
+401893318,2,2027-02-14T03:00Z,STATUS_SCHEDULED,SEA,STL,Seattle Kraken,St. Louis Blues,0,Climate Pledge Arena,Seattle,False,,,93,1543
+401893319,2,2027-02-14T18:00Z,STATUS_SCHEDULED,MTL,NYR,Montreal Canadiens,New York Rangers,0,Bell Centre,Montreal,False,,,223,1346
+401893320,2,2027-02-14T18:00Z,STATUS_SCHEDULED,WSH,UTA,Washington Capitals,Utah Mammoth,0,Capital One Arena,Washington,False,,,,
+401893321,2,2027-02-15T19:00Z,STATUS_SCHEDULED,BOS,ANA,Boston Bruins,Anaheim Ducks,0,TD Garden,Boston,False,,,69,1968
+401893322,2,2027-02-15T20:00Z,STATUS_SCHEDULED,NYI,UTA,New York Islanders,Utah Mammoth,0,UBS Arena,Elmont,False,,,40,1477
+401893324,2,2027-02-15T20:00Z,STATUS_SCHEDULED,COL,CBJ,Colorado Avalanche,Columbus Blue Jackets,0,Ball Arena,Denver,False,,,60,2077
+401893325,2,2027-02-15T21:00Z,STATUS_SCHEDULED,SEA,PIT,Seattle Kraken,Pittsburgh Penguins,0,Climate Pledge Arena,Seattle,False,,,91,1804
+401893323,2,2027-02-15T23:00Z,STATUS_SCHEDULED,NYR,BUF,New York Rangers,Buffalo Sabres,0,Madison Square Garden,New York,False,,,111,1871
+401893326,2,2027-02-16T00:30Z,STATUS_SCHEDULED,MIN,OTT,Minnesota Wild,Ottawa Senators,0,Grand Casino Arena,Saint Paul,False,,,85,1259
+401893327,2,2027-02-16T00:30Z,STATUS_SCHEDULED,SJ,WPG,San Jose Sharks,Winnipeg Jets,0,SAP Center at San Jose,San Jose,False,,,45,1261
+401893328,2,2027-02-16T01:00Z,STATUS_SCHEDULED,STL,PHI,St. Louis Blues,Philadelphia Flyers,0,Enterprise Center,St. Louis,False,,,21,1838
+401893329,2,2027-02-16T03:00Z,STATUS_SCHEDULED,VGK,DET,Vegas Golden Knights,Detroit Red Wings,0,T-Mobile Arena,Las Vegas,False,,,60,2450
+401893330,2,2027-02-16T03:00Z,STATUS_SCHEDULED,LA,CGY,Los Angeles Kings,Calgary Flames,0,crypto.com Arena,Los Angeles,False,,,50,2910
+401893331,2,2027-02-17T00:00Z,STATUS_SCHEDULED,TOR,CAR,Toronto Maple Leafs,Carolina Hurricanes,0,Scotiabank Arena,Toronto,False,,,116,1034
+401893333,2,2027-02-17T00:00Z,STATUS_SCHEDULED,WSH,ANA,Washington Capitals,Anaheim Ducks,0,Capital One Arena,Washington,False,,,,
+401893332,2,2027-02-17T00:30Z,STATUS_SCHEDULED,TB,FLA,Tampa Bay Lightning,Florida Panthers,0,Benchmark International Arena,Tampa,False,Disney+|ESPN+|Hulu,,53,1259
+401893334,2,2027-02-17T01:00Z,STATUS_SCHEDULED,NSH,NJ,Nashville Predators,New Jersey Devils,0,Bridgestone Arena,Nashville,False,,,21,3387
+401893335,2,2027-02-17T01:00Z,STATUS_SCHEDULED,DAL,MIN,Dallas Stars,Minnesota Wild,0,American Airlines Center,Dallas,False,,,36,1569
+401893336,2,2027-02-17T02:00Z,STATUS_SCHEDULED,VAN,PIT,Vancouver Canucks,Pittsburgh Penguins,0,Rogers Arena,Vancouver,False,,,67,1396
+401893337,2,2027-02-18T00:30Z,STATUS_SCHEDULED,CHI,STL,Chicago Blackhawks,St. Louis Blues,0,United Center,Chicago,False,,,34,2517
+401893338,2,2027-02-18T00:30Z,STATUS_SCHEDULED,WPG,LA,Winnipeg Jets,Los Angeles Kings,0,Canada Life Centre,Winnipeg,False,,,57,766
+401893339,2,2027-02-18T02:00Z,STATUS_SCHEDULED,UTA,CBJ,Utah Mammoth,Columbus Blue Jackets,0,Delta Center,Salt Lake City,False,,,58,1486
+401893340,2,2027-02-18T02:00Z,STATUS_SCHEDULED,CGY,BOS,Calgary Flames,Boston Bruins,0,Scotiabank Saddledome,Calgary,False,,,32,1340
+401893341,2,2027-02-18T02:00Z,STATUS_SCHEDULED,EDM,COL,Edmonton Oilers,Colorado Avalanche,0,Rogers Place,Edmonton,False,TNT,,87,899
+401893342,2,2027-02-18T02:40Z,STATUS_SCHEDULED,SEA,OTT,Seattle Kraken,Ottawa Senators,0,Climate Pledge Arena,Seattle,False,,,49,1495
+401893343,2,2027-02-19T00:00Z,STATUS_SCHEDULED,BUF,CAR,Buffalo Sabres,Carolina Hurricanes,0,KeyBank Center,Buffalo,False,,,46,1431
+401893344,2,2027-02-19T00:00Z,STATUS_SCHEDULED,DET,MTL,Detroit Red Wings,Montreal Canadiens,0,Little Caesars Arena,Detroit,False,,,98,1793
+401893345,2,2027-02-19T00:00Z,STATUS_SCHEDULED,TB,ANA,Tampa Bay Lightning,Anaheim Ducks,0,Benchmark International Arena,Tampa,False,,,32,1452
+401893346,2,2027-02-19T00:00Z,STATUS_SCHEDULED,FLA,NJ,Florida Panthers,New Jersey Devils,0,Amerant Bank Arena,Sunrise,False,,,23,2445
+401893347,2,2027-02-19T00:00Z,STATUS_SCHEDULED,NYI,NYR,New York Islanders,New York Rangers,0,UBS Arena,Elmont,False,,,152,1482
+401893348,2,2027-02-19T01:00Z,STATUS_SCHEDULED,NSH,TOR,Nashville Predators,Toronto Maple Leafs,0,Bridgestone Arena,Nashville,False,,,41,3159
+401893350,2,2027-02-19T01:00Z,STATUS_SCHEDULED,MIN,LA,Minnesota Wild,Los Angeles Kings,0,Grand Casino Arena,Saint Paul,False,,,76,1346
+401893349,2,2027-02-19T02:00Z,STATUS_SCHEDULED,DAL,PHI,Dallas Stars,Philadelphia Flyers,0,American Airlines Center,Dallas,False,ESPN,,36,1448
+401893351,2,2027-02-19T02:00Z,STATUS_SCHEDULED,VAN,OTT,Vancouver Canucks,Ottawa Senators,0,Rogers Arena,Vancouver,False,,,39,1257
+401893352,2,2027-02-19T03:00Z,STATUS_SCHEDULED,VGK,CBJ,Vegas Golden Knights,Columbus Blue Jackets,0,T-Mobile Arena,Las Vegas,False,,,51,2773
+401893353,2,2027-02-20T00:00Z,STATUS_SCHEDULED,WSH,SJ,Washington Capitals,San Jose Sharks,0,Capital One Arena,Washington,False,,,,
+401893354,2,2027-02-20T00:00Z,STATUS_SCHEDULED,CAR,DET,Carolina Hurricanes,Detroit Red Wings,0,Lenovo Center,Raleigh,False,,,79,3067
+401893355,2,2027-02-20T00:00Z,STATUS_SCHEDULED,WPG,STL,Winnipeg Jets,St. Louis Blues,0,Canada Life Centre,Winnipeg,False,,,66,776
+401893356,2,2027-02-20T01:00Z,STATUS_SCHEDULED,CGY,PIT,Calgary Flames,Pittsburgh Penguins,0,Scotiabank Saddledome,Calgary,False,,,71,1167
+401893357,2,2027-02-20T01:00Z,STATUS_SCHEDULED,EDM,BOS,Edmonton Oilers,Boston Bruins,0,Rogers Place,Edmonton,False,,,90,945
+401893358,2,2027-02-20T02:00Z,STATUS_SCHEDULED,UTA,SEA,Utah Mammoth,Seattle Kraken,0,Delta Center,Salt Lake City,False,ESPN,,85,1520
+401893359,2,2027-02-20T17:30Z,STATUS_SCHEDULED,PHI,NYR,Philadelphia Flyers,New York Rangers,0,Xfinity Mobile Arena,Philadelphia,False,ABC,,90,1215
+401893360,2,2027-02-20T18:30Z,STATUS_SCHEDULED,NJ,BUF,New Jersey Devils,Buffalo Sabres,0,Prudential Center,Newark,False,,,75,1513
+401893361,2,2027-02-20T20:00Z,STATUS_SCHEDULED,CHI,MIN,Chicago Blackhawks,Minnesota Wild,0,United Center,Chicago,False,ABC,,78,1788
+401893362,2,2027-02-20T22:00Z,STATUS_SCHEDULED,FLA,ANA,Florida Panthers,Anaheim Ducks,0,Amerant Bank Arena,Sunrise,False,,,41,2518
+401893363,2,2027-02-20T22:00Z,STATUS_SCHEDULED,CBJ,NSH,Columbus Blue Jackets,Nashville Predators,0,Nationwide Arena,Columbus,False,,,40,1137
+401893364,2,2027-02-21T00:00Z,STATUS_SCHEDULED,MTL,NYI,Montreal Canadiens,New York Islanders,0,Bell Centre,Montreal,False,,,204,1820
+401893365,2,2027-02-21T00:00Z,STATUS_SCHEDULED,TB,TOR,Tampa Bay Lightning,Toronto Maple Leafs,0,Benchmark International Arena,Tampa,False,,,74,1487
+401891813,2,2027-02-21T01:00Z,STATUS_SCHEDULED,DAL,VGK,Dallas Stars,Vegas Golden Knights,0,AT&T Stadium,Arlington,False,ABC,Navy Federal Credit Union Stadium Series,76,6691
+401893366,2,2027-02-21T03:00Z,STATUS_SCHEDULED,VAN,COL,Vancouver Canucks,Colorado Avalanche,0,Rogers Arena,Vancouver,False,,,68,1466
+401893367,2,2027-02-21T03:30Z,STATUS_SCHEDULED,LA,SEA,Los Angeles Kings,Seattle Kraken,0,crypto.com Arena,Los Angeles,False,,,57,2881
+401893368,2,2027-02-21T18:00Z,STATUS_SCHEDULED,CAR,NYR,Carolina Hurricanes,New York Rangers,0,Lenovo Center,Raleigh,False,TNT,,102,1688
+401893369,2,2027-02-21T20:30Z,STATUS_SCHEDULED,DET,BUF,Detroit Red Wings,Buffalo Sabres,0,Little Caesars Arena,Detroit,False,TNT,,55,1365
+401893374,2,2027-02-21T22:00Z,STATUS_SCHEDULED,WPG,PIT,Winnipeg Jets,Pittsburgh Penguins,0,Canada Life Centre,Winnipeg,False,,,82,569
+401893370,2,2027-02-21T23:00Z,STATUS_SCHEDULED,CHI,NJ,Chicago Blackhawks,New Jersey Devils,0,United Center,Chicago,False,,,46,2480
+401893371,2,2027-02-21T23:00Z,STATUS_SCHEDULED,FLA,SJ,Florida Panthers,San Jose Sharks,0,Amerant Bank Arena,Sunrise,False,,,32,2639
+401893372,2,2027-02-21T23:00Z,STATUS_SCHEDULED,WSH,NSH,Washington Capitals,Nashville Predators,0,Capital One Arena,Washington,False,,,84,1781
+401893373,2,2027-02-21T23:00Z,STATUS_SCHEDULED,STL,UTA,St. Louis Blues,Utah Mammoth,0,Enterprise Center,St. Louis,False,,,33,1713
+401893375,2,2027-02-22T00:00Z,STATUS_SCHEDULED,CGY,OTT,Calgary Flames,Ottawa Senators,0,Scotiabank Saddledome,Calgary,False,,,38,1342
+401893376,2,2027-02-22T01:00Z,STATUS_SCHEDULED,VAN,BOS,Vancouver Canucks,Boston Bruins,0,Rogers Arena,Vancouver,False,,,58,1411
+401893377,2,2027-02-22T19:00Z,STATUS_SCHEDULED,PHI,MTL,Philadelphia Flyers,Montreal Canadiens,0,Xfinity Mobile Arena,Philadelphia,False,,,45,1480
+401893378,2,2027-02-23T00:00Z,STATUS_SCHEDULED,CBJ,NYI,Columbus Blue Jackets,New York Islanders,0,Nationwide Arena,Columbus,False,,,15,1297
+401893379,2,2027-02-23T00:30Z,STATUS_SCHEDULED,EDM,OTT,Edmonton Oilers,Ottawa Senators,0,Rogers Place,Edmonton,False,,,53,1112
+401893380,2,2027-02-23T02:00Z,STATUS_SCHEDULED,COL,VGK,Colorado Avalanche,Vegas Golden Knights,0,Ball Arena,Denver,False,,,42,2046
+401893381,2,2027-02-23T02:40Z,STATUS_SCHEDULED,SEA,BOS,Seattle Kraken,Boston Bruins,0,Climate Pledge Arena,Seattle,False,,,80,1504
+401893382,2,2027-02-24T00:00Z,STATUS_SCHEDULED,TOR,DET,Toronto Maple Leafs,Detroit Red Wings,0,Scotiabank Arena,Toronto,False,,,90,1116
+401893383,2,2027-02-24T00:00Z,STATUS_SCHEDULED,TB,SJ,Tampa Bay Lightning,San Jose Sharks,0,Benchmark International Arena,Tampa,False,,,34,1193
+401893385,2,2027-02-24T00:00Z,STATUS_SCHEDULED,WSH,NYR,Washington Capitals,New York Rangers,0,Capital One Arena,Washington,False,,,83,1983
+401893384,2,2027-02-24T00:30Z,STATUS_SCHEDULED,NJ,CAR,New Jersey Devils,Carolina Hurricanes,0,Prudential Center,Newark,False,Disney+|ESPN+|Hulu,,50,1710
+401893386,2,2027-02-24T01:00Z,STATUS_SCHEDULED,CHI,NYI,Chicago Blackhawks,New York Islanders,0,United Center,Chicago,False,,,24,2538
+401893387,2,2027-02-24T01:00Z,STATUS_SCHEDULED,NSH,WPG,Nashville Predators,Winnipeg Jets,0,Bridgestone Arena,Nashville,False,,,16,4733
+401893388,2,2027-02-24T01:00Z,STATUS_SCHEDULED,DAL,VAN,Dallas Stars,Vancouver Canucks,0,American Airlines Center,Dallas,False,,,28,1736
+401893389,2,2027-02-24T01:00Z,STATUS_SCHEDULED,MIN,PIT,Minnesota Wild,Pittsburgh Penguins,0,Grand Casino Arena,Saint Paul,False,,,83,1279
+401893390,2,2027-02-25T00:00Z,STATUS_SCHEDULED,PHI,BUF,Philadelphia Flyers,Buffalo Sabres,0,Xfinity Mobile Arena,Philadelphia,False,TNT,,50,2195
+401893391,2,2027-02-25T01:00Z,STATUS_SCHEDULED,UTA,CGY,Utah Mammoth,Calgary Flames,0,Delta Center,Salt Lake City,False,,,411,7
+401893392,2,2027-02-25T02:30Z,STATUS_SCHEDULED,VGK,FLA,Vegas Golden Knights,Florida Panthers,0,T-Mobile Arena,Las Vegas,False,TNT|truTV,,41,2681
+401893393,2,2027-02-25T03:00Z,STATUS_SCHEDULED,ANA,SEA,Anaheim Ducks,Seattle Kraken,0,Honda Center,Anaheim,False,,,44,1019
+401893394,2,2027-02-25T03:00Z,STATUS_SCHEDULED,LA,MTL,Los Angeles Kings,Montreal Canadiens,0,crypto.com Arena,Los Angeles,False,,,161,2024
+401893395,2,2027-02-26T00:00Z,STATUS_SCHEDULED,OTT,DET,Ottawa Senators,Detroit Red Wings,0,Canadian Tire Centre,Ottawa,False,,,28,1090
+401893396,2,2027-02-26T00:00Z,STATUS_SCHEDULED,PIT,TOR,Pittsburgh Penguins,Toronto Maple Leafs,0,PPG Paints Arena,Pittsburgh,False,,,81,1160
+401893397,2,2027-02-26T00:00Z,STATUS_SCHEDULED,CAR,SJ,Carolina Hurricanes,San Jose Sharks,0,Lenovo Center,Raleigh,False,,,99,1693
+401893398,2,2027-02-26T01:00Z,STATUS_SCHEDULED,BOS,WSH,Boston Bruins,Washington Capitals,0,TD Garden,Boston,False,ESPN,,69,2332
+401893399,2,2027-02-26T01:00Z,STATUS_SCHEDULED,STL,VAN,St. Louis Blues,Vancouver Canucks,0,Enterprise Center,St. Louis,False,,,24,1842
+401893400,2,2027-02-26T01:00Z,STATUS_SCHEDULED,NSH,EDM,Nashville Predators,Edmonton Oilers,0,Bridgestone Arena,Nashville,False,,,21,4108
+401893401,2,2027-02-26T01:00Z,STATUS_SCHEDULED,DAL,TB,Dallas Stars,Tampa Bay Lightning,0,American Airlines Center,Dallas,False,,,35,1289
+401893402,2,2027-02-26T02:00Z,STATUS_SCHEDULED,COL,WPG,Colorado Avalanche,Winnipeg Jets,0,Ball Arena,Denver,False,,,42,1919
+401893403,2,2027-02-27T00:00Z,STATUS_SCHEDULED,NYI,PHI,New York Islanders,Philadelphia Flyers,0,UBS Arena,Elmont,False,,,45,1721
+401893404,2,2027-02-27T00:00Z,STATUS_SCHEDULED,NYR,WSH,New York Rangers,Washington Capitals,0,Madison Square Garden,New York,False,,,180,1740
+401893405,2,2027-02-27T00:00Z,STATUS_SCHEDULED,CBJ,NJ,Columbus Blue Jackets,New Jersey Devils,0,Nationwide Arena,Columbus,False,,,34,1229
+401893406,2,2027-02-27T00:30Z,STATUS_SCHEDULED,BUF,OTT,Buffalo Sabres,Ottawa Senators,0,KeyBank Center,Buffalo,False,,,64,1662
+401893407,2,2027-02-27T01:00Z,STATUS_SCHEDULED,CHI,LA,Chicago Blackhawks,Los Angeles Kings,0,United Center,Chicago,False,,,51,2643
+401893408,2,2027-02-27T02:00Z,STATUS_SCHEDULED,UTA,FLA,Utah Mammoth,Florida Panthers,0,Delta Center,Salt Lake City,False,,,86,1649
+401893409,2,2027-02-27T02:00Z,STATUS_SCHEDULED,VGK,ANA,Vegas Golden Knights,Anaheim Ducks,0,T-Mobile Arena,Las Vegas,False,,,78,2592
+401893410,2,2027-02-27T17:30Z,STATUS_SCHEDULED,BOS,DET,Boston Bruins,Detroit Red Wings,0,TD Garden,Boston,False,ABC,,158,1822
+401893411,2,2027-02-27T20:00Z,STATUS_SCHEDULED,DAL,EDM,Dallas Stars,Edmonton Oilers,0,American Airlines Center,Dallas,False,,,91,1449
+401893412,2,2027-02-27T21:00Z,STATUS_SCHEDULED,STL,MIN,St. Louis Blues,Minnesota Wild,0,Enterprise Center,St. Louis,False,,,62,1400
+401893413,2,2027-02-28T00:00Z,STATUS_SCHEDULED,BUF,TOR,Buffalo Sabres,Toronto Maple Leafs,0,KeyBank Center,Buffalo,False,,,127,1804
+401893414,2,2027-02-28T00:00Z,STATUS_SCHEDULED,PHI,SJ,Philadelphia Flyers,San Jose Sharks,0,Xfinity Mobile Arena,Philadelphia,False,,,76,1475
+401893415,2,2027-02-28T00:00Z,STATUS_SCHEDULED,CAR,TB,Carolina Hurricanes,Tampa Bay Lightning,0,Lenovo Center,Raleigh,False,,,99,2051
+401893416,2,2027-02-28T00:00Z,STATUS_SCHEDULED,CBJ,NYI,Columbus Blue Jackets,New York Islanders,0,Nationwide Arena,Columbus,False,,,37,1364
+401893417,2,2027-02-28T00:00Z,STATUS_SCHEDULED,COL,FLA,Colorado Avalanche,Florida Panthers,0,Ball Arena,Denver,False,,,86,1843
+401893418,2,2027-02-28T00:00Z,STATUS_SCHEDULED,ANA,MTL,Anaheim Ducks,Montreal Canadiens,0,Honda Center,Anaheim,False,,,71,1034
+401893419,2,2027-02-28T00:00Z,STATUS_SCHEDULED,SEA,WPG,Seattle Kraken,Winnipeg Jets,0,Climate Pledge Arena,Seattle,False,,,83,1419
+401893420,2,2027-02-28T01:00Z,STATUS_SCHEDULED,NSH,LA,Nashville Predators,Los Angeles Kings,0,Bridgestone Arena,Nashville,False,,,33,4070
+401893421,2,2027-02-28T03:00Z,STATUS_SCHEDULED,VAN,CGY,Vancouver Canucks,Calgary Flames,0,Rogers Arena,Vancouver,False,,,61,1363
+401893422,2,2027-02-28T18:00Z,STATUS_SCHEDULED,PIT,NYR,Pittsburgh Penguins,New York Rangers,0,PPG Paints Arena,Pittsburgh,False,TNT,,81,1203
+401893423,2,2027-02-28T20:30Z,STATUS_SCHEDULED,MIN,NJ,Minnesota Wild,New Jersey Devils,0,Grand Casino Arena,Saint Paul,False,TNT,,147,822
+401893424,2,2027-02-28T23:30Z,STATUS_SCHEDULED,CHI,COL,Chicago Blackhawks,Colorado Avalanche,0,United Center,Chicago,False,ESPN,,55,2695
+401893425,2,2027-03-01T00:00Z,STATUS_SCHEDULED,TB,UTA,Tampa Bay Lightning,Utah Mammoth,0,Benchmark International Arena,Tampa,False,,,40,1472
+401893426,2,2027-03-01T02:00Z,STATUS_SCHEDULED,STL,DAL,St. Louis Blues,Dallas Stars,0,Enterprise Center,St. Louis,False,ESPN,,42,1499
+401893427,2,2027-03-02T00:00Z,STATUS_SCHEDULED,TOR,DET,Toronto Maple Leafs,Detroit Red Wings,0,Scotiabank Arena,Toronto,False,,,96,1096
+401893428,2,2027-03-02T00:00Z,STATUS_SCHEDULED,NYI,WSH,New York Islanders,Washington Capitals,0,UBS Arena,Elmont,False,,,55,2128
+401893429,2,2027-03-02T00:00Z,STATUS_SCHEDULED,CBJ,CAR,Columbus Blue Jackets,Carolina Hurricanes,0,Nationwide Arena,Columbus,False,,,15,1219
+401893430,2,2027-03-02T00:00Z,STATUS_SCHEDULED,WPG,SEA,Winnipeg Jets,Seattle Kraken,0,Canada Life Centre,Winnipeg,False,,,43,825
+401893431,2,2027-03-02T01:30Z,STATUS_SCHEDULED,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,0,United Center,Chicago,False,,,35,2376
+401893432,2,2027-03-02T03:00Z,STATUS_SCHEDULED,LA,ANA,Los Angeles Kings,Anaheim Ducks,0,crypto.com Arena,Los Angeles,False,,,40,2455
+401893433,2,2027-03-02T03:00Z,STATUS_SCHEDULED,SJ,MTL,San Jose Sharks,Montreal Canadiens,0,SAP Center at San Jose,San Jose,False,,,40,1165
+401893434,2,2027-03-03T00:00Z,STATUS_SCHEDULED,BUF,PIT,Buffalo Sabres,Pittsburgh Penguins,0,KeyBank Center,Buffalo,False,,,49,1773
+401893435,2,2027-03-03T00:00Z,STATUS_SCHEDULED,FLA,UTA,Florida Panthers,Utah Mammoth,0,Amerant Bank Arena,Sunrise,False,,,19,3008
+401893436,2,2027-03-03T00:00Z,STATUS_SCHEDULED,NJ,OTT,New Jersey Devils,Ottawa Senators,0,Prudential Center,Newark,False,,,33,1943
+401893437,2,2027-03-03T00:00Z,STATUS_SCHEDULED,PHI,VGK,Philadelphia Flyers,Vegas Golden Knights,0,Xfinity Mobile Arena,Philadelphia,False,,,46,1263
+401893438,2,2027-03-03T01:00Z,STATUS_SCHEDULED,NSH,COL,Nashville Predators,Colorado Avalanche,0,Bridgestone Arena,Nashville,False,,,22,4411
+401893439,2,2027-03-03T23:30Z,STATUS_SCHEDULED,TOR,SEA,Toronto Maple Leafs,Seattle Kraken,0,Scotiabank Arena,Toronto,False,,,86,1060
+401893440,2,2027-03-04T00:00Z,STATUS_SCHEDULED,NYR,BOS,New York Rangers,Boston Bruins,0,Madison Square Garden,New York,False,,,124,1202
+401893441,2,2027-03-04T00:00Z,STATUS_SCHEDULED,WSH,CAR,Washington Capitals,Carolina Hurricanes,0,Capital One Arena,Washington,False,,,74,1940
+401893442,2,2027-03-04T01:00Z,STATUS_SCHEDULED,DAL,MIN,Dallas Stars,Minnesota Wild,0,American Airlines Center,Dallas,False,,,44,1079
+401893443,2,2027-03-04T01:30Z,STATUS_SCHEDULED,CGY,EDM,Calgary Flames,Edmonton Oilers,0,Scotiabank Saddledome,Calgary,False,,,124,1195
+401893444,2,2027-03-04T03:00Z,STATUS_SCHEDULED,VAN,CHI,Vancouver Canucks,Chicago Blackhawks,0,Rogers Arena,Vancouver,False,,,49,1382
+401893445,2,2027-03-04T03:00Z,STATUS_SCHEDULED,LA,TB,Los Angeles Kings,Tampa Bay Lightning,0,crypto.com Arena,Los Angeles,False,,,43,2506
+401893446,2,2027-03-04T03:00Z,STATUS_SCHEDULED,SJ,CBJ,San Jose Sharks,Columbus Blue Jackets,0,SAP Center at San Jose,San Jose,False,,,33,1187
+401893450,2,2027-03-04T23:00Z,STATUS_SCHEDULED,DET,NJ,Detroit Red Wings,New Jersey Devils,0,Little Caesars Arena,Detroit,False,ESPN,,33,1446
+401893447,2,2027-03-05T00:00Z,STATUS_SCHEDULED,BUF,STL,Buffalo Sabres,St. Louis Blues,0,KeyBank Center,Buffalo,False,,,40,1572
+401893448,2,2027-03-05T00:00Z,STATUS_SCHEDULED,MTL,SEA,Montreal Canadiens,Seattle Kraken,0,Bell Centre,Montreal,False,,,201,1088
+401893449,2,2027-03-05T00:00Z,STATUS_SCHEDULED,OTT,BOS,Ottawa Senators,Boston Bruins,0,Canadian Tire Centre,Ottawa,False,,,29,941
+401893452,2,2027-03-05T00:00Z,STATUS_SCHEDULED,NYI,VGK,New York Islanders,Vegas Golden Knights,0,UBS Arena,Elmont,False,,,39,1527
+401893453,2,2027-03-05T01:00Z,STATUS_SCHEDULED,NSH,UTA,Nashville Predators,Utah Mammoth,0,Bridgestone Arena,Nashville,False,,,19,4328
+401893451,2,2027-03-05T01:30Z,STATUS_SCHEDULED,FLA,PIT,Florida Panthers,Pittsburgh Penguins,0,Amerant Bank Arena,Sunrise,False,ESPN,,26,2663
+401893454,2,2027-03-06T00:00Z,STATUS_SCHEDULED,NJ,VGK,New Jersey Devils,Vegas Golden Knights,0,Prudential Center,Newark,False,,,61,1886
+401893455,2,2027-03-06T00:00Z,STATUS_SCHEDULED,PHI,DAL,Philadelphia Flyers,Dallas Stars,0,Xfinity Mobile Arena,Philadelphia,False,,,63,1655
+401893456,2,2027-03-06T00:00Z,STATUS_SCHEDULED,CAR,TOR,Carolina Hurricanes,Toronto Maple Leafs,0,Lenovo Center,Raleigh,False,,,76,3113
+401893457,2,2027-03-06T00:00Z,STATUS_SCHEDULED,WPG,WSH,Winnipeg Jets,Washington Capitals,0,Canada Life Centre,Winnipeg,False,,,115,736
+401893458,2,2027-03-06T01:00Z,STATUS_SCHEDULED,CGY,CHI,Calgary Flames,Chicago Blackhawks,0,Scotiabank Saddledome,Calgary,False,,,56,1406
+401893459,2,2027-03-06T03:00Z,STATUS_SCHEDULED,ANA,TB,Anaheim Ducks,Tampa Bay Lightning,0,Honda Center,Anaheim,False,,,49,1189
+401893460,2,2027-03-06T03:00Z,STATUS_SCHEDULED,LA,CBJ,Los Angeles Kings,Columbus Blue Jackets,0,crypto.com Arena,Los Angeles,False,,,45,3019
+401893461,2,2027-03-06T03:00Z,STATUS_SCHEDULED,SJ,COL,San Jose Sharks,Colorado Avalanche,0,SAP Center at San Jose,San Jose,False,,,76,998
+401893462,2,2027-03-06T17:30Z,STATUS_SCHEDULED,BOS,PIT,Boston Bruins,Pittsburgh Penguins,0,TD Garden,Boston,False,ABC,,85,1936
+401893463,2,2027-03-06T20:00Z,STATUS_SCHEDULED,BUF,NYR,Buffalo Sabres,New York Rangers,0,KeyBank Center,Buffalo,False,ABC,,87,1212
+401893464,2,2027-03-06T20:00Z,STATUS_SCHEDULED,OTT,SEA,Ottawa Senators,Seattle Kraken,0,Canadian Tire Centre,Ottawa,False,,,39,876
+401893465,2,2027-03-07T00:00Z,STATUS_SCHEDULED,MTL,VAN,Montreal Canadiens,Vancouver Canucks,0,Bell Centre,Montreal,False,,,239,1633
+401893466,2,2027-03-07T00:00Z,STATUS_SCHEDULED,DET,DAL,Detroit Red Wings,Dallas Stars,0,Little Caesars Arena,Detroit,False,,,68,1401
+401893467,2,2027-03-07T00:00Z,STATUS_SCHEDULED,FLA,TOR,Florida Panthers,Toronto Maple Leafs,0,Amerant Bank Arena,Sunrise,False,,,73,2619
+401893468,2,2027-03-07T01:00Z,STATUS_SCHEDULED,NSH,MIN,Nashville Predators,Minnesota Wild,0,Bridgestone Arena,Nashville,False,,,64,2676
+401893469,2,2027-03-07T03:00Z,STATUS_SCHEDULED,EDM,CHI,Edmonton Oilers,Chicago Blackhawks,0,Rogers Place,Edmonton,False,,,104,1136
+401893470,2,2027-03-07T03:00Z,STATUS_SCHEDULED,SJ,TB,San Jose Sharks,Tampa Bay Lightning,0,SAP Center at San Jose,San Jose,False,,,75,1431
+401893471,2,2027-03-07T18:00Z,STATUS_SCHEDULED,NYI,PIT,New York Islanders,Pittsburgh Penguins,0,UBS Arena,Elmont,False,TNT|truTV,,85,1505
+401893473,2,2027-03-07T18:00Z,STATUS_SCHEDULED,CAR,UTA,Carolina Hurricanes,Utah Mammoth,0,Lenovo Center,Raleigh,False,,,71,2118
+401893474,2,2027-03-07T19:00Z,STATUS_SCHEDULED,WPG,CGY,Winnipeg Jets,Calgary Flames,0,Canada Life Centre,Winnipeg,False,,,55,739
+401893476,2,2027-03-07T20:00Z,STATUS_SCHEDULED,OTT,BUF,Ottawa Senators,Buffalo Sabres,0,Canadian Tire Centre,Ottawa,False,,,30,1045
+401893472,2,2027-03-07T20:30Z,STATUS_SCHEDULED,PHI,STL,Philadelphia Flyers,St. Louis Blues,0,Xfinity Mobile Arena,Philadelphia,False,TNT|truTV,,60,1480
+401893475,2,2027-03-07T21:00Z,STATUS_SCHEDULED,LA,COL,Los Angeles Kings,Colorado Avalanche,0,crypto.com Arena,Los Angeles,False,,,56,2260
+401893477,2,2027-03-08T00:00Z,STATUS_SCHEDULED,NYR,VGK,New York Rangers,Vegas Golden Knights,0,Madison Square Garden,New York,False,ESPN,,118,1162
+401893478,2,2027-03-08T01:00Z,STATUS_SCHEDULED,ANA,CBJ,Anaheim Ducks,Columbus Blue Jackets,0,Honda Center,Anaheim,False,,,43,1191
+401893479,2,2027-03-08T02:30Z,STATUS_SCHEDULED,MIN,WSH,Minnesota Wild,Washington Capitals,0,Grand Casino Arena,Saint Paul,False,ESPN,,134,1376
+401893480,2,2027-03-09T00:00Z,STATUS_SCHEDULED,BOS,SEA,Boston Bruins,Seattle Kraken,0,TD Garden,Boston,False,,,58,2272
+401893481,2,2027-03-09T00:30Z,STATUS_SCHEDULED,TOR,DAL,Toronto Maple Leafs,Dallas Stars,0,Scotiabank Arena,Toronto,False,,,91,1047
+401893482,2,2027-03-09T01:00Z,STATUS_SCHEDULED,CHI,TB,Chicago Blackhawks,Tampa Bay Lightning,0,United Center,Chicago,False,,,30,2457
+401893483,2,2027-03-10T00:00Z,STATUS_SCHEDULED,BUF,VAN,Buffalo Sabres,Vancouver Canucks,0,KeyBank Center,Buffalo,False,,,31,2069
+401893484,2,2027-03-10T00:00Z,STATUS_SCHEDULED,FLA,NJ,Florida Panthers,New Jersey Devils,0,Amerant Bank Arena,Sunrise,False,,,23,2853
+401893485,2,2027-03-10T00:00Z,STATUS_SCHEDULED,NYI,MTL,New York Islanders,Montreal Canadiens,0,UBS Arena,Elmont,False,,,42,1530
+401893486,2,2027-03-10T00:00Z,STATUS_SCHEDULED,PIT,OTT,Pittsburgh Penguins,Ottawa Senators,0,PPG Paints Arena,Pittsburgh,False,,,47,962
+401893487,2,2027-03-10T00:00Z,STATUS_SCHEDULED,WSH,CGY,Washington Capitals,Calgary Flames,0,Capital One Arena,Washington,False,,,52,1958
+401893490,2,2027-03-10T00:00Z,STATUS_SCHEDULED,WPG,DET,Winnipeg Jets,Detroit Red Wings,0,Canada Life Centre,Winnipeg,False,,,51,742
+401893488,2,2027-03-10T01:00Z,STATUS_SCHEDULED,STL,NSH,St. Louis Blues,Nashville Predators,0,Enterprise Center,St. Louis,False,,,25,1596
+401893489,2,2027-03-10T01:00Z,STATUS_SCHEDULED,MIN,CAR,Minnesota Wild,Carolina Hurricanes,0,Grand Casino Arena,Saint Paul,False,Disney+|ESPN+|Hulu,,80,1275
+401893491,2,2027-03-10T01:00Z,STATUS_SCHEDULED,EDM,LA,Edmonton Oilers,Los Angeles Kings,0,Rogers Place,Edmonton,False,,,46,1160
+401893492,2,2027-03-10T02:00Z,STATUS_SCHEDULED,COL,PHI,Colorado Avalanche,Philadelphia Flyers,0,Ball Arena,Denver,False,,,46,2056
+401893493,2,2027-03-10T02:00Z,STATUS_SCHEDULED,UTA,NYR,Utah Mammoth,New York Rangers,0,Delta Center,Salt Lake City,False,,,62,1331
+401893494,2,2027-03-10T03:30Z,STATUS_SCHEDULED,VGK,SJ,Vegas Golden Knights,San Jose Sharks,0,T-Mobile Arena,Las Vegas,False,Disney+|ESPN+|Hulu,,55,2693
+401893495,2,2027-03-11T00:30Z,STATUS_SCHEDULED,MTL,BOS,Montreal Canadiens,Boston Bruins,0,Bell Centre,Montreal,False,,,220,1957
+401893496,2,2027-03-11T01:00Z,STATUS_SCHEDULED,CHI,WSH,Chicago Blackhawks,Washington Capitals,0,United Center,Chicago,False,TNT|truTV,,40,3100
+401893497,2,2027-03-11T01:00Z,STATUS_SCHEDULED,DAL,ANA,Dallas Stars,Anaheim Ducks,0,American Airlines Center,Dallas,False,,,50,415
+401893498,2,2027-03-12T00:00Z,STATUS_SCHEDULED,OTT,MIN,Ottawa Senators,Minnesota Wild,0,Canadian Tire Centre,Ottawa,False,,,30,975
+401893499,2,2027-03-12T00:00Z,STATUS_SCHEDULED,TB,NJ,Tampa Bay Lightning,New Jersey Devils,0,Benchmark International Arena,Tampa,False,,,38,1626
+401893501,2,2027-03-12T00:00Z,STATUS_SCHEDULED,CBJ,VAN,Columbus Blue Jackets,Vancouver Canucks,0,Nationwide Arena,Columbus,False,,,19,1311
+401893503,2,2027-03-12T00:00Z,STATUS_SCHEDULED,WPG,TOR,Winnipeg Jets,Toronto Maple Leafs,0,Canada Life Centre,Winnipeg,False,,,128,737
+401893500,2,2027-03-12T00:30Z,STATUS_SCHEDULED,PIT,BOS,Pittsburgh Penguins,Boston Bruins,0,PPG Paints Arena,Pittsburgh,False,TNT|truTV,,67,965
+401893502,2,2027-03-12T01:00Z,STATUS_SCHEDULED,STL,SJ,St. Louis Blues,San Jose Sharks,0,Enterprise Center,St. Louis,False,,,31,1331
+401893504,2,2027-03-12T01:00Z,STATUS_SCHEDULED,EDM,NSH,Edmonton Oilers,Nashville Predators,0,Rogers Place,Edmonton,False,,,57,1245
+401893505,2,2027-03-12T02:00Z,STATUS_SCHEDULED,COL,NYR,Colorado Avalanche,New York Rangers,0,Ball Arena,Denver,False,,,50,1957
+401893506,2,2027-03-12T02:30Z,STATUS_SCHEDULED,SEA,LA,Seattle Kraken,Los Angeles Kings,0,Climate Pledge Arena,Seattle,False,Disney+|ESPN+|Hulu,,59,1503
+401893507,2,2027-03-12T03:00Z,STATUS_SCHEDULED,VGK,PHI,Vegas Golden Knights,Philadelphia Flyers,0,T-Mobile Arena,Las Vegas,False,,,48,3036
+401893508,2,2027-03-13T00:00Z,STATUS_SCHEDULED,DET,BUF,Detroit Red Wings,Buffalo Sabres,0,Little Caesars Arena,Detroit,False,,,41,2092
+401893509,2,2027-03-13T00:00Z,STATUS_SCHEDULED,FLA,NYI,Florida Panthers,New York Islanders,0,Amerant Bank Arena,Sunrise,False,,,32,2898
+401893510,2,2027-03-13T00:00Z,STATUS_SCHEDULED,CAR,CGY,Carolina Hurricanes,Calgary Flames,0,Lenovo Center,Raleigh,False,,,57,1915
+401893511,2,2027-03-13T20:00Z,STATUS_SCHEDULED,PIT,WSH,Pittsburgh Penguins,Washington Capitals,0,PPG Paints Arena,Pittsburgh,False,ABC,,183,1313
+401893512,2,2027-03-13T20:30Z,STATUS_SCHEDULED,WPG,NSH,Winnipeg Jets,Nashville Predators,0,Canada Life Centre,Winnipeg,False,,,64,827
+401893513,2,2027-03-13T22:00Z,STATUS_SCHEDULED,UTA,PHI,Utah Mammoth,Philadelphia Flyers,0,Delta Center,Salt Lake City,False,,,112,1414
+401893514,2,2027-03-13T23:00Z,STATUS_SCHEDULED,COL,CHI,Colorado Avalanche,Chicago Blackhawks,0,Ball Arena,Denver,False,,,93,1937
+401893515,2,2027-03-13T23:30Z,STATUS_SCHEDULED,STL,ANA,St. Louis Blues,Anaheim Ducks,0,Enterprise Center,St. Louis,False,,,53,1489
+401893516,2,2027-03-14T00:00Z,STATUS_SCHEDULED,BOS,CGY,Boston Bruins,Calgary Flames,0,TD Garden,Boston,False,,,74,2333
+401893517,2,2027-03-14T00:00Z,STATUS_SCHEDULED,TOR,VAN,Toronto Maple Leafs,Vancouver Canucks,0,Scotiabank Arena,Toronto,False,,,123,1064
+401893518,2,2027-03-14T00:00Z,STATUS_SCHEDULED,OTT,MTL,Ottawa Senators,Montreal Canadiens,0,Canadian Tire Centre,Ottawa,False,,,157,759
+401893519,2,2027-03-14T00:00Z,STATUS_SCHEDULED,TB,NYI,Tampa Bay Lightning,New York Islanders,0,Benchmark International Arena,Tampa,False,,,58,1698
+401893520,2,2027-03-14T00:00Z,STATUS_SCHEDULED,CAR,NJ,Carolina Hurricanes,New Jersey Devils,0,Lenovo Center,Raleigh,False,,,90,2552
+401893521,2,2027-03-14T00:00Z,STATUS_SCHEDULED,CBJ,SJ,Columbus Blue Jackets,San Jose Sharks,0,Nationwide Arena,Columbus,False,,,47,916
+401893522,2,2027-03-14T02:00Z,STATUS_SCHEDULED,LA,DAL,Los Angeles Kings,Dallas Stars,0,crypto.com Arena,Los Angeles,False,,,58,2815
+401893523,2,2027-03-14T03:00Z,STATUS_SCHEDULED,VGK,NYR,Vegas Golden Knights,New York Rangers,0,T-Mobile Arena,Las Vegas,False,,,87,3050
+401893524,2,2027-03-14T03:00Z,STATUS_SCHEDULED,SEA,EDM,Seattle Kraken,Edmonton Oilers,0,Climate Pledge Arena,Seattle,False,,,102,1450
+401893525,2,2027-03-14T18:00Z,STATUS_SCHEDULED,PIT,DET,Pittsburgh Penguins,Detroit Red Wings,0,PPG Paints Arena,Pittsburgh,False,TNT|truTV,,80,1073
+401893526,2,2027-03-14T20:30Z,STATUS_SCHEDULED,CHI,ANA,Chicago Blackhawks,Anaheim Ducks,0,United Center,Chicago,False,TNT|truTV,,61,2511
+401893527,2,2027-03-14T21:00Z,STATUS_SCHEDULED,OTT,VAN,Ottawa Senators,Vancouver Canucks,0,Canadian Tire Centre,Ottawa,False,,,30,1034
+401893528,2,2027-03-14T23:00Z,STATUS_SCHEDULED,MIN,BUF,Minnesota Wild,Buffalo Sabres,0,Grand Casino Arena,Saint Paul,False,TNT|truTV,,88,1331
+401893529,2,2027-03-15T19:00Z,STATUS_SCHEDULED,WSH,TB,Washington Capitals,Tampa Bay Lightning,0,Capital One Arena,Washington,False,,,53,1785
+401893530,2,2027-03-15T23:00Z,STATUS_SCHEDULED,BOS,NYI,Boston Bruins,New York Islanders,0,TD Garden,Boston,False,ESPN,,69,2195
+401893531,2,2027-03-15T23:00Z,STATUS_SCHEDULED,BUF,SJ,Buffalo Sabres,San Jose Sharks,0,KeyBank Center,Buffalo,False,,,44,1535
+401893532,2,2027-03-15T23:30Z,STATUS_SCHEDULED,TOR,FLA,Toronto Maple Leafs,Florida Panthers,0,Scotiabank Arena,Toronto,False,,,102,1030
+401893533,2,2027-03-16T01:00Z,STATUS_SCHEDULED,UTA,DAL,Utah Mammoth,Dallas Stars,0,Delta Center,Salt Lake City,False,,,73,1406
+401893534,2,2027-03-16T01:30Z,STATUS_SCHEDULED,COL,EDM,Colorado Avalanche,Edmonton Oilers,0,Ball Arena,Denver,False,ESPN,,54,2061
+401893535,2,2027-03-16T01:30Z,STATUS_SCHEDULED,CGY,NSH,Calgary Flames,Nashville Predators,0,Scotiabank Saddledome,Calgary,False,,,25,1504
+401893536,2,2027-03-16T01:40Z,STATUS_SCHEDULED,SEA,STL,Seattle Kraken,St. Louis Blues,0,Climate Pledge Arena,Seattle,False,,,55,1506
+401893537,2,2027-03-16T02:00Z,STATUS_SCHEDULED,VGK,WPG,Vegas Golden Knights,Winnipeg Jets,0,T-Mobile Arena,Las Vegas,False,,,46,3176
+401893538,2,2027-03-16T23:00Z,STATUS_SCHEDULED,MTL,FLA,Montreal Canadiens,Florida Panthers,0,Bell Centre,Montreal,False,,,179,1662
+401893539,2,2027-03-16T23:00Z,STATUS_SCHEDULED,NYR,OTT,New York Rangers,Ottawa Senators,0,Madison Square Garden,New York,False,,,86,1185
+401893540,2,2027-03-16T23:00Z,STATUS_SCHEDULED,PHI,DET,Philadelphia Flyers,Detroit Red Wings,0,Xfinity Mobile Arena,Philadelphia,False,,,50,1418
+401893541,2,2027-03-16T23:00Z,STATUS_SCHEDULED,CBJ,PIT,Columbus Blue Jackets,Pittsburgh Penguins,0,Nationwide Arena,Columbus,False,,,34,1182
+401893542,2,2027-03-17T00:00Z,STATUS_SCHEDULED,CHI,SJ,Chicago Blackhawks,San Jose Sharks,0,United Center,Chicago,False,Disney+|ESPN+|Hulu,,44,2075
+401893544,2,2027-03-17T02:00Z,STATUS_SCHEDULED,LA,WPG,Los Angeles Kings,Winnipeg Jets,0,crypto.com Arena,Los Angeles,False,,,32,2963
+401893543,2,2027-03-17T02:30Z,STATUS_SCHEDULED,ANA,CAR,Anaheim Ducks,Carolina Hurricanes,0,Honda Center,Anaheim,False,Disney+|ESPN+|Hulu,,44,1149
+401893545,2,2027-03-17T23:00Z,STATUS_SCHEDULED,WSH,NYI,Washington Capitals,New York Islanders,0,Capital One Arena,Washington,False,,,58,1967
+401893546,2,2027-03-17T23:30Z,STATUS_SCHEDULED,TOR,TB,Toronto Maple Leafs,Tampa Bay Lightning,0,Scotiabank Arena,Toronto,False,,,121,957
+401893547,2,2027-03-18T00:30Z,STATUS_SCHEDULED,COL,MIN,Colorado Avalanche,Minnesota Wild,0,Ball Arena,Denver,False,TNT|truTV,,63,1830
+401893548,2,2027-03-18T01:30Z,STATUS_SCHEDULED,CGY,DAL,Calgary Flames,Dallas Stars,0,Scotiabank Saddledome,Calgary,False,,,26,1437
+401893549,2,2027-03-18T02:00Z,STATUS_SCHEDULED,VAN,NSH,Vancouver Canucks,Nashville Predators,0,Rogers Arena,Vancouver,False,,,26,1497
+401893550,2,2027-03-18T02:00Z,STATUS_SCHEDULED,VGK,SEA,Vegas Golden Knights,Seattle Kraken,0,T-Mobile Arena,Las Vegas,False,,,56,2982
+401893552,2,2027-03-18T23:00Z,STATUS_SCHEDULED,MTL,TB,Montreal Canadiens,Tampa Bay Lightning,0,Bell Centre,Montreal,False,,,193,1475
+401893553,2,2027-03-18T23:00Z,STATUS_SCHEDULED,OTT,FLA,Ottawa Senators,Florida Panthers,0,Canadian Tire Centre,Ottawa,False,,,50,1110
+401893554,2,2027-03-18T23:00Z,STATUS_SCHEDULED,DET,CBJ,Detroit Red Wings,Columbus Blue Jackets,0,Little Caesars Arena,Detroit,False,,,28,1768
+401893555,2,2027-03-18T23:00Z,STATUS_SCHEDULED,NJ,PIT,New Jersey Devils,Pittsburgh Penguins,0,Prudential Center,Newark,False,,,57,1853
+401893556,2,2027-03-18T23:00Z,STATUS_SCHEDULED,NYR,TOR,New York Rangers,Toronto Maple Leafs,0,Madison Square Garden,New York,False,,,104,1294
+401893557,2,2027-03-18T23:00Z,STATUS_SCHEDULED,PHI,BOS,Philadelphia Flyers,Boston Bruins,0,Xfinity Mobile Arena,Philadelphia,False,,,57,1218
+401893551,2,2027-03-18T23:30Z,STATUS_SCHEDULED,BUF,WSH,Buffalo Sabres,Washington Capitals,0,KeyBank Center,Buffalo,False,Disney+|ESPN+|Hulu,,101,1750
+401893558,2,2027-03-19T00:00Z,STATUS_SCHEDULED,WPG,SJ,Winnipeg Jets,San Jose Sharks,0,Canada Life Centre,Winnipeg,False,,,61,615
+401893559,2,2027-03-19T01:00Z,STATUS_SCHEDULED,EDM,STL,Edmonton Oilers,St. Louis Blues,0,Rogers Place,Edmonton,False,,,49,1078
+401893560,2,2027-03-19T02:00Z,STATUS_SCHEDULED,ANA,UTA,Anaheim Ducks,Utah Mammoth,0,Honda Center,Anaheim,False,Disney+|ESPN+|Hulu,,36,1194
+401893561,2,2027-03-19T02:00Z,STATUS_SCHEDULED,LA,CAR,Los Angeles Kings,Carolina Hurricanes,0,crypto.com Arena,Los Angeles,False,,,51,2735
+401893562,2,2027-03-20T00:00Z,STATUS_SCHEDULED,MIN,CGY,Minnesota Wild,Calgary Flames,0,Grand Casino Arena,Saint Paul,False,,,95,1307
+401893563,2,2027-03-20T02:00Z,STATUS_SCHEDULED,UTA,CHI,Utah Mammoth,Chicago Blackhawks,0,Delta Center,Salt Lake City,False,,,78,1534
+401893564,2,2027-03-20T02:00Z,STATUS_SCHEDULED,SEA,COL,Seattle Kraken,Colorado Avalanche,0,Climate Pledge Arena,Seattle,False,,,108,1302
+401893566,2,2027-03-20T16:30Z,STATUS_SCHEDULED,DET,MTL,Detroit Red Wings,Montreal Canadiens,0,Little Caesars Arena,Detroit,False,,,85,1296
+401893565,2,2027-03-20T17:00Z,STATUS_SCHEDULED,BUF,FLA,Buffalo Sabres,Florida Panthers,0,KeyBank Center,Buffalo,False,,,75,1193
+401893567,2,2027-03-20T19:00Z,STATUS_SCHEDULED,NYI,PHI,New York Islanders,Philadelphia Flyers,0,UBS Arena,Elmont,False,,,77,1557
+401893568,2,2027-03-20T19:30Z,STATUS_SCHEDULED,EDM,DAL,Edmonton Oilers,Dallas Stars,0,Rogers Place,Edmonton,False,,,83,1082
+401893569,2,2027-03-20T21:00Z,STATUS_SCHEDULED,NSH,BOS,Nashville Predators,Boston Bruins,0,Bridgestone Arena,Nashville,False,,,88,2469
+401893570,2,2027-03-20T23:00Z,STATUS_SCHEDULED,OTT,TB,Ottawa Senators,Tampa Bay Lightning,0,Canadian Tire Centre,Ottawa,False,,,37,946
+401893571,2,2027-03-20T23:00Z,STATUS_SCHEDULED,NJ,TOR,New Jersey Devils,Toronto Maple Leafs,0,Prudential Center,Newark,False,,,70,1863
+401893572,2,2027-03-20T23:00Z,STATUS_SCHEDULED,WPG,CBJ,Winnipeg Jets,Columbus Blue Jackets,0,Canada Life Centre,Winnipeg,False,,,57,863
+401893573,2,2027-03-21T00:00Z,STATUS_SCHEDULED,NYR,PIT,New York Rangers,Pittsburgh Penguins,0,Madison Square Garden,New York,False,ABC,,168,1109
+401893574,2,2027-03-21T02:00Z,STATUS_SCHEDULED,VAN,STL,Vancouver Canucks,St. Louis Blues,0,Rogers Arena,Vancouver,False,,,35,1284
+401893575,2,2027-03-21T02:30Z,STATUS_SCHEDULED,ANA,VGK,Anaheim Ducks,Vegas Golden Knights,0,Honda Center,Anaheim,False,,,71,1162
+401893576,2,2027-03-21T02:30Z,STATUS_SCHEDULED,SJ,CAR,San Jose Sharks,Carolina Hurricanes,0,SAP Center at San Jose,San Jose,False,,,93,1001
+401893577,2,2027-03-21T18:00Z,STATUS_SCHEDULED,MIN,UTA,Minnesota Wild,Utah Mammoth,0,Grand Casino Arena,Saint Paul,False,,,103,1180
+401893578,2,2027-03-21T19:00Z,STATUS_SCHEDULED,NYI,BUF,New York Islanders,Buffalo Sabres,0,UBS Arena,Elmont,False,,,68,1763
+401893579,2,2027-03-21T21:00Z,STATUS_SCHEDULED,COL,CHI,Colorado Avalanche,Chicago Blackhawks,0,Ball Arena,Denver,False,,,88,1972
+401893580,2,2027-03-22T00:00Z,STATUS_SCHEDULED,NYR,WSH,New York Rangers,Washington Capitals,0,Madison Square Garden,New York,False,TNT|truTV,,154,1366
+401893581,2,2027-03-22T00:00Z,STATUS_SCHEDULED,CGY,STL,Calgary Flames,St. Louis Blues,0,Scotiabank Saddledome,Calgary,False,,,31,1416
+401893582,2,2027-03-22T00:00Z,STATUS_SCHEDULED,SEA,LA,Seattle Kraken,Los Angeles Kings,0,Climate Pledge Arena,Seattle,False,,,69,1388
+401893583,2,2027-03-22T01:00Z,STATUS_SCHEDULED,VAN,EDM,Vancouver Canucks,Edmonton Oilers,0,Rogers Arena,Vancouver,False,,,96,873
+401893584,2,2027-03-22T23:00Z,STATUS_SCHEDULED,PIT,CBJ,Pittsburgh Penguins,Columbus Blue Jackets,0,PPG Paints Arena,Pittsburgh,False,,,44,924
+401893585,2,2027-03-22T23:30Z,STATUS_SCHEDULED,MTL,TOR,Montreal Canadiens,Toronto Maple Leafs,0,Bell Centre,Montreal,False,,,215,1239
+401893586,2,2027-03-23T02:00Z,STATUS_SCHEDULED,ANA,SJ,Anaheim Ducks,San Jose Sharks,0,Honda Center,Anaheim,False,,,51,1026
+401893587,2,2027-03-23T23:00Z,STATUS_SCHEDULED,BOS,BUF,Boston Bruins,Buffalo Sabres,0,TD Garden,Boston,False,,,69,2654
+401893588,2,2027-03-23T23:00Z,STATUS_SCHEDULED,TB,FLA,Tampa Bay Lightning,Florida Panthers,0,Benchmark International Arena,Tampa,False,TNT|truTV,,49,1891
+401893589,2,2027-03-23T23:00Z,STATUS_SCHEDULED,NJ,PHI,New Jersey Devils,Philadelphia Flyers,0,Prudential Center,Newark,False,,,57,1954
+401893590,2,2027-03-23T23:00Z,STATUS_SCHEDULED,WSH,DET,Washington Capitals,Detroit Red Wings,0,Capital One Arena,Washington,False,Disney+|ESPN+|Hulu,,,
+401893591,2,2027-03-24T00:00Z,STATUS_SCHEDULED,NSH,NYR,Nashville Predators,New York Rangers,0,Bridgestone Arena,Nashville,False,,,31,3310
+401893592,2,2027-03-24T00:00Z,STATUS_SCHEDULED,DAL,CAR,Dallas Stars,Carolina Hurricanes,0,American Airlines Center,Dallas,False,,,56,325
+401893593,2,2027-03-24T00:00Z,STATUS_SCHEDULED,MIN,CHI,Minnesota Wild,Chicago Blackhawks,0,Grand Casino Arena,Saint Paul,False,,,91,1437
+401893594,2,2027-03-24T00:00Z,STATUS_SCHEDULED,WPG,STL,Winnipeg Jets,St. Louis Blues,0,Canada Life Centre,Winnipeg,False,,,50,784
+401893596,2,2027-03-24T01:00Z,STATUS_SCHEDULED,CGY,EDM,Calgary Flames,Edmonton Oilers,0,Scotiabank Saddledome,Calgary,False,,,147,1204
+401893595,2,2027-03-24T01:30Z,STATUS_SCHEDULED,COL,UTA,Colorado Avalanche,Utah Mammoth,0,Ball Arena,Denver,False,Disney+|ESPN+|Hulu,,45,1957
+401893597,2,2027-03-24T01:40Z,STATUS_SCHEDULED,SEA,VGK,Seattle Kraken,Vegas Golden Knights,0,Climate Pledge Arena,Seattle,False,,,70,1452
+401893598,2,2027-03-24T02:00Z,STATUS_SCHEDULED,VAN,LA,Vancouver Canucks,Los Angeles Kings,0,Rogers Arena,Vancouver,False,,,22,1282
+401893599,2,2027-03-24T23:30Z,STATUS_SCHEDULED,MTL,OTT,Montreal Canadiens,Ottawa Senators,0,Bell Centre,Montreal,False,,,147,1910
+401893600,2,2027-03-24T23:30Z,STATUS_SCHEDULED,DET,WSH,Detroit Red Wings,Washington Capitals,0,Little Caesars Arena,Detroit,False,TNT|truTV,,68,1571
+401893601,2,2027-03-25T02:00Z,STATUS_SCHEDULED,SJ,ANA,San Jose Sharks,Anaheim Ducks,0,SAP Center at San Jose,San Jose,False,,,45,904
+401893604,2,2027-03-25T22:30Z,STATUS_SCHEDULED,TB,PHI,Tampa Bay Lightning,Philadelphia Flyers,0,Benchmark International Arena,Tampa,False,ESPN,,41,1540
+401893602,2,2027-03-25T23:00Z,STATUS_SCHEDULED,BOS,OTT,Boston Bruins,Ottawa Senators,0,TD Garden,Boston,False,,,69,2098
+401893603,2,2027-03-25T23:00Z,STATUS_SCHEDULED,BUF,TOR,Buffalo Sabres,Toronto Maple Leafs,0,KeyBank Center,Buffalo,False,,,98,2025
+401893605,2,2027-03-25T23:00Z,STATUS_SCHEDULED,FLA,NYR,Florida Panthers,New York Rangers,0,Amerant Bank Arena,Sunrise,False,,,61,2414
+401893606,2,2027-03-25T23:00Z,STATUS_SCHEDULED,PIT,NJ,Pittsburgh Penguins,New Jersey Devils,0,PPG Paints Arena,Pittsburgh,False,,,56,1012
+401893607,2,2027-03-25T23:00Z,STATUS_SCHEDULED,CAR,DAL,Carolina Hurricanes,Dallas Stars,0,Lenovo Center,Raleigh,False,,,65,2078
+401893608,2,2027-03-25T23:00Z,STATUS_SCHEDULED,CBJ,CHI,Columbus Blue Jackets,Chicago Blackhawks,0,Nationwide Arena,Columbus,False,,,34,1428
+401893609,2,2027-03-26T00:00Z,STATUS_SCHEDULED,STL,NYI,St. Louis Blues,New York Islanders,0,Enterprise Center,St. Louis,False,,,31,1550
+401893610,2,2027-03-26T00:00Z,STATUS_SCHEDULED,WPG,COL,Winnipeg Jets,Colorado Avalanche,0,Canada Life Centre,Winnipeg,False,,,45,739
+401893611,2,2027-03-26T01:00Z,STATUS_SCHEDULED,MIN,EDM,Minnesota Wild,Edmonton Oilers,0,Grand Casino Arena,Saint Paul,False,ESPN,,89,1299
+401893612,2,2027-03-26T01:00Z,STATUS_SCHEDULED,CGY,LA,Calgary Flames,Los Angeles Kings,0,Scotiabank Saddledome,Calgary,False,,,30,1492
+401893613,2,2027-03-26T01:40Z,STATUS_SCHEDULED,SEA,ANA,Seattle Kraken,Anaheim Ducks,0,Climate Pledge Arena,Seattle,False,,,56,1345
+401893614,2,2027-03-26T02:00Z,STATUS_SCHEDULED,VAN,VGK,Vancouver Canucks,Vegas Golden Knights,0,Rogers Arena,Vancouver,False,,,33,1294
+401893615,2,2027-03-26T23:00Z,STATUS_SCHEDULED,WSH,BOS,Washington Capitals,Boston Bruins,0,Capital One Arena,Washington,False,,,,
+401893616,2,2027-03-27T00:00Z,STATUS_SCHEDULED,CHI,NSH,Chicago Blackhawks,Nashville Predators,0,United Center,Chicago,False,,,56,2606
+401893617,2,2027-03-27T01:00Z,STATUS_SCHEDULED,UTA,SJ,Utah Mammoth,San Jose Sharks,0,Delta Center,Salt Lake City,False,,,62,1476
+401893619,2,2027-03-27T18:00Z,STATUS_SCHEDULED,MIN,SEA,Minnesota Wild,Seattle Kraken,0,Grand Casino Arena,Saint Paul,False,,,113,1175
+401893618,2,2027-03-27T19:30Z,STATUS_SCHEDULED,EDM,LA,Edmonton Oilers,Los Angeles Kings,0,Rogers Place,Edmonton,False,,,100,1067
+401893620,2,2027-03-27T20:00Z,STATUS_SCHEDULED,VAN,ANA,Vancouver Canucks,Anaheim Ducks,0,Rogers Arena,Vancouver,False,,,60,1189
+401893621,2,2027-03-27T22:00Z,STATUS_SCHEDULED,FLA,PHI,Florida Panthers,Philadelphia Flyers,0,Amerant Bank Arena,Sunrise,False,,,50,2814
+401893622,2,2027-03-27T23:00Z,STATUS_SCHEDULED,TOR,OTT,Toronto Maple Leafs,Ottawa Senators,0,Scotiabank Arena,Toronto,False,,,115,890
+401893623,2,2027-03-27T23:00Z,STATUS_SCHEDULED,MTL,NJ,Montreal Canadiens,New Jersey Devils,0,Bell Centre,Montreal,False,,,216,1121
+401893624,2,2027-03-27T23:00Z,STATUS_SCHEDULED,TB,NYR,Tampa Bay Lightning,New York Rangers,0,Benchmark International Arena,Tampa,False,,,87,1631
+401893625,2,2027-03-27T23:00Z,STATUS_SCHEDULED,PIT,CAR,Pittsburgh Penguins,Carolina Hurricanes,0,PPG Paints Arena,Pittsburgh,False,,,93,1165
+401893626,2,2027-03-27T23:00Z,STATUS_SCHEDULED,CBJ,STL,Columbus Blue Jackets,St. Louis Blues,0,Nationwide Arena,Columbus,False,,,40,1268
+401893627,2,2027-03-27T23:00Z,STATUS_SCHEDULED,COL,WPG,Colorado Avalanche,Winnipeg Jets,0,Ball Arena,Denver,False,,,76,1885
+401893628,2,2027-03-27T23:30Z,STATUS_SCHEDULED,NYI,DET,New York Islanders,Detroit Red Wings,0,UBS Arena,Elmont,False,,,49,1622
+401893629,2,2027-03-28T00:00Z,STATUS_SCHEDULED,DAL,NSH,Dallas Stars,Nashville Predators,0,American Airlines Center,Dallas,False,,,80,390
+401893630,2,2027-03-28T02:00Z,STATUS_SCHEDULED,CGY,VGK,Calgary Flames,Vegas Golden Knights,0,Scotiabank Saddledome,Calgary,False,,,57,1327
+401893631,2,2027-03-28T18:00Z,STATUS_SCHEDULED,CHI,SEA,Chicago Blackhawks,Seattle Kraken,0,United Center,Chicago,False,,,54,2565
+401893633,2,2027-03-28T22:00Z,STATUS_SCHEDULED,MTL,DET,Montreal Canadiens,Detroit Red Wings,0,Bell Centre,Montreal,False,ESPN,,135,2038
+401893632,2,2027-03-28T23:00Z,STATUS_SCHEDULED,TOR,WSH,Toronto Maple Leafs,Washington Capitals,0,Scotiabank Arena,Toronto,False,,,166,807
+401893634,2,2027-03-29T00:30Z,STATUS_SCHEDULED,STL,BUF,St. Louis Blues,Buffalo Sabres,0,Enterprise Center,St. Louis,False,ESPN,,30,1609
+401893635,2,2027-03-29T23:00Z,STATUS_SCHEDULED,NJ,CAR,New Jersey Devils,Carolina Hurricanes,0,Prudential Center,Newark,False,,,36,1927
+401893636,2,2027-03-29T23:00Z,STATUS_SCHEDULED,NYR,MIN,New York Rangers,Minnesota Wild,0,Madison Square Garden,New York,False,,,111,1206
+401893637,2,2027-03-30T01:30Z,STATUS_SCHEDULED,LA,VAN,Los Angeles Kings,Vancouver Canucks,0,crypto.com Arena,Los Angeles,False,,,44,2787
+401893638,2,2027-03-30T02:00Z,STATUS_SCHEDULED,SJ,COL,San Jose Sharks,Colorado Avalanche,0,SAP Center at San Jose,San Jose,False,,,47,1131
+401893639,2,2027-03-30T23:00Z,STATUS_SCHEDULED,BOS,MTL,Boston Bruins,Montreal Canadiens,0,TD Garden,Boston,False,,,58,2302
+401893640,2,2027-03-30T23:00Z,STATUS_SCHEDULED,DET,OTT,Detroit Red Wings,Ottawa Senators,0,Little Caesars Arena,Detroit,False,,,35,1413
+401893641,2,2027-03-30T23:00Z,STATUS_SCHEDULED,TB,TOR,Tampa Bay Lightning,Toronto Maple Leafs,0,Benchmark International Arena,Tampa,False,,,49,1830
+401893642,2,2027-03-30T23:00Z,STATUS_SCHEDULED,FLA,CBJ,Florida Panthers,Columbus Blue Jackets,0,Amerant Bank Arena,Sunrise,False,,,20,3006
+401893644,2,2027-03-30T23:00Z,STATUS_SCHEDULED,PHI,PIT,Philadelphia Flyers,Pittsburgh Penguins,0,Xfinity Mobile Arena,Philadelphia,False,,,33,1
+401893645,2,2027-03-30T23:00Z,STATUS_SCHEDULED,WSH,CHI,Washington Capitals,Chicago Blackhawks,0,Capital One Arena,Washington,False,,,107,1990
+401893643,2,2027-03-30T23:30Z,STATUS_SCHEDULED,NYI,CAR,New York Islanders,Carolina Hurricanes,0,UBS Arena,Elmont,False,Disney+|ESPN+|Hulu,,33,1
+401893646,2,2027-03-31T00:00Z,STATUS_SCHEDULED,NSH,BUF,Nashville Predators,Buffalo Sabres,0,Bridgestone Arena,Nashville,False,,,31,3775
+401893647,2,2027-03-31T00:00Z,STATUS_SCHEDULED,DAL,CGY,Dallas Stars,Calgary Flames,0,American Airlines Center,Dallas,False,,,40,415
+401893648,2,2027-03-31T01:40Z,STATUS_SCHEDULED,SEA,UTA,Seattle Kraken,Utah Mammoth,0,Climate Pledge Arena,Seattle,False,,,50,1512
+401893649,2,2027-03-31T02:00Z,STATUS_SCHEDULED,ANA,COL,Anaheim Ducks,Colorado Avalanche,0,Honda Center,Anaheim,False,,,52,1211
+401893650,2,2027-03-31T23:30Z,STATUS_SCHEDULED,NJ,MIN,New Jersey Devils,Minnesota Wild,0,Prudential Center,Newark,False,TNT|truTV,,37,1565
+401893651,2,2027-04-01T00:30Z,STATUS_SCHEDULED,EDM,SJ,Edmonton Oilers,San Jose Sharks,0,Rogers Place,Edmonton,False,,,77,1002
+401893652,2,2027-04-01T02:00Z,STATUS_SCHEDULED,LA,WPG,Los Angeles Kings,Winnipeg Jets,0,crypto.com Arena,Los Angeles,False,,,41,2909
+401893653,2,2027-04-01T02:30Z,STATUS_SCHEDULED,VGK,VAN,Vegas Golden Knights,Vancouver Canucks,0,T-Mobile Arena,Las Vegas,False,,,50,3210
+401893654,2,2027-04-01T23:00Z,STATUS_SCHEDULED,MTL,NYR,Montreal Canadiens,New York Rangers,0,Bell Centre,Montreal,False,,,180,2326
+401893655,2,2027-04-01T23:00Z,STATUS_SCHEDULED,TB,CBJ,Tampa Bay Lightning,Columbus Blue Jackets,0,Benchmark International Arena,Tampa,False,,,34,1648
+401893656,2,2027-04-01T23:00Z,STATUS_SCHEDULED,FLA,TOR,Florida Panthers,Toronto Maple Leafs,0,Amerant Bank Arena,Sunrise,False,,,50,2953
+401893658,2,2027-04-01T23:00Z,STATUS_SCHEDULED,PIT,NYI,Pittsburgh Penguins,New York Islanders,0,PPG Paints Arena,Pittsburgh,False,,,56,1012
+401893659,2,2027-04-01T23:00Z,STATUS_SCHEDULED,BUF,BOS,Buffalo Sabres,Boston Bruins,0,KeyBank Center,Buffalo,False,,,53,1515
+401893657,2,2027-04-01T23:30Z,STATUS_SCHEDULED,PHI,WSH,Philadelphia Flyers,Washington Capitals,0,Xfinity Mobile Arena,Philadelphia,False,TNT|truTV,,78,2282
+401893660,2,2027-04-02T00:00Z,STATUS_SCHEDULED,STL,CGY,St. Louis Blues,Calgary Flames,0,Enterprise Center,St. Louis,False,,,26,1694
+401893661,2,2027-04-02T00:00Z,STATUS_SCHEDULED,NSH,CHI,Nashville Predators,Chicago Blackhawks,0,Bridgestone Arena,Nashville,False,,,30,3396
+401893662,2,2027-04-02T01:00Z,STATUS_SCHEDULED,UTA,ANA,Utah Mammoth,Anaheim Ducks,0,Delta Center,Salt Lake City,False,,,63,1344
+401893663,2,2027-04-02T23:00Z,STATUS_SCHEDULED,DET,CAR,Detroit Red Wings,Carolina Hurricanes,0,Little Caesars Arena,Detroit,False,,,36,1450
+401893664,2,2027-04-02T23:00Z,STATUS_SCHEDULED,NYI,OTT,New York Islanders,Ottawa Senators,0,UBS Arena,Elmont,False,,,43,1602
+401893665,2,2027-04-03T00:00Z,STATUS_SCHEDULED,MIN,DAL,Minnesota Wild,Dallas Stars,0,Grand Casino Arena,Saint Paul,False,,,116,1344
+401893666,2,2027-04-03T01:00Z,STATUS_SCHEDULED,COL,LA,Colorado Avalanche,Los Angeles Kings,0,Ball Arena,Denver,False,,,58,1795
+401893667,2,2027-04-03T02:00Z,STATUS_SCHEDULED,VGK,EDM,Vegas Golden Knights,Edmonton Oilers,0,T-Mobile Arena,Las Vegas,False,,,73,2758
+401893668,2,2027-04-03T16:30Z,STATUS_SCHEDULED,NYR,FLA,New York Rangers,Florida Panthers,0,Madison Square Garden,New York,False,ABC,,141,1134
+401893669,2,2027-04-03T19:00Z,STATUS_SCHEDULED,BOS,TB,Boston Bruins,Tampa Bay Lightning,0,TD Garden,Boston,False,ABC,,69,2159
+401893670,2,2027-04-03T19:30Z,STATUS_SCHEDULED,NSH,CGY,Nashville Predators,Calgary Flames,0,Bridgestone Arena,Nashville,False,,,37,3975
+401893671,2,2027-04-03T21:00Z,STATUS_SCHEDULED,WSH,CBJ,Washington Capitals,Columbus Blue Jackets,0,Capital One Arena,Washington,False,,,,
+401893672,2,2027-04-03T21:00Z,STATUS_SCHEDULED,CAR,NJ,Carolina Hurricanes,New Jersey Devils,0,Lenovo Center,Raleigh,False,,,81,2435
+401893673,2,2027-04-03T22:00Z,STATUS_SCHEDULED,DAL,CHI,Dallas Stars,Chicago Blackhawks,0,American Airlines Center,Dallas,False,,,71,1211
+401893674,2,2027-04-03T23:00Z,STATUS_SCHEDULED,TOR,BUF,Toronto Maple Leafs,Buffalo Sabres,0,Scotiabank Arena,Toronto,False,,,134,932
+401893675,2,2027-04-03T23:00Z,STATUS_SCHEDULED,SEA,WPG,Seattle Kraken,Winnipeg Jets,0,Climate Pledge Arena,Seattle,False,,,66,1340
+401893676,2,2027-04-04T00:00Z,STATUS_SCHEDULED,PIT,PHI,Pittsburgh Penguins,Philadelphia Flyers,0,PPG Paints Arena,Pittsburgh,False,ABC,,163,1072
+401893677,2,2027-04-04T02:00Z,STATUS_SCHEDULED,UTA,VGK,Utah Mammoth,Vegas Golden Knights,0,Delta Center,Salt Lake City,False,,,78,1137
+401893678,2,2027-04-04T02:00Z,STATUS_SCHEDULED,VAN,SJ,Vancouver Canucks,San Jose Sharks,0,Rogers Arena,Vancouver,False,,,77,1120
+401893679,2,2027-04-04T02:00Z,STATUS_SCHEDULED,ANA,EDM,Anaheim Ducks,Edmonton Oilers,0,Honda Center,Anaheim,False,,,70,1129
+401893680,2,2027-04-04T02:30Z,STATUS_SCHEDULED,LA,STL,Los Angeles Kings,St. Louis Blues,0,crypto.com Arena,Los Angeles,False,,,58,2530
+401893681,2,2027-04-04T18:00Z,STATUS_SCHEDULED,MIN,COL,Minnesota Wild,Colorado Avalanche,0,Grand Casino Arena,Saint Paul,False,TNT|truTV,,127,1187
+401893683,2,2027-04-04T19:00Z,STATUS_SCHEDULED,OTT,DET,Ottawa Senators,Detroit Red Wings,0,Canadian Tire Centre,Ottawa,False,,,30,931
+401893682,2,2027-04-04T20:30Z,STATUS_SCHEDULED,NJ,FLA,New Jersey Devils,Florida Panthers,0,Prudential Center,Newark,False,TNT|truTV,,52,1809
+401893684,2,2027-04-04T23:00Z,STATUS_SCHEDULED,WSH,PIT,Washington Capitals,Pittsburgh Penguins,0,Capital One Arena,Washington,False,ESPN,,594,2029
+401893685,2,2027-04-04T23:30Z,STATUS_SCHEDULED,NYI,MTL,New York Islanders,Montreal Canadiens,0,UBS Arena,Elmont,False,,,61,1651
+401893686,2,2027-04-05T01:30Z,STATUS_SCHEDULED,SJ,STL,San Jose Sharks,St. Louis Blues,0,SAP Center at San Jose,San Jose,False,ESPN,,53,1055
+401893687,2,2027-04-05T18:00Z,STATUS_SCHEDULED,CAR,PHI,Carolina Hurricanes,Philadelphia Flyers,0,Lenovo Center,Raleigh,False,,,44,2898
+401893688,2,2027-04-05T23:00Z,STATUS_SCHEDULED,BUF,TB,Buffalo Sabres,Tampa Bay Lightning,0,KeyBank Center,Buffalo,False,,,53,1932
+401893689,2,2027-04-05T23:00Z,STATUS_SCHEDULED,TOR,BOS,Toronto Maple Leafs,Boston Bruins,0,Scotiabank Arena,Toronto,False,,,152,535
+401893690,2,2027-04-06T00:00Z,STATUS_SCHEDULED,DAL,SEA,Dallas Stars,Seattle Kraken,0,American Airlines Center,Dallas,False,,,40,948
+401893691,2,2027-04-06T01:30Z,STATUS_SCHEDULED,UTA,WPG,Utah Mammoth,Winnipeg Jets,0,Delta Center,Salt Lake City,False,,,55,1416
+401893692,2,2027-04-06T01:30Z,STATUS_SCHEDULED,EDM,CGY,Edmonton Oilers,Calgary Flames,0,Rogers Place,Edmonton,False,,,96,1022
+401893697,2,2027-04-06T23:00Z,STATUS_SCHEDULED,NYR,PIT,New York Rangers,Pittsburgh Penguins,0,Madison Square Garden,New York,False,ESPN,,109,1210
+401893693,2,2027-04-06T23:15Z,STATUS_SCHEDULED,FLA,MTL,Florida Panthers,Montreal Canadiens,0,Amerant Bank Arena,Sunrise,False,,,60,2925
+401893694,2,2027-04-06T23:30Z,STATUS_SCHEDULED,NJ,TB,New Jersey Devils,Tampa Bay Lightning,0,Prudential Center,Newark,False,,,35,1997
+401893696,2,2027-04-06T23:30Z,STATUS_SCHEDULED,NYI,DET,New York Islanders,Detroit Red Wings,0,UBS Arena,Elmont,False,,,35,1548
+401893695,2,2027-04-06T23:45Z,STATUS_SCHEDULED,CBJ,WSH,Columbus Blue Jackets,Washington Capitals,0,Nationwide Arena,Columbus,False,,,40,1811
+401893698,2,2027-04-07T00:00Z,STATUS_SCHEDULED,NSH,SEA,Nashville Predators,Seattle Kraken,0,Bridgestone Arena,Nashville,False,,,19,4428
+401893699,2,2027-04-07T00:00Z,STATUS_SCHEDULED,MIN,CHI,Minnesota Wild,Chicago Blackhawks,0,Grand Casino Arena,Saint Paul,False,,,97,1397
+401893700,2,2027-04-07T02:00Z,STATUS_SCHEDULED,VAN,COL,Vancouver Canucks,Colorado Avalanche,0,Rogers Arena,Vancouver,False,,,36,1308
+401893702,2,2027-04-07T02:15Z,STATUS_SCHEDULED,ANA,LA,Anaheim Ducks,Los Angeles Kings,0,Honda Center,Anaheim,False,,,81,1220
+401893701,2,2027-04-07T02:30Z,STATUS_SCHEDULED,VGK,STL,Vegas Golden Knights,St. Louis Blues,0,T-Mobile Arena,Las Vegas,False,ESPN,,48,3151
+401893704,2,2027-04-07T23:00Z,STATUS_SCHEDULED,CAR,OTT,Carolina Hurricanes,Ottawa Senators,0,Lenovo Center,Raleigh,False,,,47,3247
+401893703,2,2027-04-07T23:30Z,STATUS_SCHEDULED,BUF,BOS,Buffalo Sabres,Boston Bruins,0,KeyBank Center,Buffalo,False,TNT|truTV,,52,2040
+401893705,2,2027-04-08T00:00Z,STATUS_SCHEDULED,WPG,EDM,Winnipeg Jets,Edmonton Oilers,0,Canada Life Centre,Winnipeg,False,,,94,614
+401893706,2,2027-04-08T01:00Z,STATUS_SCHEDULED,UTA,DAL,Utah Mammoth,Dallas Stars,0,Delta Center,Salt Lake City,False,,,57,1399
+401893707,2,2027-04-08T23:00Z,STATUS_SCHEDULED,OTT,WSH,Ottawa Senators,Washington Capitals,0,Canadian Tire Centre,Ottawa,False,,,104,1020
+401893708,2,2027-04-08T23:00Z,STATUS_SCHEDULED,TB,MTL,Tampa Bay Lightning,Montreal Canadiens,0,Benchmark International Arena,Tampa,False,,,48,1716
+401893709,2,2027-04-08T23:00Z,STATUS_SCHEDULED,NJ,NYI,New Jersey Devils,New York Islanders,0,Prudential Center,Newark,False,,,41,1975
+401893710,2,2027-04-08T23:30Z,STATUS_SCHEDULED,CBJ,PHI,Columbus Blue Jackets,Philadelphia Flyers,0,Nationwide Arena,Columbus,False,TNT|truTV,,27,1232
+401893711,2,2027-04-09T00:00Z,STATUS_SCHEDULED,CHI,NSH,Chicago Blackhawks,Nashville Predators,0,United Center,Chicago,False,,,23,2357
+401893712,2,2027-04-09T00:00Z,STATUS_SCHEDULED,STL,SEA,St. Louis Blues,Seattle Kraken,0,Enterprise Center,St. Louis,False,,,30,1539
+401893713,2,2027-04-09T01:00Z,STATUS_SCHEDULED,CGY,COL,Calgary Flames,Colorado Avalanche,0,Scotiabank Saddledome,Calgary,False,,,51,1165
+401893714,2,2027-04-09T02:00Z,STATUS_SCHEDULED,SJ,MIN,San Jose Sharks,Minnesota Wild,0,SAP Center at San Jose,San Jose,False,,,42,1047
+401893715,2,2027-04-09T02:00Z,STATUS_SCHEDULED,LA,VGK,Los Angeles Kings,Vegas Golden Knights,0,crypto.com Arena,Los Angeles,False,,,59,2844
+401893716,2,2027-04-09T23:00Z,STATUS_SCHEDULED,DET,PIT,Detroit Red Wings,Pittsburgh Penguins,0,Little Caesars Arena,Detroit,False,,,52,1369
+401893717,2,2027-04-09T23:00Z,STATUS_SCHEDULED,FLA,BOS,Florida Panthers,Boston Bruins,0,Amerant Bank Arena,Sunrise,False,,,62,2738
+401893718,2,2027-04-09T23:00Z,STATUS_SCHEDULED,WPG,VAN,Winnipeg Jets,Vancouver Canucks,0,Canada Life Centre,Winnipeg,False,,,54,752
+401893719,2,2027-04-10T00:00Z,STATUS_SCHEDULED,DAL,UTA,Dallas Stars,Utah Mammoth,0,American Airlines Center,Dallas,False,,,60,967
+401893720,2,2027-04-10T16:30Z,STATUS_SCHEDULED,PHI,WSH,Philadelphia Flyers,Washington Capitals,0,Xfinity Mobile Arena,Philadelphia,False,ABC,,164,2387
+401893721,2,2027-04-10T19:00Z,STATUS_SCHEDULED,COL,MIN,Colorado Avalanche,Minnesota Wild,0,Ball Arena,Denver,False,ABC,,90,1814
+401893722,2,2027-04-10T20:00Z,STATUS_SCHEDULED,SJ,ANA,San Jose Sharks,Anaheim Ducks,0,SAP Center at San Jose,San Jose,False,,,70,1035
+401893723,2,2027-04-10T21:00Z,STATUS_SCHEDULED,NYI,CBJ,New York Islanders,Columbus Blue Jackets,0,UBS Arena,Elmont,False,,,68,1611
+401893724,2,2027-04-10T22:00Z,STATUS_SCHEDULED,BUF,DET,Buffalo Sabres,Detroit Red Wings,0,KeyBank Center,Buffalo,False,,,79,1727
+401893725,2,2027-04-10T22:00Z,STATUS_SCHEDULED,FLA,CAR,Florida Panthers,Carolina Hurricanes,0,Amerant Bank Arena,Sunrise,False,,,42,2932
+401893726,2,2027-04-10T22:00Z,STATUS_SCHEDULED,NJ,PIT,New Jersey Devils,Pittsburgh Penguins,0,Prudential Center,Newark,False,,,57,1879
+401893727,2,2027-04-10T22:00Z,STATUS_SCHEDULED,CHI,SEA,Chicago Blackhawks,Seattle Kraken,0,United Center,Chicago,False,,,61,2330
+401893728,2,2027-04-10T23:00Z,STATUS_SCHEDULED,NSH,DAL,Nashville Predators,Dallas Stars,0,Bridgestone Arena,Nashville,False,,,44,3458
+401893729,2,2027-04-10T23:00Z,STATUS_SCHEDULED,OTT,MTL,Ottawa Senators,Montreal Canadiens,0,Canadian Tire Centre,Ottawa,False,,,130,763
+401893730,2,2027-04-10T23:00Z,STATUS_SCHEDULED,NYR,TOR,New York Rangers,Toronto Maple Leafs,0,Madison Square Garden,New York,False,,,131,1362
+401893731,2,2027-04-10T23:00Z,STATUS_SCHEDULED,STL,UTA,St. Louis Blues,Utah Mammoth,0,Enterprise Center,St. Louis,False,,,47,1783
+401893732,2,2027-04-11T00:00Z,STATUS_SCHEDULED,TB,BOS,Tampa Bay Lightning,Boston Bruins,0,Benchmark International Arena,Tampa,False,ABC,,77,1405
+401893733,2,2027-04-11T02:00Z,STATUS_SCHEDULED,CGY,VAN,Calgary Flames,Vancouver Canucks,0,Scotiabank Saddledome,Calgary,False,,,398,1142
+401893734,2,2027-04-11T02:00Z,STATUS_SCHEDULED,EDM,WPG,Edmonton Oilers,Winnipeg Jets,0,Rogers Place,Edmonton,False,,,87,1158
+401893735,2,2027-04-11T02:30Z,STATUS_SCHEDULED,VGK,LA,Vegas Golden Knights,Los Angeles Kings,0,T-Mobile Arena,Las Vegas,False,,,67,2604

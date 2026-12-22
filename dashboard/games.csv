@@ -1,0 +1,1338 @@
+game_id,home,team_name,rank,games,date,dow,away,opponent,played,demand_index,pred_price,avg_price,market_price,event,exp_att,fill_pct,gate_value
+2026020877,ANA,Anaheim Ducks,1,42,2027-01-30,Sat,NSH,Nashville Predators,False,205.2,123.0,60.5,123.0,True,16844.0,98.1,2071812.0
+2026020409,ANA,Anaheim Ducks,2,42,2026-11-27,Fri,LAK,Los Angeles Kings,True,162.2,95.4,60.5,,False,17174.0,100.0,1638192.0
+2026021027,ANA,Anaheim Ducks,3,42,2027-02-27,Sat,MTL,Montréal Canadiens,False,136.5,81.0,60.5,71.0,False,17017.0,99.1,1378314.0
+2026020618,ANA,Anaheim Ducks,4,42,2026-12-27,Sun,COL,Colorado Avalanche,False,134.2,79.4,60.5,71.0,False,17060.0,99.3,1355374.0
+2026021288,ANA,Anaheim Ducks,5,42,2027-04-03,Sat,EDM,Edmonton Oilers,False,133.7,79.0,60.5,70.0,False,17099.0,99.6,1350388.0
+2026021184,ANA,Anaheim Ducks,6,42,2027-03-20,Sat,VGK,Vegas Golden Knights,False,130.2,77.7,60.5,71.0,False,16906.0,98.4,1314119.0
+2026020282,ANA,Anaheim Ducks,7,42,2026-11-08,Sun,PIT,Pittsburgh Penguins,True,128.5,75.5,60.5,,False,17174.0,100.0,1296958.0
+2026020120,ANA,Anaheim Ducks,8,42,2026-10-16,Fri,BOS,Boston Bruins,True,127.3,74.8,60.5,,False,17174.0,100.0,1285433.0
+2026020037,ANA,Anaheim Ducks,9,42,2026-10-04,Sun,FLA,Florida Panthers,True,116.8,68.6,60.5,,False,17174.0,100.0,1178826.0
+2026020636,ANA,Anaheim Ducks,10,42,2026-12-29,Tue,TOR,Toronto Maple Leafs,False,116.5,69.6,60.5,66.0,False,16890.0,98.3,1176374.0
+2026020055,ANA,Anaheim Ducks,11,42,2026-10-07,Wed,EDM,Edmonton Oilers,True,112.8,66.3,60.5,,False,17174.0,100.0,1138689.0
+2026021311,ANA,Anaheim Ducks,12,42,2027-04-06,Tue,LAK,Los Angeles Kings,False,109.9,66.3,60.5,81.0,False,16737.0,97.5,1109992.0
+2026020859,ANA,Anaheim Ducks,13,42,2027-01-28,Thu,CHI,Chicago Blackhawks,False,109.7,66.5,60.5,88.0,False,16643.0,96.9,1107279.0
+2026020652,ANA,Anaheim Ducks,14,42,2027-01-01,Fri,NJD,New Jersey Devils,False,108.5,64.3,60.5,61.0,False,17041.0,99.2,1095910.0
+2026020724,ANA,Anaheim Ducks,15,42,2027-01-10,Sun,WSH,Washington Capitals,False,107.8,64.9,60.5,56.0,False,16758.0,97.6,1088212.0
+2026020398,ANA,Anaheim Ducks,16,42,2026-11-25,Wed,SJS,San Jose Sharks,True,107.4,63.2,60.5,,False,17174.0,100.0,1084640.0
+2026020324,ANA,Anaheim Ducks,17,42,2026-11-14,Sat,NYI,New York Islanders,True,103.8,64.8,60.5,,False,16184.0,94.2,1048348.0
+2026020463,ANA,Anaheim Ducks,18,42,2026-12-04,Fri,SEA,Seattle Kraken,True,102.2,62.2,60.5,,False,16578.0,96.5,1031865.0
+2026020600,ANA,Anaheim Ducks,19,42,2026-12-22,Tue,VGK,Vegas Golden Knights,False,94.6,58.5,60.5,54.0,False,16336.0,95.1,955090.0
+2026020328,ANA,Anaheim Ducks,20,42,2026-11-15,Sun,CGY,Calgary Flames,True,93.1,59.9,60.5,,False,15686.0,91.3,940313.0
+2026020231,ANA,Anaheim Ducks,21,42,2026-11-01,Sun,OTT,Ottawa Senators,True,91.9,54.0,60.5,,False,17174.0,100.0,927497.0
+2026020672,ANA,Anaheim Ducks,22,42,2027-01-03,Sun,PHI,Philadelphia Flyers,False,91.7,55.6,60.5,57.0,False,16650.0,96.9,926300.0
+2026020549,ANA,Anaheim Ducks,23,42,2026-12-16,Wed,VAN,Vancouver Canucks,True,91.2,53.6,60.5,,False,17174.0,100.0,920771.0
+2026020480,ANA,Anaheim Ducks,24,42,2026-12-06,Sun,WPG,Winnipeg Jets,True,90.9,56.8,60.5,,False,16148.0,94.0,917560.0
+2026020707,ANA,Anaheim Ducks,25,42,2027-01-08,Fri,DAL,Dallas Stars,False,88.4,53.6,60.5,55.0,False,16644.0,96.9,892668.0
+2026020297,ANA,Anaheim Ducks,26,42,2026-11-11,Wed,NSH,Nashville Predators,True,86.6,50.9,60.5,,False,17174.0,100.0,874562.0
+2026020103,ANA,Anaheim Ducks,27,42,2026-10-13,Tue,CGY,Calgary Flames,True,85.9,50.5,60.5,,False,17174.0,100.0,867809.0
+2026021068,ANA,Anaheim Ducks,28,42,2027-03-05,Fri,TBL,Tampa Bay Lightning,False,85.4,51.5,60.5,49.0,False,16736.0,97.4,862481.0
+2026020443,ANA,Anaheim Ducks,29,42,2026-12-01,Tue,MIN,Minnesota Wild,True,85.2,56.2,60.5,,False,15293.0,89.0,860194.0
+2026021195,ANA,Anaheim Ducks,30,42,2027-03-22,Mon,SJS,San Jose Sharks,False,83.4,51.0,60.5,51.0,False,16507.0,96.1,841857.0
+2026020197,ANA,Anaheim Ducks,31,42,2026-10-27,Tue,VAN,Vancouver Canucks,True,80.8,53.3,60.5,,False,15313.0,89.2,816057.0
+2026021258,ANA,Anaheim Ducks,32,42,2027-03-30,Tue,COL,Colorado Avalanche,False,80.7,49.6,60.5,52.0,False,16409.0,95.5,814654.0
+2026020905,ANA,Anaheim Ducks,33,42,2027-02-11,Thu,CHI,Chicago Blackhawks,False,79.1,48.2,60.5,44.0,False,16560.0,96.4,798185.0
+2026020211,ANA,Anaheim Ducks,34,42,2026-10-29,Thu,BUF,Buffalo Sabres,True,78.6,50.9,60.5,,False,15575.0,90.7,793478.0
+2026021152,ANA,Anaheim Ducks,35,42,2027-03-16,Tue,CAR,Carolina Hurricanes,False,74.0,45.8,60.5,44.0,False,16315.0,95.0,747434.0
+2026021002,ANA,Anaheim Ducks,36,42,2027-02-24,Wed,SEA,Seattle Kraken,False,73.3,44.4,60.5,44.0,False,16655.0,97.0,740277.0
+2026020900,ANA,Anaheim Ducks,37,42,2027-02-09,Tue,DET,Detroit Red Wings,False,72.9,44.8,60.5,49.0,False,16432.0,95.7,735614.0
+2026020737,ANA,Anaheim Ducks,38,42,2027-01-12,Tue,NYR,New York Rangers,False,72.6,44.7,60.5,45.0,False,16401.0,95.5,733108.0
+2026021087,ANA,Anaheim Ducks,39,42,2027-03-07,Sun,CBJ,Columbus Blue Jackets,False,72.5,44.4,60.5,43.0,False,16475.0,95.9,731924.0
+2026020689,ANA,Anaheim Ducks,40,42,2027-01-05,Tue,MIN,Minnesota Wild,False,70.9,44.0,60.5,45.0,False,16279.0,94.8,716091.0
+2026020753,ANA,Anaheim Ducks,41,42,2027-01-14,Thu,STL,St. Louis Blues,False,63.0,39.1,60.5,37.0,False,16261.0,94.7,635657.0
+2026021169,ANA,Anaheim Ducks,42,42,2027-03-18,Thu,UTA,Utah Mammoth,False,60.1,37.1,60.5,36.0,False,16341.0,95.2,606777.0
+2026020639,BOS,Boston Bruins,1,42,2026-12-30,Wed,EDM,Edmonton Oilers,False,223.4,217.0,97.2,217.0,True,17850.0,100.0,3873450.0
+2026020400,BOS,Boston Bruins,2,42,2026-11-27,Fri,TOR,Toronto Maple Leafs,True,173.5,168.6,97.2,,False,17850.0,100.0,3008811.0
+2026020363,BOS,Boston Bruins,3,42,2026-11-21,Sat,WSH,Washington Capitals,True,159.1,154.6,97.2,,False,17850.0,100.0,2758891.0
+2026020869,BOS,Boston Bruins,4,42,2027-01-30,Sat,TOR,Toronto Maple Leafs,False,154.6,150.2,97.2,182.0,False,17850.0,100.0,2680461.0
+2026020217,BOS,Boston Bruins,5,42,2026-10-31,Sat,CHI,Chicago Blackhawks,True,142.1,138.0,97.2,,False,17850.0,100.0,2463126.0
+2026020514,BOS,Boston Bruins,6,42,2026-12-12,Sat,NJD,New Jersey Devils,True,128.3,124.6,97.2,,False,17850.0,100.0,2224632.0
+2026020070,BOS,Boston Bruins,7,42,2026-10-10,Sat,PHI,Philadelphia Flyers,True,127.1,123.4,97.2,,False,17850.0,100.0,2202728.0
+2026020313,BOS,Boston Bruins,8,42,2026-11-14,Sat,MIN,Minnesota Wild,True,125.3,121.7,97.2,,False,17850.0,100.0,2173138.0
+2026020299,BOS,Boston Bruins,9,42,2026-11-12,Thu,MTL,Montréal Canadiens,True,124.9,121.3,97.2,,False,17850.0,100.0,2164595.0
+2026020170,BOS,Boston Bruins,10,42,2026-10-24,Sat,SJS,San Jose Sharks,True,123.6,120.0,97.2,,False,17850.0,100.0,2142500.0
+2026020464,BOS,Boston Bruins,11,42,2026-12-05,Sat,DET,Detroit Red Wings,True,123.1,119.6,97.2,,False,17850.0,100.0,2134570.0
+2026021019,BOS,Boston Bruins,12,42,2027-02-27,Sat,DET,Detroit Red Wings,False,122.8,119.2,97.2,158.0,False,17850.0,100.0,2128570.0
+2026020277,BOS,Boston Bruins,13,42,2026-11-08,Sun,FLA,Florida Panthers,True,114.0,110.7,97.2,,False,17850.0,100.0,1975874.0
+2026020003,BOS,Boston Bruins,14,42,2026-09-29,Tue,NYR,New York Rangers,True,109.8,106.7,97.2,,False,17850.0,100.0,1903947.0
+2026021071,BOS,Boston Bruins,15,42,2027-03-06,Sat,PIT,Pittsburgh Penguins,False,109.4,106.3,97.2,85.0,False,17850.0,100.0,1897187.0
+2026020576,BOS,Boston Bruins,16,42,2026-12-20,Sun,PHI,Philadelphia Flyers,True,107.6,104.5,97.2,,False,17850.0,100.0,1866116.0
+2026020602,BOS,Boston Bruins,17,42,2026-12-26,Sat,NYI,New York Islanders,False,106.5,103.4,97.2,70.0,False,17850.0,100.0,1846073.0
+2026020429,BOS,Boston Bruins,18,42,2026-11-29,Sun,VAN,Vancouver Canucks,True,95.6,92.9,97.2,,False,17850.0,100.0,1658322.0
+2026021278,BOS,Boston Bruins,19,42,2027-04-03,Sat,TBL,Tampa Bay Lightning,False,94.2,91.4,97.2,69.0,False,17850.0,100.0,1632353.0
+2026020777,BOS,Boston Bruins,20,42,2027-01-18,Mon,TBL,Tampa Bay Lightning,False,92.9,90.2,97.2,116.0,False,17850.0,100.0,1610778.0
+2026020154,BOS,Boston Bruins,21,42,2026-10-22,Thu,NSH,Nashville Predators,True,90.0,87.4,97.2,,False,17850.0,100.0,1560465.0
+2026020440,BOS,Boston Bruins,22,42,2026-12-01,Tue,COL,Colorado Avalanche,True,88.0,85.4,97.2,,False,17850.0,100.0,1525224.0
+2026020232,BOS,Boston Bruins,23,42,2026-11-02,Mon,VGK,Vegas Golden Knights,True,87.3,84.8,97.2,,False,17850.0,100.0,1513557.0
+2026020536,BOS,Boston Bruins,24,42,2026-12-15,Tue,FLA,Florida Panthers,True,82.1,79.7,97.2,,False,17850.0,100.0,1423056.0
+2026021007,BOS,Boston Bruins,25,42,2027-02-25,Thu,WSH,Washington Capitals,False,81.9,79.6,97.2,69.0,False,17850.0,100.0,1420640.0
+2026021124,BOS,Boston Bruins,26,42,2027-03-13,Sat,CGY,Calgary Flames,False,81.6,79.2,97.2,74.0,False,17850.0,100.0,1414008.0
+2026020551,BOS,Boston Bruins,27,42,2026-12-17,Thu,STL,St. Louis Blues,True,81.2,78.9,97.2,,False,17850.0,100.0,1408458.0
+2026020333,BOS,Boston Bruins,28,42,2026-11-17,Tue,LAK,Los Angeles Kings,True,80.4,78.1,97.2,,False,17850.0,100.0,1393410.0
+2026020386,BOS,Boston Bruins,29,42,2026-11-25,Wed,WPG,Winnipeg Jets,True,80.3,78.0,97.2,,False,17850.0,100.0,1393016.0
+2026021248,BOS,Boston Bruins,30,42,2027-03-30,Tue,MTL,Montréal Canadiens,False,79.7,77.5,97.2,58.0,False,17837.0,99.9,1381993.0
+2026020917,BOS,Boston Bruins,31,42,2027-02-13,Sat,CBJ,Columbus Blue Jackets,False,79.7,77.4,97.2,69.0,False,17850.0,100.0,1381410.0
+2026020041,BOS,Boston Bruins,32,42,2026-10-05,Mon,OTT,Ottawa Senators,True,73.8,71.7,97.2,,False,17850.0,100.0,1279577.0
+2026020929,BOS,Boston Bruins,33,42,2027-02-15,Mon,ANA,Anaheim Ducks,False,71.3,69.3,97.2,69.0,False,17850.0,100.0,1236993.0
+2026020056,BOS,Boston Bruins,34,42,2026-10-08,Thu,UTA,Utah Mammoth,True,71.2,69.2,97.2,,False,17850.0,100.0,1234847.0
+2026020728,BOS,Boston Bruins,35,42,2027-01-12,Tue,CAR,Carolina Hurricanes,False,70.8,69.1,97.2,69.0,False,17769.0,99.5,1227837.0
+2026021139,BOS,Boston Bruins,36,42,2027-03-15,Mon,NYI,New York Islanders,False,67.4,65.8,97.2,69.0,False,17772.0,99.6,1168946.0
+2026021211,BOS,Boston Bruins,37,42,2027-03-25,Thu,OTT,Ottawa Senators,False,65.6,63.9,97.2,69.0,False,17782.0,99.6,1136491.0
+2026020683,BOS,Boston Bruins,38,42,2027-01-05,Tue,BUF,Buffalo Sabres,False,64.9,63.2,97.2,70.0,False,17821.0,99.8,1125689.0
+2026021196,BOS,Boston Bruins,39,42,2027-03-23,Tue,BUF,Buffalo Sabres,False,64.1,62.4,97.2,69.0,False,17824.0,99.9,1111909.0
+2026020743,BOS,Boston Bruins,40,42,2027-01-14,Thu,DAL,Dallas Stars,False,60.8,59.2,97.2,58.0,False,17797.0,99.7,1054238.0
+2026020834,BOS,Boston Bruins,41,42,2027-01-26,Tue,CBJ,Columbus Blue Jackets,False,60.5,59.1,97.2,69.0,False,17759.0,99.5,1049345.0
+2026021089,BOS,Boston Bruins,42,42,2027-03-08,Mon,SEA,Seattle Kraken,False,59.4,57.8,97.2,58.0,False,17808.0,99.8,1030189.0
+2026021022,BUF,Buffalo Sabres,1,42,2027-02-27,Sat,TOR,Toronto Maple Leafs,False,189.8,119.5,63.0,127.0,False,19070.0,100.0,2278430.0
+2026020413,BUF,Buffalo Sabres,2,42,2026-11-27,Fri,PIT,Pittsburgh Penguins,True,186.5,117.4,63.0,,False,19070.0,100.0,2239019.0
+2026020559,BUF,Buffalo Sabres,3,42,2026-12-18,Fri,MTL,Montréal Canadiens,True,155.5,97.9,63.0,,False,19070.0,100.0,1867326.0
+2026020022,BUF,Buffalo Sabres,4,42,2026-10-03,Sat,CHI,Chicago Blackhawks,True,152.5,96.0,63.0,,False,19070.0,100.0,1830537.0
+2026021212,BUF,Buffalo Sabres,5,42,2027-03-25,Thu,TOR,Toronto Maple Leafs,False,140.4,88.4,63.0,98.0,False,19070.0,100.0,1685361.0
+2026021072,BUF,Buffalo Sabres,6,42,2027-03-06,Sat,NYR,New York Rangers,False,137.3,86.4,63.0,87.0,False,19070.0,100.0,1648568.0
+2026021333,BUF,Buffalo Sabres,7,42,2027-04-10,Sat,DET,Detroit Red Wings,False,132.4,83.4,63.0,79.0,False,19070.0,100.0,1590031.0
+2026020603,BUF,Buffalo Sabres,8,42,2026-12-26,Sat,NJD,New Jersey Devils,False,127.1,80.0,63.0,74.0,False,19070.0,100.0,1525719.0
+2026020776,BUF,Buffalo Sabres,9,42,2027-01-18,Mon,MTL,Montréal Canadiens,False,126.6,79.7,63.0,89.0,False,19070.0,100.0,1520179.0
+2026021160,BUF,Buffalo Sabres,10,42,2027-03-18,Thu,WSH,Washington Capitals,False,122.6,77.2,63.0,101.0,False,19070.0,100.0,1472100.0
+2026020620,BUF,Buffalo Sabres,11,42,2026-12-28,Mon,DET,Detroit Red Wings,False,116.8,73.5,63.0,73.0,False,19070.0,100.0,1402559.0
+2026021174,BUF,Buffalo Sabres,12,42,2027-03-20,Sat,FLA,Florida Panthers,False,116.1,73.1,63.0,75.0,False,19070.0,100.0,1393546.0
+2026020499,BUF,Buffalo Sabres,13,42,2026-12-10,Thu,EDM,Edmonton Oilers,True,106.7,67.2,63.0,,False,19070.0,100.0,1281224.0
+2026020387,BUF,Buffalo Sabres,14,42,2026-11-25,Wed,NYR,New York Rangers,True,105.8,66.6,63.0,,False,19070.0,100.0,1270273.0
+2026020518,BUF,Buffalo Sabres,15,42,2026-12-12,Sat,ANA,Anaheim Ducks,True,104.8,66.0,63.0,,False,19070.0,100.0,1258594.0
+2026020278,BUF,Buffalo Sabres,16,42,2026-11-08,Sun,VGK,Vegas Golden Knights,True,104.7,65.9,63.0,,False,19070.0,100.0,1256681.0
+2026020712,BUF,Buffalo Sabres,17,42,2027-01-09,Sat,CAR,Carolina Hurricanes,False,99.7,62.8,63.0,58.0,False,19070.0,100.0,1196739.0
+2026020074,BUF,Buffalo Sabres,18,42,2026-10-10,Sat,UTA,Utah Mammoth,True,97.3,61.3,63.0,,False,19070.0,100.0,1168248.0
+2026021012,BUF,Buffalo Sabres,19,42,2027-02-26,Fri,OTT,Ottawa Senators,False,93.1,58.6,63.0,64.0,False,19070.0,100.0,1117964.0
+2026020262,BUF,Buffalo Sabres,20,42,2026-11-06,Fri,CBJ,Columbus Blue Jackets,True,90.8,57.2,63.0,,False,19070.0,100.0,1090791.0
+2026021312,BUF,Buffalo Sabres,21,42,2027-04-07,Wed,BOS,Boston Bruins,False,90.5,57.0,63.0,52.0,False,19070.0,100.0,1087157.0
+2026021043,BUF,Buffalo Sabres,22,42,2027-03-02,Tue,PIT,Pittsburgh Penguins,False,90.0,56.7,63.0,49.0,False,19070.0,100.0,1081187.0
+2026020152,BUF,Buffalo Sabres,23,42,2026-10-21,Wed,PHI,Philadelphia Flyers,True,89.8,56.5,63.0,,False,19070.0,100.0,1078076.0
+2026021268,BUF,Buffalo Sabres,24,42,2027-04-01,Thu,BOS,Boston Bruins,False,89.3,56.2,63.0,53.0,False,19070.0,100.0,1071795.0
+2026020761,BUF,Buffalo Sabres,25,42,2027-01-16,Sat,NSH,Nashville Predators,False,89.1,56.1,63.0,51.0,False,19070.0,100.0,1069740.0
+2026020087,BUF,Buffalo Sabres,26,42,2026-10-12,Mon,FLA,Florida Panthers,True,88.1,55.5,63.0,,False,19070.0,100.0,1057699.0
+2026020049,BUF,Buffalo Sabres,27,42,2026-10-06,Tue,MIN,Minnesota Wild,True,87.2,54.9,63.0,,False,19070.0,100.0,1046917.0
+2026020247,BUF,Buffalo Sabres,28,42,2026-11-04,Wed,OTT,Ottawa Senators,True,87.1,54.8,63.0,,False,19070.0,100.0,1045247.0
+2026020579,BUF,Buffalo Sabres,29,42,2026-12-20,Sun,LAK,Los Angeles Kings,True,86.8,54.6,63.0,,False,19070.0,100.0,1042170.0
+2026020293,BUF,Buffalo Sabres,30,42,2026-11-11,Wed,TBL,Tampa Bay Lightning,True,85.6,53.9,63.0,,False,19070.0,100.0,1027882.0
+2026020057,BUF,Buffalo Sabres,31,42,2026-10-08,Thu,DAL,Dallas Stars,True,84.9,53.5,63.0,,False,19070.0,100.0,1019883.0
+2026020951,BUF,Buffalo Sabres,32,42,2027-02-18,Thu,CAR,Carolina Hurricanes,False,76.5,48.1,63.0,46.0,False,19070.0,100.0,918216.0
+2026020744,BUF,Buffalo Sabres,33,42,2027-01-14,Thu,COL,Colorado Avalanche,False,76.1,47.9,63.0,52.0,False,19070.0,100.0,914247.0
+2026021297,BUF,Buffalo Sabres,34,42,2027-04-05,Mon,TBL,Tampa Bay Lightning,False,75.8,47.7,63.0,53.0,False,19055.0,99.9,909664.0
+2026020537,BUF,Buffalo Sabres,35,42,2026-12-15,Tue,CGY,Calgary Flames,True,73.8,46.4,63.0,,False,19070.0,100.0,885714.0
+2026021140,BUF,Buffalo Sabres,36,42,2027-03-15,Mon,SJS,San Jose Sharks,False,70.4,44.3,63.0,44.0,False,19070.0,100.0,845728.0
+2026021056,BUF,Buffalo Sabres,37,42,2027-03-04,Thu,STL,St. Louis Blues,False,64.6,40.6,63.0,40.0,False,19070.0,100.0,775096.0
+2026020887,BUF,Buffalo Sabres,38,42,2027-02-03,Wed,NYI,New York Islanders,False,63.4,39.9,63.0,39.0,False,19070.0,100.0,761631.0
+2026020798,BUF,Buffalo Sabres,39,42,2027-01-21,Thu,SEA,Seattle Kraken,False,60.3,38.0,63.0,37.0,False,19070.0,100.0,724409.0
+2026020729,BUF,Buffalo Sabres,40,42,2027-01-12,Tue,NJD,New Jersey Devils,False,56.4,35.6,63.0,31.0,False,19031.0,99.8,677648.0
+2026021092,BUF,Buffalo Sabres,41,42,2027-03-09,Tue,VAN,Vancouver Canucks,False,54.1,34.2,63.0,31.0,False,18977.0,99.5,649612.0
+2026020674,BUF,Buffalo Sabres,42,42,2027-01-04,Mon,WPG,Winnipeg Jets,False,53.8,34.1,63.0,33.0,False,18950.0,99.4,645859.0
+2026020606,CAR,Carolina Hurricanes,1,41,2026-12-26,Sat,PIT,Pittsburgh Penguins,False,172.6,154.7,90.1,150.0,False,18991.0,100.0,2937472.0
+2026020018,CAR,Carolina Hurricanes,2,41,2026-10-02,Fri,WSH,Washington Capitals,True,147.9,133.1,90.1,,False,18905.0,99.5,2516309.0
+2026020359,CAR,Carolina Hurricanes,3,41,2026-11-21,Sat,EDM,Edmonton Oilers,True,140.6,127.0,90.1,,False,18855.0,99.3,2393647.0
+2026020471,CAR,Carolina Hurricanes,4,41,2026-12-05,Sat,TOR,Toronto Maple Leafs,True,138.2,125.1,90.1,,False,18800.0,99.0,2352524.0
+2026020271,CAR,Carolina Hurricanes,5,41,2026-11-07,Sat,CHI,Chicago Blackhawks,True,136.2,122.9,90.1,,False,18862.0,99.3,2317217.0
+2026020527,CAR,Carolina Hurricanes,6,41,2026-12-13,Sun,BOS,Boston Bruins,True,126.9,114.9,90.1,,False,18800.0,99.0,2159845.0
+2026020093,CAR,Carolina Hurricanes,7,41,2026-10-13,Tue,WSH,Washington Capitals,True,117.0,105.8,90.1,,False,18828.0,99.1,1991575.0
+2026020977,CAR,Carolina Hurricanes,8,41,2027-02-21,Sun,NYR,New York Rangers,False,114.0,102.6,90.1,102.0,False,18907.0,99.6,1940765.0
+2026020623,CAR,Carolina Hurricanes,9,41,2026-12-28,Mon,TBL,Tampa Bay Lightning,False,114.0,102.4,90.1,115.0,False,18961.0,99.8,1940749.0
+2026020352,CAR,Carolina Hurricanes,10,41,2026-11-19,Thu,MTL,Montréal Canadiens,True,110.7,100.0,90.1,,False,18838.0,99.2,1884545.0
+2026020774,CAR,Carolina Hurricanes,11,41,2027-01-17,Sun,VGK,Vegas Golden Knights,False,108.8,98.1,90.1,119.0,False,18890.0,99.5,1852299.0
+2026020659,CAR,Carolina Hurricanes,12,41,2027-01-02,Sat,NSH,Nashville Predators,False,106.8,96.0,90.1,94.0,False,18946.0,99.8,1818421.0
+2026021024,CAR,Carolina Hurricanes,13,41,2027-02-27,Sat,TBL,Tampa Bay Lightning,False,106.1,95.3,90.1,99.0,False,18947.0,99.8,1805272.0
+2026020755,CAR,Carolina Hurricanes,14,41,2027-01-15,Fri,PHI,Philadelphia Flyers,False,105.3,94.6,90.1,107.0,False,18945.0,99.8,1792872.0
+2026020921,CAR,Carolina Hurricanes,15,41,2027-02-13,Sat,BUF,Buffalo Sabres,False,104.6,93.8,90.1,99.0,False,18982.0,100.0,1779779.0
+2026021128,CAR,Carolina Hurricanes,16,41,2027-03-13,Sat,NJD,New Jersey Devils,False,102.3,91.7,90.1,90.0,False,18987.0,100.0,1741740.0
+2026020421,CAR,Carolina Hurricanes,17,41,2026-11-28,Sat,OTT,Ottawa Senators,True,102.1,92.1,90.1,,False,18859.0,99.3,1737763.0
+2026021065,CAR,Carolina Hurricanes,18,41,2027-03-05,Fri,TOR,Toronto Maple Leafs,False,100.2,89.9,90.1,76.0,False,18960.0,99.8,1704967.0
+2026020512,CAR,Carolina Hurricanes,19,41,2026-12-11,Fri,NYI,New York Islanders,True,100.0,90.5,90.1,,False,18800.0,99.0,1702324.0
+2026021281,CAR,Carolina Hurricanes,20,41,2027-04-03,Sat,NJD,New Jersey Devils,False,100.0,89.7,90.1,81.0,False,18968.0,99.9,1701135.0
+2026020227,CAR,Carolina Hurricanes,21,41,2026-11-01,Sun,WPG,Winnipeg Jets,True,98.8,89.3,90.1,,False,18818.0,99.1,1681082.0
+2026020189,CAR,Carolina Hurricanes,22,41,2026-10-27,Tue,BOS,Boston Bruins,True,98.0,88.7,90.1,,False,18811.0,99.1,1667993.0
+2026020490,CAR,Carolina Hurricanes,23,41,2026-12-08,Tue,NYR,New York Rangers,True,97.0,87.8,90.1,,False,18800.0,99.0,1651373.0
+2026020698,CAR,Carolina Hurricanes,24,41,2027-01-07,Thu,PIT,Pittsburgh Penguins,False,96.0,86.3,90.1,92.0,False,18938.0,99.7,1633813.0
+2026020817,CAR,Carolina Hurricanes,25,41,2027-01-23,Sat,ANA,Anaheim Ducks,False,96.0,86.2,90.1,84.0,False,18946.0,99.8,1633536.0
+2026020001,CAR,Carolina Hurricanes,26,41,2026-09-29,Tue,FLA,Florida Panthers,True,91.7,81.0,90.1,,False,19250.0,100.0,1560156.0
+2026020962,CAR,Carolina Hurricanes,27,41,2027-02-19,Fri,DET,Detroit Red Wings,False,91.4,81.9,90.1,79.0,False,18989.0,100.0,1555140.0
+2026021006,CAR,Carolina Hurricanes,28,41,2027-02-25,Thu,SJS,San Jose Sharks,False,90.3,81.6,90.1,99.0,False,18851.0,99.3,1537576.0
+2026020872,CAR,Carolina Hurricanes,29,41,2027-01-30,Sat,LAK,Los Angeles Kings,False,87.3,78.4,90.1,69.0,False,18950.0,99.8,1485842.0
+2026020904,CAR,Carolina Hurricanes,30,41,2027-02-11,Thu,MIN,Minnesota Wild,False,86.2,77.8,90.1,86.0,False,18852.0,99.3,1466875.0
+2026020061,CAR,Carolina Hurricanes,31,41,2026-10-08,Thu,VAN,Vancouver Canucks,True,80.3,72.7,90.1,,False,18800.0,99.0,1367173.0
+2026020453,CAR,Carolina Hurricanes,32,41,2026-12-03,Thu,CBJ,Columbus Blue Jackets,True,79.6,72.1,90.1,,False,18800.0,99.0,1355483.0
+2026020898,CAR,Carolina Hurricanes,33,41,2027-02-09,Tue,COL,Colorado Avalanche,False,79.6,71.9,90.1,76.0,False,18821.0,99.1,1354014.0
+2026020206,CAR,Carolina Hurricanes,34,41,2026-10-29,Thu,CBJ,Columbus Blue Jackets,True,77.5,70.1,90.1,,False,18800.0,99.0,1318757.0
+2026021082,CAR,Carolina Hurricanes,35,41,2027-03-07,Sun,UTA,Utah Mammoth,False,77.4,70.0,90.1,71.0,False,18827.0,99.1,1317756.0
+2026020681,CAR,Carolina Hurricanes,36,41,2027-01-05,Tue,STL,St. Louis Blues,False,75.4,68.6,90.1,79.0,False,18709.0,98.5,1282693.0
+2026021216,CAR,Carolina Hurricanes,37,41,2027-03-25,Thu,DAL,Dallas Stars,False,73.6,66.3,90.1,65.0,False,18892.0,99.5,1253225.0
+2026021119,CAR,Carolina Hurricanes,38,41,2027-03-12,Fri,CGY,Calgary Flames,False,72.8,65.4,90.1,57.0,False,18930.0,99.7,1238534.0
+2026020851,CAR,Carolina Hurricanes,39,41,2027-01-28,Thu,NYI,New York Islanders,False,72.3,65.2,90.1,70.0,False,18868.0,99.4,1229898.0
+2026021296,CAR,Carolina Hurricanes,40,41,2027-04-05,Mon,PHI,Philadelphia Flyers,False,63.6,57.6,90.1,44.0,False,18790.0,98.9,1081560.0
+2026021313,CAR,Carolina Hurricanes,41,41,2027-04-07,Wed,OTT,Ottawa Senators,False,60.6,54.9,90.1,47.0,False,18805.0,99.0,1032170.0
+2026020515,CBJ,Columbus Blue Jackets,1,42,2026-12-12,Sat,MTL,Montréal Canadiens,True,184.5,62.6,36.1,,False,17199.0,99.2,1076209.0
+2026020407,CBJ,Columbus Blue Jackets,2,42,2026-11-27,Fri,DET,Detroit Red Wings,True,181.8,61.5,36.1,,False,17245.0,99.4,1060537.0
+2026020068,CBJ,Columbus Blue Jackets,3,42,2026-10-09,Fri,PIT,Pittsburgh Penguins,True,177.8,60.8,36.1,,False,17057.0,98.4,1036748.0
+2026020129,CBJ,Columbus Blue Jackets,4,42,2026-10-17,Sat,NYR,New York Rangers,True,151.1,55.0,36.1,,False,16021.0,92.4,881187.0
+2026020873,CBJ,Columbus Blue Jackets,5,42,2027-01-30,Sat,DET,Detroit Red Wings,False,146.8,50.1,36.1,53.0,False,17080.0,98.5,856081.0
+2026020660,CBJ,Columbus Blue Jackets,6,42,2027-01-02,Sat,BOS,Boston Bruins,False,145.5,50.0,36.1,54.0,False,16969.0,97.9,848484.0
+2026020319,CBJ,Columbus Blue Jackets,7,42,2026-11-14,Sat,PHI,Philadelphia Flyers,True,142.4,52.5,36.1,,False,15819.0,91.2,830341.0
+2026020613,CBJ,Columbus Blue Jackets,8,42,2026-12-27,Sun,EDM,Edmonton Oilers,False,142.0,48.1,36.1,42.0,False,17226.0,99.3,827924.0
+2026020645,CBJ,Columbus Blue Jackets,9,42,2026-12-31,Thu,WSH,Washington Capitals,False,129.9,45.0,36.1,37.0,False,16841.0,97.1,757639.0
+2026020174,CBJ,Columbus Blue Jackets,10,42,2026-10-24,Sat,VGK,Vegas Golden Knights,True,126.7,44.9,36.1,,False,16451.0,94.9,738954.0
+2026021129,CBJ,Columbus Blue Jackets,11,42,2027-03-13,Sat,SJS,San Jose Sharks,False,121.4,42.4,36.1,47.0,False,16715.0,96.4,708251.0
+2026020027,CBJ,Columbus Blue Jackets,12,42,2026-10-03,Sat,UTA,Utah Mammoth,True,118.4,40.2,36.1,,False,17176.0,99.0,690311.0
+2026020971,CBJ,Columbus Blue Jackets,13,42,2027-02-20,Sat,NSH,Nashville Predators,False,109.5,38.2,36.1,40.0,False,16714.0,96.4,638641.0
+2026021235,CBJ,Columbus Blue Jackets,14,42,2027-03-27,Sat,STL,St. Louis Blues,False,108.3,37.8,36.1,40.0,False,16712.0,96.4,631528.0
+2026021304,CBJ,Columbus Blue Jackets,15,42,2027-04-06,Tue,WSH,Washington Capitals,False,106.5,38.8,36.1,40.0,False,15988.0,92.2,620862.0
+2026020572,CBJ,Columbus Blue Jackets,16,42,2026-12-19,Sat,LAK,Los Angeles Kings,True,106.2,38.8,36.1,,False,15969.0,92.1,619537.0
+2026021025,CBJ,Columbus Blue Jackets,17,42,2027-02-27,Sat,NYI,New York Islanders,False,104.8,36.6,36.1,37.0,False,16672.0,96.1,611001.0
+2026020011,CBJ,Columbus Blue Jackets,18,42,2026-10-01,Thu,BUF,Buffalo Sabres,True,102.6,32.9,36.1,,False,18207.0,100.0,598179.0
+2026021150,CBJ,Columbus Blue Jackets,19,42,2027-03-16,Tue,PIT,Pittsburgh Penguins,False,99.5,35.6,36.1,34.0,False,16296.0,94.0,580330.0
+2026021015,CBJ,Columbus Blue Jackets,20,42,2027-02-26,Fri,NJD,New Jersey Devils,False,92.4,32.2,36.1,34.0,False,16735.0,96.5,538909.0
+2026020505,CBJ,Columbus Blue Jackets,21,42,2026-12-10,Thu,MIN,Minnesota Wild,True,91.5,35.3,36.1,,False,15101.0,87.1,533423.0
+2026020145,CBJ,Columbus Blue Jackets,22,42,2026-10-20,Tue,TOR,Toronto Maple Leafs,True,91.1,35.3,36.1,,False,15073.0,86.9,531455.0
+2026021217,CBJ,Columbus Blue Jackets,23,42,2027-03-25,Thu,CHI,Chicago Blackhawks,False,89.8,32.7,36.1,34.0,False,15995.0,92.2,523455.0
+2026020393,CBJ,Columbus Blue Jackets,24,42,2026-11-25,Wed,NJD,New Jersey Devils,True,89.6,32.4,36.1,,False,16105.0,92.9,522351.0
+2026020594,CBJ,Columbus Blue Jackets,25,42,2026-12-22,Tue,MTL,Montréal Canadiens,False,85.5,32.7,36.1,27.0,False,15236.0,87.9,498825.0
+2026020244,CBJ,Columbus Blue Jackets,26,42,2026-11-03,Tue,COL,Colorado Avalanche,True,83.8,32.7,36.1,,False,14959.0,86.3,488752.0
+2026020704,CBJ,Columbus Blue Jackets,27,42,2027-01-08,Fri,BUF,Buffalo Sabres,False,83.6,29.6,36.1,28.0,False,16465.0,94.9,487431.0
+2026020825,CBJ,Columbus Blue Jackets,28,42,2027-01-24,Sun,ANA,Anaheim Ducks,False,83.0,30.5,36.1,35.0,False,15902.0,91.7,484294.0
+2026020258,CBJ,Columbus Blue Jackets,29,42,2026-11-05,Thu,DAL,Dallas Stars,True,79.6,30.9,36.1,,False,15020.0,86.6,464341.0
+2026020541,CBJ,Columbus Blue Jackets,30,42,2026-12-15,Tue,CAR,Carolina Hurricanes,True,78.8,31.2,36.1,,False,14730.0,84.9,459507.0
+2026020304,CBJ,Columbus Blue Jackets,31,42,2026-11-12,Thu,TBL,Tampa Bay Lightning,True,77.9,30.1,36.1,,False,15101.0,87.1,454152.0
+2026020289,CBJ,Columbus Blue Jackets,32,42,2026-11-10,Tue,FLA,Florida Panthers,True,76.5,31.6,36.1,,False,14134.0,81.5,446212.0
+2026021319,CBJ,Columbus Blue Jackets,33,42,2027-04-08,Thu,PHI,Philadelphia Flyers,False,76.4,27.2,36.1,27.0,False,16345.0,94.3,445383.0
+2026020091,CBJ,Columbus Blue Jackets,34,42,2026-10-13,Tue,FLA,Florida Panthers,True,76.1,32.8,36.1,,False,13538.0,78.1,444009.0
+2026020556,CBJ,Columbus Blue Jackets,35,42,2026-12-17,Thu,SEA,Seattle Kraken,True,71.0,29.5,36.1,,False,14033.0,80.9,414123.0
+2026020682,CBJ,Columbus Blue Jackets,36,42,2027-01-05,Tue,NYR,New York Rangers,False,66.4,24.9,36.1,23.0,False,15534.0,89.6,387105.0
+2026021110,CBJ,Columbus Blue Jackets,37,42,2027-03-11,Thu,VAN,Vancouver Canucks,False,54.6,20.6,36.1,19.0,False,15469.0,89.2,318413.0
+2026020804,CBJ,Columbus Blue Jackets,38,42,2027-01-21,Thu,CGY,Calgary Flames,False,53.7,19.9,36.1,18.0,False,15692.0,90.5,312976.0
+2026021038,CBJ,Columbus Blue Jackets,39,42,2027-03-01,Mon,CAR,Carolina Hurricanes,False,51.7,20.0,36.1,15.0,False,15056.0,86.8,301308.0
+2026020903,CBJ,Columbus Blue Jackets,40,42,2027-02-11,Thu,OTT,Ottawa Senators,False,50.3,18.8,36.1,16.0,False,15614.0,90.0,293610.0
+2026020852,CBJ,Columbus Blue Jackets,41,42,2027-01-28,Thu,WPG,Winnipeg Jets,False,46.6,17.7,36.1,15.0,False,15366.0,88.6,272069.0
+2026020987,CBJ,Columbus Blue Jackets,42,42,2027-02-22,Mon,NYI,New York Islanders,False,44.7,17.4,36.1,15.0,False,14989.0,86.4,260912.0
+2026021342,CGY,Calgary Flames,1,42,2027-04-10,Sat,VAN,Vancouver Canucks,False,658.4,398.0,62.0,398.0,True,18196.0,97.3,7242008.0
+2026021205,CGY,Calgary Flames,2,42,2027-03-23,Tue,EDM,Edmonton Oilers,False,238.8,147.0,62.0,147.0,True,17867.0,95.6,2626449.0
+2026020855,CGY,Calgary Flames,3,42,2027-01-28,Thu,MTL,Montréal Canadiens,False,169.7,106.0,62.0,106.0,True,17611.0,94.2,1866766.0
+2026020468,CGY,Calgary Flames,4,42,2026-12-05,Sat,WSH,Washington Capitals,True,156.6,89.3,62.0,,False,19289.0,100.0,1722746.0
+2026021052,CGY,Calgary Flames,5,42,2027-03-03,Wed,EDM,Edmonton Oilers,False,143.9,88.0,62.0,124.0,False,17995.0,96.3,1582906.0
+2026020360,CGY,Calgary Flames,6,42,2026-11-21,Sat,CHI,Chicago Blackhawks,True,132.8,79.3,62.0,,False,18411.0,98.5,1460110.0
+2026020609,CGY,Calgary Flames,7,42,2026-12-26,Sat,VAN,Vancouver Canucks,False,132.5,79.7,62.0,68.0,False,18282.0,97.8,1457753.0
+2026020632,CGY,Calgary Flames,8,42,2026-12-29,Tue,SJS,San Jose Sharks,False,106.8,65.8,62.0,76.0,False,17839.0,95.4,1174126.0
+2026020178,CGY,Calgary Flames,9,42,2026-10-24,Sat,DET,Detroit Red Wings,True,103.1,63.8,62.0,,False,17779.0,95.1,1134175.0
+2026020964,CGY,Calgary Flames,10,42,2027-02-19,Fri,PIT,Pittsburgh Penguins,False,100.9,61.7,62.0,71.0,False,17977.0,96.2,1110027.0
+2026020648,CGY,Calgary Flames,11,42,2026-12-31,Thu,WPG,Winnipeg Jets,False,98.3,61.1,62.0,76.0,False,17706.0,94.7,1081603.0
+2026021239,CGY,Calgary Flames,12,42,2027-03-27,Sat,VGK,Vegas Golden Knights,False,97.5,59.4,62.0,57.0,False,18065.0,96.6,1072185.0
+2026020082,CGY,Calgary Flames,13,42,2026-10-10,Sat,ANA,Anaheim Ducks,True,96.1,62.6,62.0,,False,16894.0,90.4,1057175.0
+2026021067,CGY,Calgary Flames,14,42,2027-03-05,Fri,CHI,Chicago Blackhawks,False,92.3,56.7,62.0,56.0,False,17897.0,95.7,1014683.0
+2026020216,CGY,Calgary Flames,15,42,2026-10-30,Fri,SEA,Seattle Kraken,True,92.2,59.9,62.0,,False,16944.0,90.6,1014106.0
+2026020014,CGY,Calgary Flames,16,42,2026-10-01,Thu,SEA,Seattle Kraken,True,89.5,53.2,62.0,,False,18494.0,98.9,984116.0
+2026020264,CGY,Calgary Flames,17,42,2026-11-06,Fri,ANA,Anaheim Ducks,True,88.7,55.9,62.0,,False,17455.0,93.4,975428.0
+2026020281,CGY,Calgary Flames,18,42,2026-11-08,Sun,PHI,Philadelphia Flyers,True,88.4,57.9,62.0,,False,16798.0,89.9,972053.0
+2026020355,CGY,Calgary Flames,19,42,2026-11-19,Thu,MIN,Minnesota Wild,True,86.1,51.8,62.0,,False,18300.0,97.9,947162.0
+2026020136,CGY,Calgary Flames,20,42,2026-10-18,Sun,CAR,Carolina Hurricanes,True,84.3,56.3,62.0,,False,16464.0,88.1,927736.0
+2026020064,CGY,Calgary Flames,21,42,2026-10-08,Thu,COL,Colorado Avalanche,True,84.3,54.9,62.0,,False,16903.0,90.4,927220.0
+2026020186,CGY,Calgary Flames,22,42,2026-10-26,Mon,TOR,Toronto Maple Leafs,True,83.6,49.8,62.0,,False,18476.0,98.8,919975.0
+2026020294,CGY,Calgary Flames,23,42,2026-11-11,Wed,NYR,New York Rangers,True,82.0,52.2,62.0,,False,17298.0,92.5,902252.0
+2026021322,CGY,Calgary Flames,24,42,2027-04-08,Thu,COL,Colorado Avalanche,False,79.9,49.9,62.0,51.0,False,17596.0,94.1,878726.0
+2026020162,CGY,Calgary Flames,25,42,2026-10-22,Thu,MIN,Minnesota Wild,True,79.8,52.2,62.0,,False,16834.0,90.1,878218.0
+2026020455,CGY,Calgary Flames,26,42,2026-12-03,Thu,BUF,Buffalo Sabres,True,74.7,47.5,62.0,,False,17293.0,92.5,821172.0
+2026020866,CGY,Calgary Flames,27,42,2027-01-30,Sat,NJD,New Jersey Devils,False,73.3,44.8,62.0,39.0,False,18000.0,96.3,805910.0
+2026020710,CGY,Calgary Flames,28,42,2027-01-09,Sat,TBL,Tampa Bay Lightning,False,69.8,43.0,62.0,34.0,False,17869.0,95.6,767785.0
+2026020948,CGY,Calgary Flames,29,42,2027-02-17,Wed,BOS,Boston Bruins,False,67.5,41.7,62.0,32.0,False,17794.0,95.2,742417.0
+2026020769,CGY,Calgary Flames,30,42,2027-01-16,Sat,LAK,Los Angeles Kings,False,63.6,39.0,62.0,29.0,False,17939.0,96.0,699299.0
+2026020493,CGY,Calgary Flames,31,42,2026-12-08,Tue,NSH,Nashville Predators,True,62.0,40.2,62.0,,False,16981.0,90.8,682309.0
+2026021190,CGY,Calgary Flames,32,42,2027-03-21,Sun,STL,St. Louis Blues,False,60.2,37.8,62.0,31.0,False,17528.0,93.8,662619.0
+2026020984,CGY,Calgary Flames,33,42,2027-02-21,Sun,OTT,Ottawa Senators,False,60.2,37.9,62.0,38.0,False,17450.0,93.4,662227.0
+2026021221,CGY,Calgary Flames,34,42,2027-03-25,Thu,LAK,Los Angeles Kings,False,50.6,32.3,62.0,30.0,False,17241.0,92.2,556273.0
+2026020750,CGY,Calgary Flames,35,42,2027-01-14,Thu,SJS,San Jose Sharks,False,50.1,31.9,62.0,25.0,False,17304.0,92.6,551289.0
+2026020882,CGY,Calgary Flames,36,42,2027-02-01,Mon,VGK,Vegas Golden Knights,False,48.9,31.3,62.0,26.0,False,17202.0,92.0,537848.0
+2026021157,CGY,Calgary Flames,37,42,2027-03-17,Wed,DAL,Dallas Stars,False,48.3,30.9,62.0,26.0,False,17188.0,91.9,531662.0
+2026020685,CGY,Calgary Flames,38,42,2027-01-05,Tue,FLA,Florida Panthers,False,46.8,30.3,62.0,26.0,False,17024.0,91.1,515015.0
+2026020891,CGY,Calgary Flames,39,42,2027-02-03,Wed,UTA,Utah Mammoth,False,45.3,29.1,62.0,,False,17089.0,91.4,497843.0
+2026021144,CGY,Calgary Flames,40,42,2027-03-15,Mon,NSH,Nashville Predators,False,42.5,27.5,62.0,25.0,False,17025.0,91.1,467800.0
+2026020700,CGY,Calgary Flames,41,42,2027-01-07,Thu,NYI,New York Islanders,False,37.1,24.0,62.0,19.0,False,17049.0,91.2,408394.0
+2026020735,CGY,Calgary Flames,42,42,2027-01-12,Tue,CBJ,Columbus Blue Jackets,False,32.3,21.2,62.0,17.0,False,16770.0,89.7,355271.0
+2026020411,CHI,Chicago Blackhawks,1,41,2026-11-27,Fri,NYR,New York Rangers,True,172.3,85.5,53.4,,False,20302.0,100.0,1735988.0
+2026020651,CHI,Chicago Blackhawks,2,41,2027-01-01,Fri,BOS,Boston Bruins,False,161.4,81.7,53.4,,False,19894.0,98.1,1626190.0
+2026020612,CHI,Chicago Blackhawks,3,41,2026-12-27,Sun,PHI,Philadelphia Flyers,False,161.3,82.4,53.4,104.0,False,19720.0,97.3,1625100.0
+2026020166,CHI,Chicago Blackhawks,4,41,2026-10-23,Fri,MTL,Montréal Canadiens,True,157.1,80.8,53.4,,False,19592.0,96.6,1582559.0
+2026020969,CHI,Chicago Blackhawks,5,41,2027-02-20,Sat,MIN,Minnesota Wild,False,141.2,73.4,53.4,78.0,False,19376.0,95.6,1422494.0
+2026020766,CHI,Chicago Blackhawks,6,41,2027-01-16,Sat,DET,Detroit Red Wings,False,138.3,71.3,53.4,76.0,False,19546.0,96.4,1393727.0
+2026020479,CHI,Chicago Blackhawks,7,41,2026-12-06,Sun,EDM,Edmonton Oilers,True,136.3,70.1,53.4,,False,19589.0,96.6,1373102.0
+2026020428,CHI,Chicago Blackhawks,8,41,2026-11-29,Sun,MIN,Minnesota Wild,True,129.3,69.1,53.4,,False,18867.0,93.0,1302907.0
+2026020078,CHI,Chicago Blackhawks,9,41,2026-10-10,Sat,CAR,Carolina Hurricanes,True,125.6,69.8,53.4,,False,18120.0,89.4,1265386.0
+2026020130,CHI,Chicago Blackhawks,10,41,2026-10-17,Sat,DAL,Dallas Stars,True,119.7,66.2,53.4,,False,18233.0,89.9,1206596.0
+2026021336,CHI,Chicago Blackhawks,11,41,2027-04-10,Sat,SEA,Seattle Kraken,False,119.2,60.4,53.4,61.0,False,19888.0,98.1,1201176.0
+2026020312,CHI,Chicago Blackhawks,12,41,2026-11-14,Sat,WPG,Winnipeg Jets,True,119.0,65.0,53.4,,False,18451.0,91.0,1198874.0
+2026020631,CHI,Chicago Blackhawks,13,41,2026-12-29,Tue,VGK,Vegas Golden Knights,False,118.8,63.3,53.4,75.0,False,18922.0,93.3,1197480.0
+2026020180,CHI,Chicago Blackhawks,14,41,2026-10-25,Sun,FLA,Florida Panthers,True,114.7,63.8,53.4,,False,18117.0,89.4,1155823.0
+2026020522,CHI,Chicago Blackhawks,15,41,2026-12-12,Sat,UTA,Utah Mammoth,True,110.5,56.7,53.4,,False,19631.0,96.8,1113754.0
+2026020338,CHI,Chicago Blackhawks,16,41,2026-11-17,Tue,TOR,Toronto Maple Leafs,True,104.8,52.8,53.4,,False,19988.0,98.6,1055629.0
+2026021033,CHI,Chicago Blackhawks,17,41,2027-02-28,Sun,COL,Colorado Avalanche,False,104.1,55.1,53.4,55.0,False,19020.0,93.8,1048949.0
+2026021135,CHI,Chicago Blackhawks,18,41,2027-03-14,Sun,ANA,Anaheim Ducks,False,99.1,52.6,53.4,61.0,False,18983.0,93.6,998982.0
+2026021225,CHI,Chicago Blackhawks,19,41,2027-03-26,Fri,NSH,Nashville Predators,False,97.2,51.2,53.4,56.0,False,19131.0,94.4,979388.0
+2026020829,CHI,Chicago Blackhawks,20,41,2027-01-24,Sun,VGK,Vegas Golden Knights,False,96.8,51.5,53.4,56.0,False,18956.0,93.5,975599.0
+2026020809,CHI,Chicago Blackhawks,21,41,2027-01-22,Fri,VAN,Vancouver Canucks,False,95.0,50.3,53.4,57.0,False,19022.0,93.8,956941.0
+2026020050,CHI,Chicago Blackhawks,22,41,2026-10-06,Tue,STL,St. Louis Blues,True,93.7,46.6,53.4,,False,20270.0,100.0,944145.0
+2026021240,CHI,Chicago Blackhawks,23,41,2027-03-28,Sun,SEA,Seattle Kraken,False,92.6,49.0,53.4,54.0,False,19052.0,94.0,932887.0
+2026020098,CHI,Chicago Blackhawks,24,41,2026-10-13,Tue,PIT,Pittsburgh Penguins,True,91.7,52.5,53.4,,False,17609.0,86.8,923838.0
+2026021105,CHI,Chicago Blackhawks,25,41,2027-03-10,Wed,WSH,Washington Capitals,False,88.6,47.9,53.4,40.0,False,18629.0,91.9,892638.0
+2026020234,CHI,Chicago Blackhawks,26,41,2026-11-02,Mon,COL,Colorado Avalanche,True,88.3,49.9,53.4,,False,17838.0,88.0,889426.0
+2026021016,CHI,Chicago Blackhawks,27,41,2027-02-26,Fri,LAK,Los Angeles Kings,False,88.2,46.7,53.4,51.0,False,19028.0,93.8,888997.0
+2026020305,CHI,Chicago Blackhawks,28,41,2026-11-12,Thu,BUF,Buffalo Sabres,True,85.2,46.9,53.4,,False,18305.0,90.3,858541.0
+2026020979,CHI,Chicago Blackhawks,29,41,2027-02-21,Sun,NJD,New Jersey Devils,False,82.7,43.9,53.4,46.0,False,18989.0,93.7,833658.0
+2026021040,CHI,Chicago Blackhawks,30,41,2027-03-01,Mon,EDM,Edmonton Oilers,False,74.6,40.3,53.4,35.0,False,18667.0,92.1,751448.0
+2026020353,CHI,Chicago Blackhawks,31,41,2026-11-19,Thu,CBJ,Columbus Blue Jackets,True,73.8,42.7,53.4,,False,17409.0,85.9,743920.0
+2026021151,CHI,Chicago Blackhawks,32,41,2027-03-16,Tue,SJS,San Jose Sharks,False,73.5,40.2,53.4,44.0,False,18419.0,90.8,740160.0
+2026020945,CHI,Chicago Blackhawks,33,41,2027-02-17,Wed,STL,St. Louis Blues,False,70.8,38.5,53.4,34.0,False,18545.0,91.5,713199.0
+2026020190,CHI,Chicago Blackhawks,34,41,2026-10-27,Tue,LAK,Los Angeles Kings,True,67.9,41.6,53.4,,False,16437.0,81.1,683744.0
+2026020114,CHI,Chicago Blackhawks,35,41,2026-10-15,Thu,WPG,Winnipeg Jets,True,65.0,43.6,53.4,,False,15028.0,74.1,654709.0
+2026020785,CHI,Chicago Blackhawks,36,41,2027-01-18,Mon,CGY,Calgary Flames,False,64.3,34.5,53.4,27.0,False,18788.0,92.7,647573.0
+2026021091,CHI,Chicago Blackhawks,37,41,2027-03-08,Mon,TBL,Tampa Bay Lightning,False,60.0,33.2,53.4,30.0,False,18205.0,89.8,604888.0
+2026021320,CHI,Chicago Blackhawks,38,41,2027-04-08,Thu,NSH,Nashville Predators,False,59.0,31.8,53.4,23.0,False,18667.0,92.1,594508.0
+2026020796,CHI,Chicago Blackhawks,39,41,2027-01-20,Wed,DAL,Dallas Stars,False,58.6,32.5,53.4,26.0,False,18172.0,89.6,590408.0
+2026020732,CHI,Chicago Blackhawks,40,41,2027-01-12,Tue,UTA,Utah Mammoth,False,50.9,28.1,53.4,29.0,False,18254.0,90.0,512674.0
+2026020995,CHI,Chicago Blackhawks,41,41,2027-02-23,Tue,NYI,New York Islanders,False,49.2,27.6,53.4,24.0,False,17963.0,88.6,495466.0
+2026020524,COL,Colorado Avalanche,1,42,2026-12-12,Sat,WSH,Washington Capitals,True,167.5,116.8,69.8,,False,18117.0,100.0,2115229.0
+2026020080,COL,Colorado Avalanche,2,42,2026-10-10,Sat,TOR,Toronto Maple Leafs,True,151.1,105.5,69.8,,False,18091.0,99.9,1909156.0
+2026020425,COL,Colorado Avalanche,3,42,2026-11-28,Sat,SJS,San Jose Sharks,True,137.7,96.0,69.8,,False,18120.0,100.0,1739381.0
+2026021330,COL,Colorado Avalanche,4,42,2027-04-10,Sat,MIN,Minnesota Wild,False,135.4,94.4,69.8,90.0,False,18117.0,100.0,1710114.0
+2026021122,COL,Colorado Avalanche,5,42,2027-03-13,Sat,CHI,Chicago Blackhawks,False,133.2,92.9,69.8,93.0,False,18117.0,100.0,1683068.0
+2026020119,COL,Colorado Avalanche,6,42,2026-10-16,Fri,PIT,Pittsburgh Penguins,True,131.2,91.5,69.8,,False,18111.0,100.0,1656634.0
+2026020274,COL,Colorado Avalanche,7,42,2026-11-07,Sat,DET,Detroit Red Wings,True,123.0,85.8,69.8,,False,18114.0,100.0,1553357.0
+2026021188,COL,Colorado Avalanche,8,42,2027-03-21,Sun,CHI,Chicago Blackhawks,False,120.4,84.0,69.8,88.0,False,18117.0,100.0,1521051.0
+2026020032,COL,Colorado Avalanche,9,42,2026-10-03,Sat,STL,St. Louis Blues,True,120.3,84.0,69.8,,False,18087.0,99.8,1519358.0
+2026020633,COL,Colorado Avalanche,10,42,2026-12-29,Tue,STL,St. Louis Blues,False,119.3,83.2,69.8,90.0,False,18117.0,100.0,1507199.0
+2026021026,COL,Colorado Avalanche,11,42,2027-02-27,Sat,FLA,Florida Panthers,False,116.6,81.3,69.8,86.0,False,18117.0,100.0,1473325.0
+2026020226,COL,Colorado Avalanche,12,42,2026-10-31,Sat,CGY,Calgary Flames,True,115.7,80.8,69.8,,False,18089.0,99.8,1461259.0
+2026020565,COL,Colorado Avalanche,13,42,2026-12-18,Fri,CAR,Carolina Hurricanes,True,115.2,80.4,69.8,,False,18107.0,99.9,1454957.0
+2026020397,COL,Colorado Avalanche,14,42,2026-11-25,Wed,MTL,Montréal Canadiens,True,114.7,80.0,69.8,,False,18114.0,100.0,1448500.0
+2026020868,COL,Colorado Avalanche,15,42,2027-01-30,Sat,BUF,Buffalo Sabres,False,112.9,78.7,69.8,83.0,False,18117.0,100.0,1425590.0
+2026020826,COL,Colorado Avalanche,16,42,2027-01-24,Sun,DAL,Dallas Stars,False,111.1,77.5,69.8,87.0,False,18117.0,100.0,1403688.0
+2026020167,COL,Colorado Avalanche,17,42,2026-10-23,Fri,TBL,Tampa Bay Lightning,True,106.0,74.0,69.8,,False,18104.0,99.9,1338952.0
+2026020584,COL,Colorado Avalanche,18,42,2026-12-20,Sun,SEA,Seattle Kraken,True,104.6,73.0,69.8,,False,18111.0,100.0,1321813.0
+2026021236,COL,Colorado Avalanche,19,42,2027-03-27,Sat,WPG,Winnipeg Jets,False,103.9,72.5,69.8,76.0,False,18117.0,100.0,1312901.0
+2026020795,COL,Colorado Avalanche,20,42,2027-01-20,Wed,BOS,Boston Bruins,False,98.6,68.7,69.8,79.0,False,18117.0,100.0,1245232.0
+2026020107,COL,Colorado Avalanche,21,42,2026-10-14,Wed,DAL,Dallas Stars,True,97.7,68.2,69.8,,False,18107.0,99.9,1233997.0
+2026020706,COL,Colorado Avalanche,22,42,2027-01-08,Fri,SEA,Seattle Kraken,False,95.8,66.8,69.8,73.0,False,18117.0,100.0,1209952.0
+2026020845,COL,Colorado Avalanche,23,42,2027-01-26,Tue,EDM,Edmonton Oilers,False,91.8,64.0,69.8,67.0,False,18117.0,100.0,1160111.0
+2026020356,COL,Colorado Avalanche,24,42,2026-11-19,Thu,ANA,Anaheim Ducks,True,88.7,61.9,69.8,,False,18116.0,100.0,1121027.0
+2026020007,COL,Colorado Avalanche,25,42,2026-09-30,Wed,LAK,Los Angeles Kings,True,88.1,61.5,69.8,,False,18092.0,99.9,1112309.0
+2026021156,COL,Colorado Avalanche,26,42,2027-03-17,Wed,MIN,Minnesota Wild,False,87.6,61.1,69.8,63.0,False,18094.0,99.9,1105942.0
+2026020261,COL,Colorado Avalanche,27,42,2026-11-05,Thu,NSH,Nashville Predators,True,87.2,60.9,69.8,,False,18085.0,99.8,1101591.0
+2026021275,COL,Colorado Avalanche,28,42,2027-04-02,Fri,LAK,Los Angeles Kings,False,86.5,60.3,69.8,58.0,False,18117.0,100.0,1092532.0
+2026021143,COL,Colorado Avalanche,29,42,2027-03-15,Mon,EDM,Edmonton Oilers,False,83.7,58.3,69.8,54.0,False,18117.0,100.0,1056704.0
+2026020201,COL,Colorado Avalanche,30,42,2026-10-28,Wed,NJD,New Jersey Devils,True,82.8,57.8,69.8,,False,18101.0,99.9,1045836.0
+2026020932,COL,Colorado Avalanche,31,42,2027-02-15,Mon,CBJ,Columbus Blue Jackets,False,81.9,57.1,69.8,60.0,False,18117.0,100.0,1034098.0
+2026020548,COL,Colorado Avalanche,32,42,2026-12-16,Wed,NYI,New York Islanders,True,79.0,55.1,69.8,,False,18101.0,99.9,997983.0
+2026020678,COL,Colorado Avalanche,33,42,2027-01-04,Mon,VGK,Vegas Golden Knights,False,78.9,55.1,69.8,61.0,False,18103.0,99.9,996767.0
+2026020779,COL,Colorado Avalanche,34,42,2027-01-18,Mon,VAN,Vancouver Canucks,False,78.6,54.8,69.8,49.0,False,18117.0,100.0,992921.0
+2026021114,COL,Colorado Avalanche,35,42,2027-03-11,Thu,NYR,New York Rangers,False,78.6,54.8,69.8,50.0,False,18117.0,100.0,992309.0
+2026020534,COL,Colorado Avalanche,36,42,2026-12-14,Mon,UTA,Utah Mammoth,True,76.7,53.5,69.8,,False,18097.0,99.9,968902.0
+2026020723,COL,Colorado Avalanche,37,42,2027-01-10,Sun,NSH,Nashville Predators,False,76.4,53.3,69.8,43.0,False,18117.0,100.0,965145.0
+2026020989,COL,Colorado Avalanche,38,42,2027-02-22,Mon,VGK,Vegas Golden Knights,False,68.1,47.5,69.8,42.0,False,18103.0,99.9,859731.0
+2026021101,COL,Colorado Avalanche,39,42,2027-03-09,Tue,PHI,Philadelphia Flyers,False,66.1,46.2,69.8,46.0,False,18063.0,99.7,834503.0
+2026021011,COL,Colorado Avalanche,40,42,2027-02-25,Thu,WPG,Winnipeg Jets,False,64.3,44.9,69.8,42.0,False,18067.0,99.7,812051.0
+2026021204,COL,Colorado Avalanche,41,42,2027-03-23,Tue,UTA,Utah Mammoth,False,62.8,44.1,69.8,45.0,False,17993.0,99.3,793326.0
+2026020691,COL,Colorado Avalanche,42,42,2027-01-06,Wed,OTT,Ottawa Senators,False,60.4,42.3,69.8,40.0,False,18031.0,99.5,763289.0
+2026020664,DAL,Dallas Stars,1,41,2027-01-02,Sat,CHI,Chicago Blackhawks,False,159.7,92.3,57.8,100.0,False,18532.0,100.0,1710575.0
+2026021020,DAL,Dallas Stars,2,41,2027-02-27,Sat,EDM,Edmonton Oilers,False,147.9,85.5,57.8,91.0,False,18532.0,100.0,1584166.0
+2026020272,DAL,Dallas Stars,3,41,2026-11-07,Sat,SJS,San Jose Sharks,True,146.4,84.6,57.8,,False,18532.0,100.0,1567878.0
+2026020376,DAL,Dallas Stars,4,41,2026-11-22,Sun,PIT,Pittsburgh Penguins,True,144.8,83.7,57.8,,False,18532.0,100.0,1550974.0
+2026020649,DAL,Dallas Stars,5,41,2026-12-31,Thu,NYR,New York Rangers,False,143.2,82.7,57.8,86.0,False,18532.0,100.0,1533303.0
+2026021282,DAL,Dallas Stars,6,41,2027-04-03,Sat,CHI,Chicago Blackhawks,False,137.3,79.4,57.8,71.0,False,18532.0,100.0,1470663.0
+2026020810,DAL,Dallas Stars,7,41,2027-01-22,Fri,COL,Colorado Avalanche,False,133.1,76.9,57.8,88.0,False,18532.0,100.0,1425110.0
+2026020523,DAL,Dallas Stars,8,41,2026-12-12,Sat,STL,St. Louis Blues,True,129.0,74.5,57.8,,False,18532.0,100.0,1381424.0
+2026020322,DAL,Dallas Stars,9,41,2026-11-14,Sat,BUF,Buffalo Sabres,True,122.8,71.0,57.8,,False,18532.0,100.0,1314900.0
+2026021238,DAL,Dallas Stars,10,41,2027-03-27,Sat,NSH,Nashville Predators,False,122.0,70.5,57.8,80.0,False,18532.0,100.0,1306210.0
+2026020209,DAL,Dallas Stars,11,41,2026-10-29,Thu,MTL,Montréal Canadiens,True,121.3,70.1,57.8,,False,18532.0,100.0,1298726.0
+2026020327,DAL,Dallas Stars,12,41,2026-11-15,Sun,FLA,Florida Panthers,True,117.0,67.6,57.8,,False,18532.0,100.0,1253357.0
+2026020497,DAL,Dallas Stars,13,41,2026-12-09,Wed,TOR,Toronto Maple Leafs,True,114.9,66.4,57.8,,False,18532.0,100.0,1231038.0
+2026020546,DAL,Dallas Stars,14,41,2026-12-15,Tue,WSH,Washington Capitals,True,114.2,66.0,57.8,,False,18532.0,100.0,1222627.0
+2026020424,DAL,Dallas Stars,15,41,2026-11-28,Sat,UTA,Utah Mammoth,True,113.8,65.8,57.8,,False,18532.0,100.0,1219317.0
+2026020225,DAL,Dallas Stars,16,41,2026-10-31,Sat,CBJ,Columbus Blue Jackets,True,113.7,65.7,57.8,,False,18532.0,100.0,1217757.0
+2026020020,DAL,Dallas Stars,17,41,2026-10-02,Fri,STL,St. Louis Blues,True,113.1,65.4,57.8,,False,18532.0,100.0,1211273.0
+2026020100,DAL,Dallas Stars,18,41,2026-10-13,Tue,COL,Colorado Avalanche,True,107.2,62.0,57.8,,False,18532.0,100.0,1148093.0
+2026020147,DAL,Dallas Stars,19,41,2026-10-20,Tue,BOS,Boston Bruins,True,105.7,61.1,57.8,,False,18532.0,100.0,1131966.0
+2026020597,DAL,Dallas Stars,20,41,2026-12-22,Tue,CGY,Calgary Flames,False,101.8,58.9,57.8,75.0,False,18495.0,99.8,1089872.0
+2026020181,DAL,Dallas Stars,21,41,2026-10-25,Sun,NYI,New York Islanders,True,100.3,57.9,57.8,,False,18532.0,100.0,1073918.0
+2026021328,DAL,Dallas Stars,22,41,2027-04-09,Fri,UTA,Utah Mammoth,False,97.2,56.2,57.8,60.0,False,18532.0,100.0,1041096.0
+2026020043,DAL,Dallas Stars,23,41,2026-10-05,Mon,SJS,San Jose Sharks,True,96.7,55.9,57.8,,False,18532.0,100.0,1035362.0
+2026020395,DAL,Dallas Stars,24,41,2026-11-25,Wed,NSH,Nashville Predators,True,89.8,51.9,57.8,,False,18532.0,100.0,961723.0
+2026020161,DAL,Dallas Stars,25,41,2026-10-22,Thu,WPG,Winnipeg Jets,True,88.0,50.8,57.8,,False,18532.0,100.0,942100.0
+2026020306,DAL,Dallas Stars,26,41,2026-11-12,Thu,WPG,Winnipeg Jets,True,87.9,50.8,57.8,,False,18532.0,100.0,941683.0
+2026021201,DAL,Dallas Stars,27,41,2027-03-23,Tue,CAR,Carolina Hurricanes,False,85.5,49.5,57.8,56.0,False,18483.0,99.7,915384.0
+2026020193,DAL,Dallas Stars,28,41,2026-10-27,Tue,NJD,New Jersey Devils,True,83.4,48.2,57.8,,False,18532.0,100.0,893639.0
+2026021051,DAL,Dallas Stars,29,41,2027-03-03,Wed,MIN,Minnesota Wild,False,80.8,46.7,57.8,44.0,False,18532.0,100.0,864871.0
+2026021106,DAL,Dallas Stars,30,41,2027-03-10,Wed,ANA,Anaheim Ducks,False,76.4,44.2,57.8,50.0,False,18510.0,99.9,818427.0
+2026020943,DAL,Dallas Stars,31,41,2027-02-16,Tue,MIN,Minnesota Wild,False,72.8,42.1,57.8,36.0,False,18527.0,100.0,779720.0
+2026021299,DAL,Dallas Stars,32,41,2027-04-05,Mon,SEA,Seattle Kraken,False,69.5,40.2,57.8,40.0,False,18524.0,100.0,744656.0
+2026021010,DAL,Dallas Stars,33,41,2027-02-25,Thu,TBL,Tampa Bay Lightning,False,68.1,39.4,57.8,35.0,False,18530.0,100.0,729644.0
+2026020957,DAL,Dallas Stars,34,41,2027-02-18,Thu,PHI,Philadelphia Flyers,False,66.6,38.5,57.8,36.0,False,18532.0,100.0,712844.0
+2026020843,DAL,Dallas Stars,35,41,2027-01-26,Tue,ANA,Anaheim Ducks,False,65.5,37.9,57.8,38.0,False,18504.0,99.9,701299.0
+2026021256,DAL,Dallas Stars,36,41,2027-03-30,Tue,CGY,Calgary Flames,False,65.5,37.9,57.8,40.0,False,18480.0,99.7,701267.0
+2026020854,DAL,Dallas Stars,37,41,2027-01-28,Thu,VAN,Vancouver Canucks,False,64.8,37.5,57.8,35.0,False,18526.0,100.0,694045.0
+2026020677,DAL,Dallas Stars,38,41,2027-01-04,Mon,DET,Detroit Red Wings,False,61.5,35.5,57.8,30.0,False,18532.0,100.0,658603.0
+2026020896,DAL,Dallas Stars,39,41,2027-02-08,Mon,LAK,Los Angeles Kings,False,60.1,34.8,57.8,33.0,False,18492.0,99.8,643538.0
+2026020997,DAL,Dallas Stars,40,41,2027-02-23,Tue,VAN,Vancouver Canucks,False,56.9,33.0,57.8,28.0,False,18489.0,99.8,609408.0
+2026020734,DAL,Dallas Stars,41,41,2027-01-12,Tue,OTT,Ottawa Senators,False,54.1,31.3,57.8,28.0,False,18476.0,99.7,579216.0
+2026020952,DET,Detroit Red Wings,1,42,2027-02-18,Thu,MTL,Montréal Canadiens,False,191.5,98.0,51.3,98.0,True,18468.0,94.6,1809864.0
+2026021175,DET,Detroit Red Wings,2,42,2027-03-20,Sat,MTL,Montréal Canadiens,False,165.9,83.3,51.3,85.0,False,18822.0,96.5,1567546.0
+2026020655,DET,Detroit Red Wings,3,42,2027-01-02,Sat,EDM,Edmonton Oilers,False,138.7,69.2,51.3,74.0,False,18921.0,97.0,1310230.0
+2026020017,DET,Detroit Red Wings,4,42,2026-10-02,Fri,NYR,New York Rangers,True,131.3,63.6,51.3,,False,19515.0,100.0,1240883.0
+2026021325,DET,Detroit Red Wings,5,42,2027-04-09,Fri,PIT,Pittsburgh Penguins,False,125.3,62.8,51.3,52.0,False,18856.0,96.6,1183820.0
+2026020643,DET,Detroit Red Wings,6,42,2026-12-31,Thu,CAR,Carolina Hurricanes,False,121.3,60.9,51.3,61.0,False,18806.0,96.4,1146225.0
+2026020715,DET,Detroit Red Wings,7,42,2027-01-09,Sat,BOS,Boston Bruins,False,119.4,59.7,51.3,57.0,False,18894.0,96.8,1128622.0
+2026020203,DET,Detroit Red Wings,8,42,2026-10-29,Thu,CHI,Chicago Blackhawks,True,119.1,57.7,51.3,,False,19515.0,100.0,1125692.0
+2026020510,DET,Detroit Red Wings,9,42,2026-12-11,Fri,NYR,New York Rangers,True,118.9,63.7,51.3,,False,17637.0,90.4,1123077.0
+2026020812,DET,Detroit Red Wings,10,42,2027-01-23,Sat,TBL,Tampa Bay Lightning,False,118.3,59.2,51.3,65.0,False,18868.0,96.7,1117839.0
+2026020127,DET,Detroit Red Wings,11,42,2026-10-17,Sat,SJS,San Jose Sharks,True,117.8,61.9,51.3,,False,17979.0,92.1,1112872.0
+2026020218,DET,Detroit Red Wings,12,42,2026-10-31,Sat,STL,St. Louis Blues,True,116.0,62.4,51.3,,False,17565.0,90.0,1096268.0
+2026020521,DET,Detroit Red Wings,13,42,2026-12-12,Sat,FLA,Florida Panthers,True,115.6,61.9,51.3,,False,17652.0,90.5,1091999.0
+2026020417,DET,Detroit Red Wings,14,42,2026-11-28,Sat,NSH,Nashville Predators,True,114.8,58.7,51.3,,False,18494.0,94.8,1084882.0
+2026021075,DET,Detroit Red Wings,15,42,2027-03-06,Sat,DAL,Dallas Stars,False,114.4,57.8,51.3,68.0,False,18692.0,95.8,1081167.0
+2026021209,DET,Detroit Red Wings,16,42,2027-03-24,Wed,WSH,Washington Capitals,False,113.0,58.1,51.3,68.0,False,18386.0,94.2,1067782.0
+2026020846,DET,Detroit Red Wings,17,42,2027-01-27,Wed,TOR,Toronto Maple Leafs,False,112.1,57.4,51.3,58.0,False,18431.0,94.4,1058812.0
+2026020367,DET,Detroit Red Wings,18,42,2026-11-21,Sat,NYI,New York Islanders,True,110.7,53.6,51.3,,False,19515.0,100.0,1046127.0
+2026020344,DET,Detroit Red Wings,19,42,2026-11-18,Wed,BOS,Boston Bruins,True,102.8,53.0,51.3,,False,18340.0,94.0,971406.0
+2026020578,DET,Detroit Red Wings,20,42,2026-12-20,Sun,TBL,Tampa Bay Lightning,True,100.8,51.5,51.3,,False,18488.0,94.7,952634.0
+2026020978,DET,Detroit Red Wings,21,42,2027-02-21,Sun,BUF,Buffalo Sabres,False,100.4,51.1,51.3,55.0,False,18580.0,95.2,948672.0
+2026020595,DET,Detroit Red Wings,22,42,2026-12-22,Tue,TOR,Toronto Maple Leafs,False,99.3,50.9,51.3,42.0,False,18424.0,94.4,937888.0
+2026020772,DET,Detroit Red Wings,23,42,2027-01-17,Sun,MIN,Minnesota Wild,False,97.8,49.6,51.3,50.0,False,18636.0,95.5,924316.0
+2026020035,DET,Detroit Red Wings,24,42,2026-10-04,Sun,WPG,Winnipeg Jets,True,93.4,50.6,51.3,,False,17426.0,89.3,882112.0
+2026020861,DET,Detroit Red Wings,25,42,2027-01-29,Fri,FLA,Florida Panthers,False,92.9,47.6,51.3,47.0,False,18424.0,94.4,877822.0
+2026020066,DET,Detroit Red Wings,26,42,2026-10-09,Fri,SEA,Seattle Kraken,True,91.3,49.0,51.3,,False,17603.0,90.2,862364.0
+2026020252,DET,Detroit Red Wings,27,42,2026-11-05,Thu,VGK,Vegas Golden Knights,True,89.9,43.5,51.3,,False,19515.0,100.0,849465.0
+2026021117,DET,Detroit Red Wings,28,42,2027-03-12,Fri,BUF,Buffalo Sabres,False,88.7,44.9,51.3,41.0,False,18664.0,95.6,838261.0
+2026021272,DET,Detroit Red Wings,29,42,2027-04-02,Fri,CAR,Carolina Hurricanes,False,86.1,44.2,51.3,36.0,False,18406.0,94.3,813787.0
+2026020450,DET,Detroit Red Wings,30,42,2026-12-03,Thu,COL,Colorado Avalanche,True,85.3,45.9,51.3,,False,17549.0,89.9,806162.0
+2026020110,DET,Detroit Red Wings,31,42,2026-10-15,Thu,PHI,Philadelphia Flyers,True,83.8,45.1,51.3,,False,17551.0,89.9,792196.0
+2026020090,DET,Detroit Red Wings,32,42,2026-10-13,Tue,NJD,New Jersey Devils,True,76.7,39.6,51.3,,False,18306.0,93.8,725104.0
+2026020394,DET,Detroit Red Wings,33,42,2026-11-25,Wed,VAN,Vancouver Canucks,True,76.5,40.1,51.3,,False,18007.0,92.3,722764.0
+2026020830,DET,Detroit Red Wings,34,42,2027-01-25,Mon,PIT,Pittsburgh Penguins,False,74.9,38.5,51.3,33.0,False,18391.0,94.2,707922.0
+2026020046,DET,Detroit Red Wings,35,42,2026-10-06,Tue,OTT,Ottawa Senators,True,71.7,38.5,51.3,,False,17583.0,90.1,677426.0
+2026020436,DET,Detroit Red Wings,36,42,2026-12-01,Tue,CGY,Calgary Flames,True,70.4,37.9,51.3,,False,17561.0,90.0,664925.0
+2026020538,DET,Detroit Red Wings,37,42,2026-12-15,Tue,LAK,Los Angeles Kings,True,66.7,36.0,51.3,,False,17512.0,89.7,630212.0
+2026021059,DET,Detroit Red Wings,38,42,2027-03-04,Thu,NJD,New Jersey Devils,False,63.9,32.7,51.3,33.0,False,18433.0,94.5,603663.0
+2026021163,DET,Detroit Red Wings,39,42,2027-03-18,Thu,CBJ,Columbus Blue Jackets,False,62.7,32.5,51.3,28.0,False,18208.0,93.3,592362.0
+2026021249,DET,Detroit Red Wings,40,42,2027-03-30,Tue,OTT,Ottawa Senators,False,61.8,32.6,51.3,35.0,False,17930.0,91.9,583896.0
+2026020786,DET,Detroit Red Wings,41,42,2027-01-19,Tue,ANA,Anaheim Ducks,False,49.4,26.0,51.3,23.0,False,17934.0,91.9,467145.0
+2026020694,DET,Detroit Red Wings,42,42,2027-01-07,Thu,UTA,Utah Mammoth,False,48.5,25.1,51.3,23.0,False,18247.0,93.5,458069.0
+2026020874,EDM,Edmonton Oilers,1,42,2027-01-30,Sat,MTL,Montréal Canadiens,False,191.6,156.7,82.5,211.0,False,17919.0,97.7,2807016.0
+2026020922,EDM,Edmonton Oilers,2,42,2027-02-13,Sat,PIT,Pittsburgh Penguins,False,153.2,125.1,82.5,148.0,False,17932.0,97.7,2243894.0
+2026020176,EDM,Edmonton Oilers,3,42,2026-10-24,Sat,TOR,Toronto Maple Leafs,True,151.9,121.3,82.5,,False,18347.0,100.0,2226004.0
+2026020276,EDM,Edmonton Oilers,4,42,2026-11-07,Sat,VAN,Vancouver Canucks,True,136.4,113.8,82.5,,False,17555.0,95.7,1998190.0
+2026020414,EDM,Edmonton Oilers,5,42,2026-11-27,Fri,SEA,Seattle Kraken,True,130.7,105.9,82.5,,False,18081.0,98.6,1914950.0
+2026021078,EDM,Edmonton Oilers,6,42,2027-03-06,Sat,CHI,Chicago Blackhawks,False,129.0,105.6,82.5,104.0,False,17897.0,97.5,1890587.0
+2026020028,EDM,Edmonton Oilers,7,42,2026-10-03,Sat,SEA,Seattle Kraken,True,123.0,99.7,82.5,,False,18070.0,98.5,1802158.0
+2026020456,EDM,Edmonton Oilers,8,42,2026-12-03,Thu,WSH,Washington Capitals,True,122.1,97.5,82.5,,False,18347.0,100.0,1788351.0
+2026020569,EDM,Edmonton Oilers,9,42,2026-12-19,Sat,UTA,Utah Mammoth,True,114.8,93.2,82.5,,False,18044.0,98.3,1682174.0
+2026020965,EDM,Edmonton Oilers,10,42,2027-02-19,Fri,BOS,Boston Bruins,False,114.4,93.8,82.5,90.0,False,17873.0,97.4,1675969.0
+2026021227,EDM,Edmonton Oilers,11,42,2027-03-27,Sat,LAK,Los Angeles Kings,False,113.2,92.6,82.5,100.0,False,17922.0,97.7,1659117.0
+2026021343,EDM,Edmonton Oilers,12,42,2027-04-10,Sat,WPG,Winnipeg Jets,False,110.8,90.6,82.5,87.0,False,17920.0,97.7,1623991.0
+2026021177,EDM,Edmonton Oilers,13,42,2027-03-20,Sat,DAL,Dallas Stars,False,108.2,88.6,82.5,83.0,False,17893.0,97.5,1584667.0
+2026020711,EDM,Edmonton Oilers,14,42,2027-01-09,Sat,NYI,New York Islanders,False,106.8,87.5,82.5,92.0,False,17886.0,97.5,1564836.0
+2026020583,EDM,Edmonton Oilers,15,42,2026-12-20,Sun,ANA,Anaheim Ducks,True,105.7,85.3,82.5,,False,18166.0,99.0,1548969.0
+2026020200,EDM,Edmonton Oilers,16,42,2026-10-28,Wed,CGY,Calgary Flames,True,104.5,89.9,82.5,,False,17032.0,92.8,1530833.0
+2026020385,EDM,Edmonton Oilers,17,42,2026-11-24,Tue,VGK,Vegas Golden Knights,True,101.6,81.1,82.5,,False,18347.0,100.0,1487918.0
+2026021301,EDM,Edmonton Oilers,18,42,2027-04-05,Mon,CGY,Calgary Flames,False,99.4,82.1,82.5,96.0,False,17749.0,96.7,1457062.0
+2026020557,EDM,Edmonton Oilers,19,42,2026-12-17,Thu,DAL,Dallas Stars,True,99.0,79.8,82.5,,False,18188.0,99.1,1450824.0
+2026020295,EDM,Edmonton Oilers,20,42,2026-11-11,Wed,PHI,Philadelphia Flyers,True,94.7,75.7,82.5,,False,18347.0,100.0,1388092.0
+2026020949,EDM,Edmonton Oilers,21,42,2027-02-17,Wed,COL,Colorado Avalanche,False,94.6,78.0,82.5,87.0,False,17777.0,96.9,1386298.0
+2026020283,EDM,Edmonton Oilers,22,42,2026-11-09,Mon,NYR,New York Rangers,True,93.6,80.5,82.5,,False,17047.0,92.9,1371896.0
+2026020004,EDM,Edmonton Oilers,23,42,2026-09-29,Tue,VAN,Vancouver Canucks,True,93.3,74.5,82.5,,False,18347.0,100.0,1366692.0
+2026020163,EDM,Edmonton Oilers,24,42,2026-10-22,Thu,CAR,Carolina Hurricanes,True,91.9,82.0,82.5,,False,16420.0,89.5,1345793.0
+2026020148,EDM,Edmonton Oilers,25,42,2026-10-20,Tue,MIN,Minnesota Wild,True,91.8,79.0,82.5,,False,17032.0,92.8,1344765.0
+2026021260,EDM,Edmonton Oilers,26,42,2027-03-31,Wed,SJS,San Jose Sharks,False,90.2,74.4,82.5,77.0,False,17765.0,96.8,1320909.0
+2026020910,EDM,Edmonton Oilers,27,42,2027-02-12,Fri,STL,St. Louis Blues,False,89.8,73.8,82.5,69.0,False,17829.0,97.2,1315498.0
+2026020775,EDM,Edmonton Oilers,28,42,2027-01-17,Sun,WPG,Winnipeg Jets,False,86.4,71.3,82.5,68.0,False,17761.0,96.8,1265850.0
+2026020441,EDM,Edmonton Oilers,29,42,2026-12-01,Tue,BUF,Buffalo Sabres,True,86.2,69.9,82.5,,False,18079.0,98.5,1263540.0
+2026020701,EDM,Edmonton Oilers,30,42,2027-01-07,Thu,FLA,Florida Panthers,False,86.0,70.8,82.5,71.0,False,17793.0,97.0,1260631.0
+2026020260,EDM,Edmonton Oilers,31,42,2026-11-05,Thu,ANA,Anaheim Ducks,True,85.6,75.6,82.5,,False,16587.0,90.4,1254531.0
+2026020187,EDM,Edmonton Oilers,32,42,2026-10-26,Mon,DET,Detroit Red Wings,True,83.5,71.8,82.5,,False,17043.0,92.9,1224106.0
+2026020892,EDM,Edmonton Oilers,33,42,2027-02-03,Wed,VGK,Vegas Golden Knights,False,81.6,67.2,82.5,63.0,False,17801.0,97.0,1195559.0
+2026020117,EDM,Edmonton Oilers,34,42,2026-10-15,Thu,UTA,Utah Mammoth,True,79.1,71.6,82.5,,False,16176.0,88.2,1158307.0
+2026020741,EDM,Edmonton Oilers,35,42,2027-01-13,Wed,SJS,San Jose Sharks,False,77.1,63.5,82.5,57.0,False,17792.0,97.0,1129463.0
+2026020756,EDM,Edmonton Oilers,36,42,2027-01-15,Fri,CBJ,Columbus Blue Jackets,False,77.0,63.4,82.5,59.0,False,17805.0,97.0,1128604.0
+2026020726,EDM,Edmonton Oilers,37,42,2027-01-11,Mon,TBL,Tampa Bay Lightning,False,70.8,58.3,82.5,58.0,False,17794.0,97.0,1037376.0
+2026020856,EDM,Edmonton Oilers,38,42,2027-01-28,Thu,NJD,New Jersey Devils,False,69.7,57.4,82.5,53.0,False,17811.0,97.1,1021814.0
+2026021113,EDM,Edmonton Oilers,39,42,2027-03-11,Thu,NSH,Nashville Predators,False,69.5,57.4,82.5,57.0,False,17740.0,96.7,1018251.0
+2026021168,EDM,Edmonton Oilers,40,42,2027-03-18,Thu,STL,St. Louis Blues,False,67.0,55.4,82.5,49.0,False,17734.0,96.7,982182.0
+2026021100,EDM,Edmonton Oilers,41,42,2027-03-09,Tue,LAK,Los Angeles Kings,False,62.1,51.3,82.5,46.0,False,17729.0,96.6,910208.0
+2026020988,EDM,Edmonton Oilers,42,42,2027-02-22,Mon,OTT,Ottawa Senators,False,62.0,51.3,82.5,53.0,False,17700.0,96.5,908426.0
+2026020656,FLA,Florida Panthers,1,42,2027-01-02,Sat,MTL,Montréal Canadiens,False,314.2,148.0,47.7,148.0,True,19588.0,99.1,2899024.0
+2026020601,FLA,Florida Panthers,2,42,2026-12-26,Sat,TBL,Tampa Bay Lightning,False,186.7,88.0,47.7,97.0,False,19585.0,99.1,1723102.0
+2026020416,FLA,Florida Panthers,3,42,2026-11-28,Sat,TBL,Tampa Bay Lightning,True,152.2,73.0,47.7,,False,19241.0,97.3,1404315.0
+2026021076,FLA,Florida Panthers,4,42,2027-03-06,Sat,TOR,Toronto Maple Leafs,False,144.4,68.1,47.7,73.0,False,19570.0,99.0,1332414.0
+2026020073,FLA,Florida Panthers,5,42,2026-10-10,Sat,MIN,Minnesota Wild,True,143.0,66.5,47.7,,False,19856.0,100.0,1319494.0
+2026021326,FLA,Florida Panthers,6,42,2027-04-09,Fri,BOS,Boston Bruins,False,122.6,58.0,47.7,62.0,False,19505.0,98.7,1131727.0
+2026020361,FLA,Florida Panthers,7,42,2026-11-21,Sat,BUF,Buffalo Sabres,True,122.0,57.5,47.7,,False,19571.0,99.0,1125435.0
+2026020568,FLA,Florida Panthers,8,42,2026-12-19,Sat,CGY,Calgary Flames,True,114.0,55.6,47.7,,False,18917.0,95.7,1051705.0
+2026020888,FLA,Florida Panthers,9,42,2027-02-03,Wed,WSH,Washington Capitals,False,113.0,54.2,47.7,72.0,False,19237.0,97.3,1042638.0
+2026020638,FLA,Florida Panthers,10,42,2026-12-30,Wed,BUF,Buffalo Sabres,False,113.0,53.5,47.7,59.0,False,19470.0,98.5,1042582.0
+2026021302,FLA,Florida Panthers,11,42,2027-04-06,Tue,MTL,Montréal Canadiens,False,110.6,53.2,47.7,60.0,False,19194.0,97.1,1020356.0
+2026020124,FLA,Florida Panthers,12,42,2026-10-17,Sat,SEA,Seattle Kraken,True,109.5,52.7,47.7,,False,19169.0,97.0,1010156.0
+2026020760,FLA,Florida Panthers,13,42,2027-01-16,Sat,VGK,Vegas Golden Knights,False,106.5,50.1,47.7,48.0,False,19619.0,99.3,982988.0
+2026021334,FLA,Florida Panthers,14,42,2027-04-10,Sat,CAR,Carolina Hurricanes,False,104.2,49.3,47.7,42.0,False,19523.0,98.8,961912.0
+2026020503,FLA,Florida Panthers,15,42,2026-12-10,Thu,PIT,Pittsburgh Penguins,True,104.0,48.7,47.7,,False,19717.0,99.8,959359.0
+2026020621,FLA,Florida Panthers,16,42,2026-12-28,Mon,NSH,Nashville Predators,False,103.7,49.6,47.7,53.0,False,19298.0,97.6,956994.0
+2026021230,FLA,Florida Panthers,17,42,2027-03-27,Sat,PHI,Philadelphia Flyers,False,102.3,48.4,47.7,50.0,False,19501.0,98.7,944340.0
+2026020215,FLA,Florida Panthers,18,42,2026-10-30,Fri,WPG,Winnipeg Jets,True,102.3,48.0,47.7,,False,19656.0,99.4,943786.0
+2026021214,FLA,Florida Panthers,19,42,2027-03-25,Thu,NYR,New York Rangers,False,101.8,48.6,47.7,61.0,False,19338.0,97.8,939576.0
+2026020488,FLA,Florida Panthers,20,42,2026-12-08,Tue,BOS,Boston Bruins,True,101.6,49.1,47.7,,False,19118.0,96.7,937779.0
+2026021265,FLA,Florida Panthers,21,42,2027-04-01,Thu,TOR,Toronto Maple Leafs,False,100.5,48.0,47.7,50.0,False,19322.0,97.8,927657.0
+2026020248,FLA,Florida Panthers,22,42,2026-11-04,Wed,CHI,Chicago Blackhawks,True,99.2,47.0,47.7,,False,19482.0,98.6,915126.0
+2026020915,FLA,Florida Panthers,23,42,2027-02-13,Sat,DAL,Dallas Stars,False,95.9,45.4,47.7,44.0,False,19486.0,98.6,885188.0
+2026020908,FLA,Florida Panthers,24,42,2027-02-12,Fri,COL,Colorado Avalanche,False,95.6,45.4,47.7,41.0,False,19418.0,98.2,881821.0
+2026020335,FLA,Florida Panthers,25,42,2026-11-17,Tue,EDM,Edmonton Oilers,True,94.9,47.5,47.7,,False,18432.0,93.3,875586.0
+2026020970,FLA,Florida Panthers,26,42,2027-02-20,Sat,ANA,Anaheim Ducks,False,91.8,43.6,47.7,41.0,False,19414.0,98.2,846771.0
+2026020302,FLA,Florida Panthers,27,42,2026-11-12,Thu,DET,Detroit Red Wings,True,91.6,44.2,47.7,,False,19151.0,96.9,845566.0
+2026020233,FLA,Florida Panthers,28,42,2026-11-02,Mon,DET,Detroit Red Wings,True,81.9,40.1,47.7,,False,18862.0,95.4,756205.0
+2026020586,FLA,Florida Panthers,29,42,2026-12-21,Mon,STL,St. Louis Blues,False,78.8,38.4,47.7,,False,18929.0,95.8,726976.0
+2026020980,FLA,Florida Panthers,30,42,2027-02-21,Sun,SJS,San Jose Sharks,False,78.2,37.4,47.7,32.0,False,19291.0,97.6,721391.0
+2026020112,FLA,Florida Panthers,31,42,2026-10-15,Thu,VAN,Vancouver Canucks,True,77.6,37.9,47.7,,False,18900.0,95.6,716103.0
+2026020389,FLA,Florida Panthers,32,42,2026-11-25,Wed,OTT,Ottawa Senators,True,74.5,36.7,47.7,,False,18738.0,94.8,687768.0
+2026021118,FLA,Florida Panthers,33,42,2027-03-12,Fri,NYI,New York Islanders,False,71.0,33.8,47.7,32.0,False,19355.0,97.9,655103.0
+2026020827,FLA,Florida Panthers,34,42,2027-01-24,Sun,LAK,Los Angeles Kings,False,70.6,33.8,47.7,32.0,False,19275.0,97.5,651484.0
+2026021060,FLA,Florida Panthers,35,42,2027-03-04,Thu,PIT,Pittsburgh Penguins,False,66.7,31.8,47.7,26.0,False,19365.0,98.0,615856.0
+2026020800,FLA,Florida Panthers,36,42,2027-01-21,Thu,CAR,Carolina Hurricanes,False,60.7,29.3,47.7,25.0,False,19127.0,96.8,560098.0
+2026020784,FLA,Florida Panthers,37,42,2027-01-18,Mon,OTT,Ottawa Senators,False,55.2,26.4,47.7,21.0,False,19298.0,97.6,509555.0
+2026020954,FLA,Florida Panthers,38,42,2027-02-18,Thu,NJD,New Jersey Devils,False,53.5,25.6,47.7,23.0,False,19290.0,97.6,493877.0
+2026021093,FLA,Florida Panthers,39,42,2027-03-09,Tue,NJD,New Jersey Devils,False,50.5,24.4,47.7,23.0,False,19118.0,96.7,465711.0
+2026020881,FLA,Florida Panthers,40,42,2027-02-01,Mon,NYI,New York Islanders,False,50.1,24.2,47.7,21.0,False,19109.0,96.7,462540.0
+2026021251,FLA,Florida Panthers,41,42,2027-03-30,Tue,CBJ,Columbus Blue Jackets,False,45.2,22.1,47.7,20.0,False,18858.0,95.4,417440.0
+2026021044,FLA,Florida Panthers,42,42,2027-03-02,Tue,UTA,Utah Mammoth,False,44.3,21.4,47.7,19.0,False,19108.0,96.7,408884.0
+2026021003,LAK,Los Angeles Kings,1,42,2027-02-24,Wed,MTL,Montréal Canadiens,False,288.2,161.0,54.9,161.0,True,16601.0,91.5,2672761.0
+2026020426,LAK,Los Angeles Kings,2,42,2026-11-28,Sat,ANA,Anaheim Ducks,True,167.9,85.8,54.9,,False,18145.0,100.0,1557518.0
+2026020275,LAK,Los Angeles Kings,3,42,2026-11-07,Sat,PIT,Pittsburgh Penguins,True,156.5,80.0,54.9,,False,18145.0,100.0,1451086.0
+2026020132,LAK,Los Angeles Kings,4,42,2026-10-17,Sat,BOS,Boston Bruins,True,149.0,76.1,54.9,,False,18145.0,100.0,1381545.0
+2026020525,LAK,Los Angeles Kings,5,42,2026-12-12,Sat,VAN,Vancouver Canucks,True,139.9,71.5,54.9,,False,18145.0,100.0,1297789.0
+2026020916,LAK,Los Angeles Kings,6,42,2027-02-13,Sat,CHI,Chicago Blackhawks,False,136.9,72.5,54.9,74.0,False,17507.0,96.5,1269879.0
+2026020641,LAK,Los Angeles Kings,7,42,2026-12-30,Wed,TOR,Toronto Maple Leafs,False,118.9,63.0,54.9,58.0,False,17514.0,96.5,1103132.0
+2026020610,LAK,Los Angeles Kings,8,42,2026-12-26,Sat,UTA,Utah Mammoth,False,118.8,61.4,54.9,50.0,False,17962.0,99.0,1102141.0
+2026020498,LAK,Los Angeles Kings,9,42,2026-12-09,Wed,SJS,San Jose Sharks,True,115.8,59.2,54.9,,False,18145.0,100.0,1074264.0
+2026020325,LAK,Los Angeles Kings,10,42,2026-11-14,Sat,CGY,Calgary Flames,True,113.3,62.3,54.9,,False,16880.0,93.0,1051118.0
+2026020976,LAK,Los Angeles Kings,11,42,2027-02-20,Sat,SEA,Seattle Kraken,False,112.3,59.4,54.9,57.0,False,17531.0,96.6,1041333.0
+2026020474,LAK,Los Angeles Kings,12,42,2026-12-05,Sat,UTA,Utah Mammoth,True,111.6,57.0,54.9,,False,18145.0,100.0,1034812.0
+2026020249,LAK,Los Angeles Kings,13,42,2026-11-04,Wed,SJS,San Jose Sharks,True,108.6,59.2,54.9,,False,17010.0,93.7,1007366.0
+2026020221,LAK,Los Angeles Kings,14,42,2026-10-31,Sat,BUF,Buffalo Sabres,True,108.1,62.0,54.9,,False,16161.0,89.1,1002270.0
+2026021084,LAK,Los Angeles Kings,15,42,2027-03-07,Sun,COL,Colorado Avalanche,False,107.6,58.8,54.9,56.0,False,16980.0,93.6,998101.0
+2026021131,LAK,Los Angeles Kings,16,42,2027-03-13,Sat,DAL,Dallas Stars,False,107.4,57.4,54.9,58.0,False,17356.0,95.7,996180.0
+2026021324,LAK,Los Angeles Kings,17,42,2027-04-08,Thu,VGK,Vegas Golden Knights,False,105.9,57.7,54.9,59.0,False,17007.0,93.7,981924.0
+2026021289,LAK,Los Angeles Kings,18,42,2027-04-03,Sat,STL,St. Louis Blues,False,104.4,56.1,54.9,58.0,False,17267.0,95.2,968123.0
+2026020104,LAK,Los Angeles Kings,19,42,2026-10-13,Tue,EDM,Edmonton Oilers,True,101.9,58.4,54.9,,False,16192.0,89.2,944970.0
+2026020052,LAK,Los Angeles Kings,20,42,2026-10-06,Tue,FLA,Florida Panthers,True,99.2,50.7,54.9,,False,18145.0,100.0,919624.0
+2026020665,LAK,Los Angeles Kings,21,42,2027-01-02,Sat,NJD,New Jersey Devils,False,92.1,49.0,54.9,43.0,False,17434.0,96.1,853981.0
+2026020718,LAK,Los Angeles Kings,22,42,2027-01-09,Sat,DAL,Dallas Stars,False,89.5,47.9,54.9,41.0,False,17331.0,95.5,830442.0
+2026020906,LAK,Los Angeles Kings,23,42,2027-02-11,Thu,DET,Detroit Red Wings,False,86.8,47.6,54.9,57.0,False,16916.0,93.2,804693.0
+2026020938,LAK,Los Angeles Kings,24,42,2027-02-15,Mon,CGY,Calgary Flames,False,83.5,46.1,54.9,50.0,False,16800.0,92.6,774442.0
+2026021041,LAK,Los Angeles Kings,25,42,2027-03-01,Mon,ANA,Anaheim Ducks,False,81.5,44.9,54.9,40.0,False,16860.0,92.9,756261.0
+2026021170,LAK,Los Angeles Kings,26,42,2027-03-18,Thu,CAR,Carolina Hurricanes,False,78.9,45.0,54.9,51.0,False,16263.0,89.6,731781.0
+2026020444,LAK,Los Angeles Kings,27,42,2026-12-01,Tue,VGK,Vegas Golden Knights,True,78.7,56.1,54.9,,False,13014.0,71.7,729579.0
+2026021069,LAK,Los Angeles Kings,28,42,2027-03-05,Fri,CBJ,Columbus Blue Jackets,False,78.0,43.3,54.9,45.0,False,16723.0,92.2,723548.0
+2026020459,LAK,Los Angeles Kings,29,42,2026-12-03,Thu,MIN,Minnesota Wild,True,77.8,51.5,54.9,,False,14012.0,77.2,721956.0
+2026020807,LAK,Los Angeles Kings,30,42,2027-01-21,Thu,EDM,Edmonton Oilers,False,77.1,42.4,54.9,37.0,False,16881.0,93.0,715105.0
+2026020692,LAK,Los Angeles Kings,31,42,2027-01-06,Wed,WSH,Washington Capitals,False,76.5,42.9,54.9,34.0,False,16552.0,91.2,709886.0
+2026020212,LAK,Los Angeles Kings,32,42,2026-10-29,Thu,OTT,Ottawa Senators,True,75.9,44.4,54.9,,False,15856.0,87.4,704357.0
+2026020308,LAK,Los Angeles Kings,33,42,2026-11-12,Thu,NYI,New York Islanders,True,72.7,43.2,54.9,,False,15622.0,86.1,674500.0
+2026021246,LAK,Los Angeles Kings,34,42,2027-03-29,Mon,VAN,Vancouver Canucks,False,71.4,40.1,54.9,44.0,False,16519.0,91.0,661998.0
+2026021054,LAK,Los Angeles Kings,35,42,2027-03-03,Wed,TBL,Tampa Bay Lightning,False,70.0,40.3,54.9,43.0,False,16099.0,88.7,649051.0
+2026020292,LAK,Los Angeles Kings,36,42,2026-11-10,Tue,NSH,Nashville Predators,True,69.5,43.0,54.9,,False,15008.0,82.7,644859.0
+2026020791,LAK,Los Angeles Kings,37,42,2027-01-19,Tue,SEA,Seattle Kraken,False,69.3,39.4,54.9,44.0,False,16328.0,90.0,642585.0
+2026020727,LAK,Los Angeles Kings,38,42,2027-01-11,Mon,NYR,New York Rangers,False,67.9,37.8,54.9,34.0,False,16667.0,91.9,629827.0
+2026021261,LAK,Los Angeles Kings,39,42,2027-03-31,Wed,WPG,Winnipeg Jets,False,63.3,36.6,54.9,41.0,False,16031.0,88.3,586984.0
+2026020679,LAK,Los Angeles Kings,40,42,2027-01-04,Mon,PHI,Philadelphia Flyers,False,56.4,32.0,54.9,30.0,False,16362.0,90.2,523328.0
+2026020742,LAK,Los Angeles Kings,41,42,2027-01-13,Wed,STL,St. Louis Blues,False,56.4,32.4,54.9,29.0,False,16129.0,88.9,523311.0
+2026021153,LAK,Los Angeles Kings,42,42,2027-03-16,Tue,WPG,Winnipeg Jets,False,54.5,31.9,54.9,32.0,False,15830.0,87.2,505768.0
+2026020031,MIN,Minnesota Wild,1,42,2026-10-03,Sat,BOS,Boston Bruins,True,158.1,174.3,112.5,,False,19185.0,100.0,3343633.0
+2026020573,MIN,Minnesota Wild,2,42,2026-12-19,Sat,MTL,Montréal Canadiens,True,157.6,174.8,112.5,,False,19061.0,99.5,3332090.0
+2026020408,MIN,Minnesota Wild,3,42,2026-11-27,Fri,COL,Colorado Avalanche,True,151.6,168.1,112.5,,False,19074.0,99.5,3205862.0
+2026020517,MIN,Minnesota Wild,4,42,2026-12-12,Sat,WPG,Winnipeg Jets,True,126.7,143.6,112.5,,False,18654.0,97.3,2679019.0
+2026020273,MIN,Minnesota Wild,5,42,2026-11-07,Sat,TBL,Tampa Bay Lightning,True,125.9,139.0,112.5,,False,19155.0,100.0,2661781.0
+2026020263,MIN,Minnesota Wild,6,42,2026-11-06,Fri,SJS,San Jose Sharks,True,123.7,137.6,112.5,,False,19009.0,99.2,2615318.0
+2026020608,MIN,Minnesota Wild,7,42,2026-12-26,Sat,WPG,Winnipeg Jets,False,123.5,136.3,112.5,117.0,False,19162.0,100.0,2611092.0
+2026020473,MIN,Minnesota Wild,8,42,2026-12-05,Sat,PHI,Philadelphia Flyers,True,121.5,139.8,112.5,,False,18379.0,95.9,2568907.0
+2026020821,MIN,Minnesota Wild,9,42,2027-01-23,Sat,NYR,New York Rangers,False,119.3,132.9,112.5,129.0,False,18992.0,99.1,2523872.0
+2026020619,MIN,Minnesota Wild,10,42,2026-12-28,Mon,VGK,Vegas Golden Knights,False,118.4,132.2,112.5,146.0,False,18947.0,98.9,2504748.0
+2026020661,MIN,Minnesota Wild,11,42,2027-01-02,Sat,STL,St. Louis Blues,False,117.6,130.9,112.5,137.0,False,19009.0,99.2,2487566.0
+2026021088,MIN,Minnesota Wild,12,42,2027-03-07,Sun,WSH,Washington Capitals,False,116.8,130.4,112.5,134.0,False,18948.0,98.9,2470851.0
+2026020875,MIN,Minnesota Wild,13,42,2027-01-30,Sat,DAL,Dallas Stars,False,116.6,130.0,112.5,143.0,False,18967.0,99.0,2464856.0
+2026021290,MIN,Minnesota Wild,14,42,2027-04-04,Sun,COL,Colorado Avalanche,False,114.1,127.7,112.5,127.0,False,18890.0,98.6,2413156.0
+2026021032,MIN,Minnesota Wild,15,42,2027-02-28,Sun,NJD,New Jersey Devils,False,106.1,118.4,112.5,147.0,False,18940.0,98.8,2242915.0
+2026020717,MIN,Minnesota Wild,16,42,2027-01-09,Sat,NSH,Nashville Predators,False,102.5,114.0,112.5,113.0,False,19003.0,99.2,2167200.0
+2026021228,MIN,Minnesota Wild,17,42,2027-03-27,Sat,SEA,Seattle Kraken,False,101.5,113.0,112.5,113.0,False,18997.0,99.1,2146661.0
+2026021274,MIN,Minnesota Wild,18,42,2027-04-02,Fri,DAL,Dallas Stars,False,100.5,112.2,112.5,116.0,False,18941.0,98.8,2125919.0
+2026020116,MIN,Minnesota Wild,19,42,2026-10-15,Thu,STL,St. Louis Blues,True,99.3,112.7,112.5,,False,18623.0,97.2,2099547.0
+2026020564,MIN,Minnesota Wild,20,42,2026-12-18,Fri,ANA,Anaheim Ducks,True,96.6,109.6,112.5,,False,18646.0,97.3,2043200.0
+2026020494,MIN,Minnesota Wild,21,42,2026-12-08,Tue,EDM,Edmonton Oilers,True,95.9,112.2,112.5,,False,18073.0,94.3,2027683.0
+2026020544,MIN,Minnesota Wild,22,42,2026-12-15,Tue,TOR,Toronto Maple Leafs,True,95.7,108.3,112.5,,False,18686.0,97.5,2024233.0
+2026020135,MIN,Minnesota Wild,23,42,2026-10-18,Sun,CBJ,Columbus Blue Jackets,True,94.6,111.1,112.5,,False,18012.0,94.0,2000871.0
+2026021308,MIN,Minnesota Wild,24,42,2027-04-06,Tue,CHI,Chicago Blackhawks,False,90.7,101.4,112.5,97.0,False,18910.0,98.7,1918382.0
+2026020089,MIN,Minnesota Wild,25,42,2026-10-12,Mon,VGK,Vegas Golden Knights,True,87.2,104.9,112.5,,False,17566.0,91.7,1843340.0
+2026021220,MIN,Minnesota Wild,26,42,2027-03-25,Thu,EDM,Edmonton Oilers,False,86.0,96.1,112.5,89.0,False,18917.0,98.7,1818218.0
+2026021186,MIN,Minnesota Wild,27,42,2027-03-21,Sun,UTA,Utah Mammoth,False,85.4,95.7,112.5,103.0,False,18876.0,98.5,1806257.0
+2026021171,MIN,Minnesota Wild,28,42,2027-03-19,Fri,CGY,Calgary Flames,False,84.9,94.9,112.5,95.0,False,18910.0,98.7,1794558.0
+2026020210,MIN,Minnesota Wild,29,42,2026-10-29,Thu,NYI,New York Islanders,True,84.8,98.7,112.5,,False,18155.0,94.7,1792793.0
+2026020340,MIN,Minnesota Wild,30,42,2026-11-17,Tue,NSH,Nashville Predators,True,83.5,93.9,112.5,,False,18807.0,98.1,1765347.0
+2026021202,MIN,Minnesota Wild,31,42,2027-03-23,Tue,CHI,Chicago Blackhawks,False,83.2,93.5,112.5,91.0,False,18805.0,98.1,1758554.0
+2026020598,MIN,Minnesota Wild,32,42,2026-12-22,Tue,LAK,Los Angeles Kings,False,83.0,94.3,112.5,108.0,False,18629.0,97.2,1756311.0
+2026020396,MIN,Minnesota Wild,33,42,2026-11-25,Wed,UTA,Utah Mammoth,True,82.1,92.1,112.5,,False,18840.0,98.3,1735713.0
+2026021137,MIN,Minnesota Wild,34,42,2027-03-14,Sun,BUF,Buffalo Sabres,False,82.0,91.7,112.5,88.0,False,18900.0,98.6,1733533.0
+2026020998,MIN,Minnesota Wild,35,42,2027-02-23,Tue,PIT,Pittsburgh Penguins,False,78.5,88.2,112.5,83.0,False,18830.0,98.3,1660578.0
+2026020934,MIN,Minnesota Wild,36,42,2027-02-15,Mon,OTT,Ottawa Senators,False,77.7,86.6,112.5,85.0,False,18969.0,99.0,1642435.0
+2026020806,MIN,Minnesota Wild,37,42,2027-01-21,Thu,DET,Detroit Red Wings,False,76.0,85.5,112.5,84.0,False,18786.0,98.0,1606878.0
+2026020751,MIN,Minnesota Wild,38,42,2027-01-14,Thu,FLA,Florida Panthers,False,75.9,85.8,112.5,85.0,False,18707.0,97.6,1604991.0
+2026021098,MIN,Minnesota Wild,39,42,2027-03-09,Tue,CAR,Carolina Hurricanes,False,73.1,82.9,112.5,80.0,False,18658.0,97.4,1546702.0
+2026020857,MIN,Minnesota Wild,40,42,2027-01-28,Thu,SEA,Seattle Kraken,False,68.3,77.0,112.5,74.0,False,18762.0,97.9,1444479.0
+2026020844,MIN,Minnesota Wild,41,42,2027-01-26,Tue,VAN,Vancouver Canucks,False,67.1,75.9,112.5,82.0,False,18693.0,97.5,1419265.0
+2026020958,MIN,Minnesota Wild,42,42,2027-02-18,Thu,LAK,Los Angeles Kings,False,66.9,75.4,112.5,76.0,False,18739.0,97.8,1413820.0
+2026020604,MTL,Montréal Canadiens,1,42,2026-12-26,Sat,TOR,Toronto Maple Leafs,False,157.5,289.2,183.7,232.0,False,20962.0,100.0,6062187.0
+2026020223,MTL,Montréal Canadiens,2,42,2026-10-31,Sat,PIT,Pittsburgh Penguins,True,155.0,284.6,183.7,,False,20962.0,100.0,5966338.0
+2026020912,MTL,Montréal Canadiens,3,42,2027-02-13,Sat,WSH,Washington Capitals,False,151.0,277.3,183.7,277.0,False,20962.0,100.0,5813806.0
+2026020714,MTL,Montréal Canadiens,4,42,2027-01-09,Sat,PIT,Pittsburgh Penguins,False,133.6,245.4,183.7,255.0,False,20962.0,100.0,5143406.0
+2026020315,MTL,Montréal Canadiens,5,42,2026-11-14,Sat,COL,Colorado Avalanche,True,128.2,235.4,183.7,,False,20962.0,100.0,4934009.0
+2026020365,MTL,Montréal Canadiens,6,42,2026-11-21,Sat,PHI,Philadelphia Flyers,True,127.4,233.9,183.7,,False,20962.0,100.0,4903375.0
+2026020927,MTL,Montréal Canadiens,7,42,2027-02-14,Sun,NYR,New York Rangers,False,120.9,222.0,183.7,223.0,False,20962.0,100.0,4653517.0
+2026020615,MTL,Montréal Canadiens,8,42,2026-12-27,Sun,DAL,Dallas Stars,False,114.8,210.9,183.7,204.0,False,20962.0,100.0,4420547.0
+2026021104,MTL,Montréal Canadiens,9,42,2027-03-10,Wed,BOS,Boston Bruins,False,112.4,206.4,183.7,220.0,False,20962.0,100.0,4327219.0
+2026021074,MTL,Montréal Canadiens,10,42,2027-03-06,Sat,VAN,Vancouver Canucks,False,112.3,206.2,183.7,239.0,False,20962.0,100.0,4322347.0
+2026021232,MTL,Montréal Canadiens,11,42,2027-03-27,Sat,NJD,New Jersey Devils,False,110.0,201.9,183.7,216.0,False,20962.0,100.0,4233120.0
+2026020075,MTL,Montréal Canadiens,12,42,2026-10-10,Sat,DET,Detroit Red Wings,True,109.2,200.6,183.7,,False,20962.0,100.0,4204306.0
+2026020465,MTL,Montréal Canadiens,13,42,2026-12-05,Sat,FLA,Florida Panthers,True,108.2,198.8,183.7,,False,20962.0,100.0,4166795.0
+2026020690,MTL,Montréal Canadiens,14,42,2027-01-06,Wed,BOS,Boston Bruins,False,106.2,195.0,183.7,205.0,False,20962.0,100.0,4087724.0
+2026020972,MTL,Montréal Canadiens,15,42,2027-02-20,Sat,NYI,New York Islanders,False,105.7,194.2,183.7,204.0,False,20962.0,100.0,4070041.0
+2026020815,MTL,Montréal Canadiens,16,42,2027-01-23,Sat,CGY,Calgary Flames,False,105.2,193.2,183.7,223.0,False,20962.0,100.0,4050073.0
+2026021194,MTL,Montréal Canadiens,17,42,2027-03-22,Mon,TOR,Toronto Maple Leafs,False,104.9,192.6,183.7,215.0,False,20962.0,100.0,4038056.0
+2026020126,MTL,Montréal Canadiens,18,42,2026-10-17,Sat,BUF,Buffalo Sabres,True,104.7,192.2,183.7,,False,20962.0,100.0,4029262.0
+2026021263,MTL,Montréal Canadiens,19,42,2027-04-01,Thu,NYR,New York Rangers,False,101.0,185.5,183.7,180.0,False,20962.0,100.0,3888776.0
+2026020626,MTL,Montréal Canadiens,20,42,2026-12-29,Tue,CBJ,Columbus Blue Jackets,False,99.8,183.3,183.7,213.0,False,20962.0,100.0,3841832.0
+2026020478,MTL,Montréal Canadiens,21,42,2026-12-06,Sun,OTT,Ottawa Senators,True,98.9,181.7,183.7,,False,20962.0,100.0,3808571.0
+2026020045,MTL,Montréal Canadiens,22,42,2026-10-06,Tue,CAR,Carolina Hurricanes,True,97.5,179.1,183.7,,False,20962.0,100.0,3754554.0
+2026020287,MTL,Montréal Canadiens,23,42,2026-11-10,Tue,MIN,Minnesota Wild,True,92.5,169.8,183.7,,False,20962.0,100.0,3559080.0
+2026020533,MTL,Montréal Canadiens,24,42,2026-12-14,Mon,EDM,Edmonton Oilers,True,89.9,165.1,183.7,,False,20962.0,100.0,3461055.0
+2026020675,MTL,Montréal Canadiens,25,42,2027-01-04,Mon,CHI,Chicago Blackhawks,False,88.8,163.0,183.7,185.0,False,20962.0,100.0,3416613.0
+2026020058,MTL,Montréal Canadiens,26,42,2026-10-08,Thu,NSH,Nashville Predators,True,85.5,157.0,183.7,,False,20962.0,100.0,3290359.0
+2026021161,MTL,Montréal Canadiens,27,42,2027-03-18,Thu,TBL,Tampa Bay Lightning,False,85.3,156.7,183.7,193.0,False,20962.0,100.0,3284392.0
+2026021242,MTL,Montréal Canadiens,28,42,2027-03-28,Sun,DET,Detroit Red Wings,False,85.2,156.5,183.7,135.0,False,20962.0,100.0,3281239.0
+2026021057,MTL,Montréal Canadiens,29,42,2027-03-04,Thu,SEA,Seattle Kraken,False,84.4,155.0,183.7,201.0,False,20962.0,100.0,3250097.0
+2026020799,MTL,Montréal Canadiens,30,42,2027-01-21,Thu,STL,St. Louis Blues,False,83.8,153.9,183.7,197.0,False,20962.0,100.0,3225656.0
+2026020836,MTL,Montréal Canadiens,31,42,2027-01-26,Tue,CAR,Carolina Hurricanes,False,82.3,151.6,183.7,180.0,False,20906.0,99.7,3168346.0
+2026021147,MTL,Montréal Canadiens,32,42,2027-03-16,Tue,FLA,Florida Panthers,False,82.3,151.4,183.7,179.0,False,20922.0,99.8,3168139.0
+2026020445,MTL,Montréal Canadiens,33,42,2026-12-02,Wed,TBL,Tampa Bay Lightning,True,81.0,148.7,183.7,,False,20962.0,100.0,3118081.0
+2026021208,MTL,Montréal Canadiens,34,42,2027-03-24,Wed,OTT,Ottawa Senators,False,81.0,148.7,183.7,147.0,False,20962.0,100.0,3116846.0
+2026020237,MTL,Montréal Canadiens,35,42,2026-11-03,Tue,WPG,Winnipeg Jets,True,80.7,148.2,183.7,,False,20962.0,100.0,3106593.0
+2026020738,MTL,Montréal Canadiens,36,42,2027-01-13,Wed,NJD,New Jersey Devils,False,80.4,147.6,183.7,164.0,False,20962.0,100.0,3094690.0
+2026020379,MTL,Montréal Canadiens,37,42,2026-11-23,Mon,LAK,Los Angeles Kings,True,77.9,143.1,183.7,,False,20962.0,100.0,3000312.0
+2026020251,MTL,Montréal Canadiens,38,42,2026-11-05,Thu,UTA,Utah Mammoth,True,77.2,141.9,183.7,,False,20962.0,100.0,2973564.0
+2026020141,MTL,Montréal Canadiens,39,42,2026-10-20,Tue,SJS,San Jose Sharks,True,77.1,141.6,183.7,,False,20962.0,100.0,2968849.0
+2026020092,MTL,Montréal Canadiens,40,42,2026-10-13,Tue,BUF,Buffalo Sabres,True,75.7,139.0,183.7,,False,20962.0,100.0,2914674.0
+2026020486,MTL,Montréal Canadiens,41,42,2026-12-08,Tue,VGK,Vegas Golden Knights,True,73.4,134.9,183.7,,False,20962.0,100.0,2827286.0
+2026020500,MTL,Montréal Canadiens,42,42,2026-12-10,Thu,ANA,Anaheim Ducks,True,71.2,130.7,183.7,,False,20962.0,100.0,2739925.0
+2026020567,NJD,New Jersey Devils,1,42,2026-12-19,Sat,BOS,Boston Bruins,True,193.2,107.6,56.3,,False,16514.0,99.1,1777033.0
+2026020616,NJD,New Jersey Devils,2,42,2026-12-27,Sun,BOS,Boston Bruins,False,192.2,106.1,56.3,108.0,False,16671.0,100.0,1768509.0
+2026020828,NJD,New Jersey Devils,3,42,2027-01-24,Sun,WSH,Washington Capitals,False,150.3,84.0,56.3,72.0,False,16469.0,98.8,1382690.0
+2026020709,NJD,New Jersey Devils,4,42,2027-01-09,Sat,CHI,Chicago Blackhawks,False,143.2,79.4,56.3,90.0,False,16587.0,99.5,1317492.0
+2026020763,NJD,New Jersey Devils,5,42,2027-01-16,Sat,NYI,New York Islanders,False,142.0,78.6,56.3,93.0,False,16629.0,99.7,1306747.0
+2026020539,NJD,New Jersey Devils,6,42,2026-12-15,Tue,NYR,New York Rangers,True,135.8,74.9,56.3,,False,16681.0,100.0,1248938.0
+2026021335,NJD,New Jersey Devils,7,42,2027-04-10,Sat,PIT,Pittsburgh Penguins,False,135.3,74.7,56.3,57.0,False,16653.0,99.9,1244638.0
+2026021180,NJD,New Jersey Devils,8,42,2027-03-20,Sat,TOR,Toronto Maple Leafs,False,133.8,74.3,56.3,70.0,False,16565.0,99.4,1231059.0
+2026020113,NJD,New Jersey Devils,9,42,2026-10-15,Thu,NYR,New York Rangers,True,126.1,70.2,56.3,,False,16527.0,99.1,1160189.0
+2026020968,NJD,New Jersey Devils,10,42,2027-02-20,Sat,BUF,Buffalo Sabres,False,123.1,68.2,56.3,75.0,False,16608.0,99.6,1132515.0
+2026020303,NJD,New Jersey Devils,11,42,2026-11-12,Thu,WSH,Washington Capitals,True,121.2,74.2,56.3,,False,15035.0,90.2,1115004.0
+2026020345,NJD,New Jersey Devils,12,42,2026-11-18,Wed,MTL,Montréal Canadiens,True,117.2,65.3,56.3,,False,16514.0,99.1,1078440.0
+2026020401,NJD,New Jersey Devils,13,42,2026-11-27,Fri,CGY,Calgary Flames,True,116.9,64.5,56.3,,False,16671.0,100.0,1075183.0
+2026020071,NJD,New Jersey Devils,14,42,2026-10-10,Sat,VAN,Vancouver Canucks,True,112.6,65.0,56.3,,False,15929.0,95.5,1035511.0
+2026020418,NJD,New Jersey Devils,15,42,2026-11-28,Sat,WPG,Winnipeg Jets,True,104.4,58.1,56.3,,False,16514.0,99.1,960019.0
+2026020553,NJD,New Jersey Devils,16,42,2026-12-17,Thu,TOR,Toronto Maple Leafs,True,102.9,57.3,56.3,,False,16514.0,99.1,946309.0
+2026020169,NJD,New Jersey Devils,17,42,2026-10-24,Sat,LAK,Los Angeles Kings,True,102.8,59.1,56.3,,False,16019.0,96.1,946089.0
+2026020009,NJD,New Jersey Devils,18,42,2026-10-01,Thu,PHI,Philadelphia Flyers,True,101.3,56.3,56.3,,False,16539.0,99.2,931519.0
+2026020581,NJD,New Jersey Devils,19,42,2026-12-20,Sun,NSH,Nashville Predators,True,100.8,56.1,56.3,,False,16514.0,99.1,926984.0
+2026021063,NJD,New Jersey Devils,20,42,2027-03-05,Fri,VGK,Vegas Golden Knights,False,99.5,55.7,56.3,61.0,False,16438.0,98.6,915052.0
+2026021164,NJD,New Jersey Devils,21,42,2027-03-18,Thu,PIT,Pittsburgh Penguins,False,98.3,54.9,56.3,57.0,False,16469.0,98.8,904342.0
+2026021291,NJD,New Jersey Devils,22,42,2027-04-04,Sun,FLA,Florida Panthers,False,97.5,55.0,56.3,52.0,False,16323.0,97.9,897201.0
+2026020239,NJD,New Jersey Devils,23,42,2026-11-03,Tue,EDM,Edmonton Oilers,True,94.9,52.9,56.3,,False,16514.0,99.1,872866.0
+2026020496,NJD,New Jersey Devils,24,42,2026-12-09,Wed,DET,Detroit Red Wings,True,92.6,51.6,56.3,,False,16514.0,99.1,852084.0
+2026021198,NJD,New Jersey Devils,25,42,2027-03-23,Tue,PHI,Philadelphia Flyers,False,89.2,50.1,56.3,57.0,False,16369.0,98.2,820689.0
+2026020437,NJD,New Jersey Devils,26,42,2026-12-01,Tue,SJS,San Jose Sharks,True,87.2,48.6,56.3,,False,16514.0,99.1,802123.0
+2026021318,NJD,New Jersey Devils,27,42,2027-04-08,Thu,NYI,New York Islanders,False,82.0,45.9,56.3,41.0,False,16452.0,98.7,754517.0
+2026020254,NJD,New Jersey Devils,28,42,2026-11-05,Thu,STL,St. Louis Blues,True,80.5,44.9,56.3,,False,16514.0,99.1,740961.0
+2026020993,NJD,New Jersey Devils,29,42,2027-02-23,Tue,CAR,Carolina Hurricanes,False,75.9,43.4,56.3,50.0,False,16112.0,96.6,698600.0
+2026020142,NJD,New Jersey Devils,30,42,2026-10-20,Tue,COL,Colorado Avalanche,True,74.7,44.7,56.3,,False,15360.0,92.1,687308.0
+2026020378,NJD,New Jersey Devils,31,42,2026-11-23,Mon,CBJ,Columbus Blue Jackets,True,73.2,40.8,56.3,,False,16514.0,99.1,673185.0
+2026020157,NJD,New Jersey Devils,32,42,2026-10-22,Thu,ANA,Anaheim Ducks,True,72.2,41.4,56.3,,False,16049.0,96.3,664395.0
+2026021259,NJD,New Jersey Devils,33,42,2027-03-31,Wed,MIN,Minnesota Wild,False,71.6,40.4,56.3,37.0,False,16281.0,97.7,658405.0
+2026021244,NJD,New Jersey Devils,34,42,2027-03-29,Mon,CAR,Carolina Hurricanes,False,67.2,38.2,56.3,36.0,False,16182.0,97.1,617890.0
+2026021303,NJD,New Jersey Devils,35,42,2027-04-06,Tue,TBL,Tampa Bay Lightning,False,65.1,37.2,56.3,35.0,False,16111.0,96.6,599039.0
+2026020801,NJD,New Jersey Devils,36,42,2027-01-21,Thu,TBL,Tampa Bay Lightning,False,62.6,35.5,56.3,34.0,False,16231.0,97.4,575686.0
+2026020088,NJD,New Jersey Devils,37,42,2026-10-12,Mon,OTT,Ottawa Senators,True,62.3,38.0,56.3,,False,15085.0,90.5,573517.0
+2026020047,NJD,New Jersey Devils,38,42,2026-10-06,Tue,UTA,Utah Mammoth,True,61.4,37.3,56.3,,False,15146.0,90.9,564581.0
+2026020695,NJD,New Jersey Devils,39,42,2027-01-07,Thu,CBJ,Columbus Blue Jackets,False,60.3,34.1,56.3,34.0,False,16253.0,97.5,555035.0
+2026020787,NJD,New Jersey Devils,40,42,2027-01-19,Tue,DAL,Dallas Stars,False,60.2,34.4,56.3,35.0,False,16096.0,96.6,553618.0
+2026020838,NJD,New Jersey Devils,41,42,2027-01-26,Tue,SEA,Seattle Kraken,False,58.7,33.4,56.3,33.0,False,16171.0,97.0,540073.0
+2026021045,NJD,New Jersey Devils,42,42,2027-03-02,Tue,OTT,Ottawa Senators,False,57.9,33.1,56.3,33.0,False,16106.0,96.6,533106.0
+2026020607,NSH,Nashville Predators,1,42,2026-12-26,Sat,DET,Detroit Red Wings,False,188.9,70.5,37.5,92.0,False,17303.0,99.8,1219585.0
+2026021178,NSH,Nashville Predators,2,42,2027-03-20,Sat,BOS,Boston Bruins,False,176.7,65.8,37.5,88.0,False,17330.0,100.0,1140309.0
+2026020362,NSH,Nashville Predators,3,42,2026-11-21,Sat,PIT,Pittsburgh Penguins,True,172.4,63.6,37.5,,False,17487.0,100.0,1112806.0
+2026020650,NSH,Nashville Predators,4,42,2027-01-01,Fri,FLA,Florida Panthers,False,150.5,56.1,37.5,62.0,False,17313.0,99.9,971628.0
+2026021077,NSH,Nashville Predators,5,42,2027-03-06,Sat,MIN,Minnesota Wild,False,143.9,53.8,37.5,64.0,False,17273.0,99.7,929024.0
+2026020266,NSH,Nashville Predators,6,42,2026-11-07,Sat,STL,St. Louis Blues,True,138.3,52.0,37.5,,False,17159.0,99.0,892421.0
+2026020131,NSH,Nashville Predators,7,42,2026-10-17,Sat,STL,St. Louis Blues,True,129.9,48.9,37.5,,False,17159.0,99.0,838223.0
+2026020030,NSH,Nashville Predators,8,42,2026-10-03,Sat,DAL,Dallas Stars,True,129.7,48.5,37.5,,False,17260.0,99.6,837277.0
+2026020219,NSH,Nashville Predators,9,42,2026-10-31,Sat,TBL,Tampa Bay Lightning,True,128.7,48.3,37.5,,False,17180.0,99.1,830526.0
+2026020402,NSH,Nashville Predators,10,42,2026-11-27,Fri,UTA,Utah Mammoth,True,125.9,47.0,37.5,,False,17291.0,99.8,812672.0
+2026020183,NSH,Nashville Predators,11,42,2026-10-25,Sun,COL,Colorado Avalanche,True,125.8,47.2,37.5,,False,17191.0,99.2,812149.0
+2026020466,NSH,Nashville Predators,12,42,2026-12-05,Sat,CBJ,Columbus Blue Jackets,True,125.5,47.2,37.5,,False,17159.0,99.0,810392.0
+2026021337,NSH,Nashville Predators,13,42,2027-04-10,Sat,DAL,Dallas Stars,False,123.4,46.1,37.5,44.0,False,17296.0,99.8,796518.0
+2026020913,NSH,Nashville Predators,14,42,2027-02-13,Sat,ANA,Anaheim Ducks,False,122.4,45.7,37.5,53.0,False,17284.0,99.7,789824.0
+2026020012,NSH,Nashville Predators,15,42,2026-10-01,Thu,MIN,Minnesota Wild,True,111.1,41.5,37.5,,False,17284.0,99.7,717050.0
+2026020814,NSH,Nashville Predators,16,42,2027-01-23,Sat,LAK,Los Angeles Kings,False,110.5,41.3,37.5,50.0,False,17272.0,99.7,713189.0
+2026020208,NSH,Nashville Predators,17,42,2026-10-29,Thu,WSH,Washington Capitals,True,107.9,40.6,37.5,,False,17159.0,99.0,696647.0
+2026021279,NSH,Nashville Predators,18,42,2027-04-03,Sat,CGY,Calgary Flames,False,106.6,39.9,37.5,37.0,False,17236.0,99.5,688297.0
+2026020115,NSH,Nashville Predators,19,42,2026-10-15,Thu,SJS,San Jose Sharks,True,96.6,36.3,37.5,,False,17181.0,99.1,623562.0
+2026020956,NSH,Nashville Predators,20,42,2027-02-18,Thu,TOR,Toronto Maple Leafs,False,95.9,35.9,37.5,41.0,False,17245.0,99.5,618757.0
+2026020454,NSH,Nashville Predators,21,42,2026-12-03,Thu,CHI,Chicago Blackhawks,True,94.9,35.7,37.5,,False,17159.0,99.0,612755.0
+2026021029,NSH,Nashville Predators,22,42,2027-02-27,Sat,LAK,Los Angeles Kings,False,91.0,34.0,37.5,33.0,False,17264.0,99.6,587560.0
+2026020245,NSH,Nashville Predators,23,42,2026-11-03,Tue,CAR,Carolina Hurricanes,True,90.8,34.2,37.5,,False,17159.0,99.0,586421.0
+2026020596,NSH,Nashville Predators,24,42,2026-12-22,Tue,WPG,Winnipeg Jets,False,89.2,33.6,37.5,40.0,False,17114.0,98.8,575804.0
+2026020101,NSH,Nashville Predators,25,42,2026-10-13,Tue,VGK,Vegas Golden Knights,True,88.8,33.3,37.5,,False,17229.0,99.4,572911.0
+2026021270,NSH,Nashville Predators,26,42,2027-04-01,Thu,CHI,Chicago Blackhawks,False,87.8,32.9,37.5,30.0,False,17247.0,99.5,566794.0
+2026020543,NSH,Nashville Predators,27,42,2026-12-15,Tue,SEA,Seattle Kraken,True,82.6,31.1,37.5,,False,17159.0,99.0,533356.0
+2026021200,NSH,Nashville Predators,28,42,2027-03-23,Tue,NYR,New York Rangers,False,82.3,30.8,37.5,31.0,False,17213.0,99.3,531015.0
+2026020430,NSH,Nashville Predators,29,42,2026-11-30,Mon,OTT,Ottawa Senators,True,81.0,30.5,37.5,,False,17159.0,99.0,522853.0
+2026020192,NSH,Nashville Predators,30,42,2026-10-27,Tue,NYI,New York Islanders,True,79.6,30.0,37.5,,False,17159.0,99.0,514056.0
+2026021255,NSH,Nashville Predators,31,42,2027-03-30,Tue,BUF,Buffalo Sabres,False,70.2,26.4,37.5,31.0,False,17161.0,99.0,453226.0
+2026021009,NSH,Nashville Predators,32,42,2027-02-25,Thu,EDM,Edmonton Oilers,False,70.1,26.2,37.5,21.0,False,17273.0,99.7,452638.0
+2026020684,NSH,Nashville Predators,33,42,2027-01-05,Tue,EDM,Edmonton Oilers,False,67.7,25.3,37.5,21.0,False,17258.0,99.6,436767.0
+2026021047,NSH,Nashville Predators,34,42,2027-03-02,Tue,COL,Colorado Avalanche,False,66.6,25.1,37.5,22.0,False,17141.0,98.9,429962.0
+2026020749,NSH,Nashville Predators,35,42,2027-01-14,Thu,MTL,Montréal Canadiens,False,66.3,24.9,37.5,17.0,False,17189.0,99.2,428175.0
+2026021307,NSH,Nashville Predators,36,42,2027-04-06,Tue,SEA,Seattle Kraken,False,59.2,22.3,37.5,19.0,False,17148.0,99.0,381866.0
+2026020942,NSH,Nashville Predators,37,42,2027-02-16,Tue,NJD,New Jersey Devils,False,58.4,22.0,37.5,21.0,False,17152.0,99.0,376954.0
+2026020842,NSH,Nashville Predators,38,42,2027-01-26,Tue,VGK,Vegas Golden Knights,False,55.7,21.0,37.5,18.0,False,17164.0,99.0,359708.0
+2026020792,NSH,Nashville Predators,39,42,2027-01-20,Wed,VAN,Vancouver Canucks,False,53.8,20.3,37.5,15.0,False,17138.0,98.9,347441.0
+2026021062,NSH,Nashville Predators,40,42,2027-03-04,Thu,UTA,Utah Mammoth,False,52.3,19.7,37.5,19.0,False,17138.0,98.9,337405.0
+2026020733,NSH,Nashville Predators,41,42,2027-01-12,Tue,PHI,Philadelphia Flyers,False,51.6,19.4,37.5,17.0,False,17180.0,99.1,333000.0
+2026020996,NSH,Nashville Predators,42,42,2027-02-23,Tue,WPG,Winnipeg Jets,False,49.4,18.6,37.5,16.0,False,17125.0,98.8,319095.0
+2026020955,NYI,New York Islanders,1,42,2027-02-18,Thu,NYR,New York Rangers,False,270.4,152.0,58.6,152.0,True,17120.0,98.7,2602240.0
+2026020582,NYI,New York Islanders,2,42,2026-12-20,Sun,NYR,New York Rangers,True,184.8,102.5,58.6,,False,17345.0,100.0,1778376.0
+2026020637,NYI,New York Islanders,3,42,2026-12-30,Wed,WSH,Washington Capitals,False,149.9,85.5,58.6,77.0,False,16871.0,97.3,1442179.0
+2026020029,NYI,New York Islanders,4,42,2026-10-03,Sat,NJD,New Jersey Devils,True,147.4,81.8,58.6,,False,17345.0,100.0,1418752.0
+2026021176,NYI,New York Islanders,5,42,2027-03-20,Sat,PHI,Philadelphia Flyers,False,140.6,79.1,58.6,77.0,False,17105.0,98.6,1353361.0
+2026020270,NYI,New York Islanders,6,42,2026-11-07,Sat,NJD,New Jersey Devils,True,139.1,77.2,58.6,,False,17345.0,100.0,1338395.0
+2026020220,NYI,New York Islanders,7,42,2026-10-31,Sat,EDM,Edmonton Oilers,True,139.0,80.6,58.6,,False,16587.0,95.6,1337380.0
+2026020920,NYI,New York Islanders,8,42,2027-02-13,Sat,MIN,Minnesota Wild,False,138.3,77.8,58.6,96.0,False,17104.0,98.6,1331214.0
+2026021080,NYI,New York Islanders,9,42,2027-03-07,Sun,PIT,Pittsburgh Penguins,False,126.3,72.7,58.6,85.0,False,16715.0,96.4,1215377.0
+2026021294,NYI,New York Islanders,10,42,2027-04-04,Sun,MTL,Montréal Canadiens,False,116.5,68.4,58.6,61.0,False,16405.0,94.6,1121387.0
+2026020617,NYI,New York Islanders,11,42,2026-12-27,Sun,OTT,Ottawa Senators,False,113.8,64.8,58.6,67.0,False,16899.0,97.4,1095298.0
+2026020081,NYI,New York Islanders,12,42,2026-10-10,Sat,TBL,Tampa Bay Lightning,True,111.9,62.1,58.6,,False,17345.0,100.0,1076831.0
+2026020412,NYI,New York Islanders,13,42,2026-11-27,Fri,WPG,Winnipeg Jets,True,111.0,61.6,58.6,,False,17345.0,100.0,1068329.0
+2026020460,NYI,New York Islanders,14,42,2026-12-04,Fri,SJS,San Jose Sharks,True,106.8,59.3,58.6,,False,17345.0,100.0,1027777.0
+2026021332,NYI,New York Islanders,15,42,2027-04-10,Sat,CBJ,Columbus Blue Jackets,False,106.1,60.2,58.6,68.0,False,16965.0,97.8,1021344.0
+2026020591,NYI,New York Islanders,16,42,2026-12-22,Tue,BOS,Boston Bruins,False,106.1,62.3,58.6,60.0,False,16389.0,94.5,1021128.0
+2026020819,NYI,New York Islanders,17,42,2027-01-23,Sat,SEA,Seattle Kraken,False,100.3,57.0,58.6,62.0,False,16936.0,97.6,965322.0
+2026021013,NYI,New York Islanders,18,42,2027-02-26,Fri,PHI,Philadelphia Flyers,False,98.9,56.6,58.6,45.0,False,16833.0,97.0,952144.0
+2026021237,NYI,New York Islanders,19,42,2027-03-27,Sat,DET,Detroit Red Wings,False,98.7,56.0,58.6,49.0,False,16965.0,97.8,950040.0
+2026021037,NYI,New York Islanders,20,42,2027-03-01,Mon,WSH,Washington Capitals,False,97.2,58.5,58.6,55.0,False,16000.0,92.2,935829.0
+2026021187,NYI,New York Islanders,21,42,2027-03-21,Sun,BUF,Buffalo Sabres,False,97.1,57.0,58.6,68.0,False,16399.0,94.5,933966.0
+2026020381,NYI,New York Islanders,22,42,2026-11-23,Mon,TOR,Toronto Maple Leafs,True,93.2,51.7,58.6,,False,17345.0,100.0,897254.0
+2026020482,NYI,New York Islanders,23,42,2026-12-07,Mon,COL,Colorado Avalanche,True,87.9,49.3,58.6,,False,17167.0,99.0,846096.0
+2026020390,NYI,New York Islanders,24,42,2026-11-25,Wed,STL,St. Louis Blues,True,81.5,45.2,58.6,,False,17345.0,100.0,784038.0
+2026020062,NYI,New York Islanders,25,42,2026-10-08,Thu,CHI,Chicago Blackhawks,True,78.9,54.5,58.6,,False,13946.0,80.4,759618.0
+2026020255,NYI,New York Islanders,26,42,2026-11-05,Thu,CAR,Carolina Hurricanes,True,78.9,53.3,58.6,,False,14234.0,82.1,759111.0
+2026021273,NYI,New York Islanders,27,42,2027-04-02,Fri,OTT,Ottawa Senators,False,77.5,45.9,58.6,43.0,False,16272.0,93.8,746156.0
+2026020504,NYI,New York Islanders,28,42,2026-12-10,Thu,CGY,Calgary Flames,True,76.6,43.8,58.6,,False,16839.0,97.1,737576.0
+2026021094,NYI,New York Islanders,29,42,2027-03-09,Tue,MTL,Montréal Canadiens,False,76.2,46.6,58.6,42.0,False,15731.0,90.7,733746.0
+2026020754,NYI,New York Islanders,30,42,2027-01-15,Fri,DAL,Dallas Stars,False,72.6,42.5,58.6,38.0,False,16440.0,94.8,698458.0
+2026020778,NYI,New York Islanders,31,42,2027-01-18,Mon,NSH,Nashville Predators,False,70.6,41.7,58.6,40.0,False,16298.0,94.0,679062.0
+2026020739,NYI,New York Islanders,32,42,2027-01-13,Wed,PIT,Pittsburgh Penguins,False,70.1,40.6,58.6,30.0,False,16601.0,95.7,674336.0
+2026020159,NYI,New York Islanders,33,42,2026-10-22,Thu,LAK,Los Angeles Kings,True,66.8,44.6,58.6,,False,14397.0,83.0,642803.0
+2026021252,NYI,New York Islanders,34,42,2027-03-30,Tue,CAR,Carolina Hurricanes,False,66.5,41.7,58.6,,False,15348.0,88.5,639839.0
+2026020930,NYI,New York Islanders,35,42,2027-02-15,Mon,UTA,Utah Mammoth,False,66.1,38.9,58.6,40.0,False,16350.0,94.3,635761.0
+2026020438,NYI,New York Islanders,36,42,2026-12-01,Tue,FLA,Florida Panthers,True,65.6,46.8,58.6,,False,13476.0,77.7,631182.0
+2026021061,NYI,New York Islanders,37,42,2027-03-04,Thu,VGK,Vegas Golden Knights,False,64.1,38.5,58.6,39.0,False,16012.0,92.3,617221.0
+2026021305,NYI,New York Islanders,38,42,2027-04-06,Tue,DET,Detroit Red Wings,False,63.7,38.9,58.6,35.0,False,15756.0,90.8,613372.0
+2026020336,NYI,New York Islanders,39,42,2026-11-17,Tue,CBJ,Columbus Blue Jackets,True,63.2,42.5,58.6,,False,14295.0,82.4,608201.0
+2026020097,NYI,New York Islanders,40,42,2026-10-13,Tue,VAN,Vancouver Canucks,True,62.2,43.9,58.6,,False,13647.0,78.7,598596.0
+2026020143,NYI,New York Islanders,41,42,2026-10-20,Tue,ANA,Anaheim Ducks,True,59.7,43.3,58.6,,False,13273.0,76.5,574505.0
+2026020793,NYI,New York Islanders,42,42,2027-01-20,Wed,BUF,Buffalo Sabres,False,57.6,34.8,58.6,33.0,False,15955.0,92.0,554491.0
+2026020758,NYR,New York Rangers,1,42,2027-01-16,Sat,BOS,Boston Bruins,False,162.3,195.8,121.5,201.0,False,17982.0,99.9,3520557.0
+2026021014,NYR,New York Rangers,2,42,2027-02-26,Fri,WSH,Washington Capitals,False,147.9,179.3,121.5,180.0,False,17897.0,99.4,3208908.0
+2026021189,NYR,New York Rangers,3,42,2027-03-21,Sun,WSH,Washington Capitals,False,138.6,168.7,121.5,154.0,False,17829.0,99.0,3006913.0
+2026021182,NYR,New York Rangers,4,42,2027-03-20,Sat,PIT,Pittsburgh Penguins,False,137.5,166.0,121.5,168.0,False,17969.0,99.8,2983547.0
+2026021339,NYR,New York Rangers,5,42,2027-04-10,Sat,TOR,Toronto Maple Leafs,False,131.4,158.4,121.5,131.0,False,18006.0,100.0,2851920.0
+2026020592,NYR,New York Rangers,6,42,2026-12-22,Tue,NJD,New Jersey Devils,False,130.2,157.1,121.5,207.0,False,17978.0,99.8,2824000.0
+2026020629,NYR,New York Rangers,7,42,2026-12-29,Tue,DET,Detroit Red Wings,False,122.9,148.4,121.5,181.0,False,17974.0,99.8,2666557.0
+2026020470,NYR,New York Rangers,8,42,2026-12-05,Sat,COL,Colorado Avalanche,True,122.6,147.7,121.5,,False,18006.0,100.0,2660347.0
+2026020909,NYR,New York Rangers,9,42,2027-02-12,Fri,NYI,New York Islanders,False,121.1,145.9,121.5,169.0,False,18006.0,100.0,2627519.0
+2026020373,NYR,New York Rangers,10,42,2026-11-22,Sun,CAR,Carolina Hurricanes,True,117.6,141.7,121.5,,False,18006.0,100.0,2551222.0
+2026020230,NYR,New York Rangers,11,42,2026-11-01,Sun,EDM,Edmonton Oilers,True,117.5,141.5,121.5,,False,18006.0,100.0,2548586.0
+2026021277,NYR,New York Rangers,12,42,2027-04-03,Sat,FLA,Florida Panthers,False,113.2,137.3,121.5,141.0,False,17896.0,99.4,2457148.0
+2026021049,NYR,New York Rangers,13,42,2027-03-03,Wed,BOS,Boston Bruins,False,111.2,135.0,121.5,124.0,False,17880.0,99.3,2413177.0
+2026020256,NYR,New York Rangers,14,42,2026-11-05,Thu,PHI,Philadelphia Flyers,True,110.3,132.9,121.5,,False,18006.0,100.0,2392307.0
+2026020484,NYR,New York Rangers,15,42,2026-12-07,Mon,NJD,New Jersey Devils,True,108.3,130.6,121.5,,False,18006.0,100.0,2350752.0
+2026020419,NYR,New York Rangers,16,42,2026-11-28,Sat,CGY,Calgary Flames,True,105.5,127.1,121.5,,False,18006.0,100.0,2288163.0
+2026020331,NYR,New York Rangers,17,42,2026-11-16,Mon,MTL,Montréal Canadiens,True,103.8,125.0,121.5,,False,18006.0,100.0,2251471.0
+2026020048,NYR,New York Rangers,18,42,2026-10-06,Tue,NYI,New York Islanders,True,100.5,121.1,121.5,,False,18006.0,100.0,2181304.0
+2026020085,NYR,New York Rangers,19,42,2026-10-11,Sun,VAN,Vancouver Canucks,True,99.5,119.9,121.5,,False,18006.0,100.0,2159014.0
+2026020561,NYR,New York Rangers,20,42,2026-12-18,Fri,NSH,Nashville Predators,True,97.5,117.4,121.5,,False,18006.0,100.0,2114425.0
+2026021306,NYR,New York Rangers,21,42,2027-04-06,Tue,PIT,Pittsburgh Penguins,False,93.6,114.0,121.5,109.0,False,17823.0,99.0,2031572.0
+2026020528,NYR,New York Rangers,22,42,2026-12-13,Sun,CBJ,Columbus Blue Jackets,True,92.1,111.0,121.5,,False,18006.0,100.0,1998724.0
+2026020451,NYR,New York Rangers,23,42,2026-12-03,Thu,SJS,San Jose Sharks,True,91.4,110.2,121.5,,False,18006.0,100.0,1983687.0
+2026021086,NYR,New York Rangers,24,42,2027-03-07,Sun,VGK,Vegas Golden Knights,False,91.3,110.9,121.5,118.0,False,17856.0,99.2,1980922.0
+2026020010,NYR,New York Rangers,25,42,2026-10-01,Thu,TBL,Tampa Bay Lightning,True,90.7,109.3,121.5,,False,18006.0,100.0,1967177.0
+2026021165,NYR,New York Rangers,26,42,2027-03-18,Thu,TOR,Toronto Maple Leafs,False,90.2,109.6,121.5,104.0,False,17843.0,99.1,1956426.0
+2026020431,NYR,New York Rangers,27,42,2026-11-30,Mon,CAR,Carolina Hurricanes,True,89.2,111.2,121.5,,False,17413.0,96.7,1935833.0
+2026020931,NYR,New York Rangers,28,42,2027-02-15,Mon,BUF,Buffalo Sabres,False,88.1,106.5,121.5,111.0,False,17958.0,99.7,1911755.0
+2026020773,NYR,New York Rangers,29,42,2027-01-17,Sun,DAL,Dallas Stars,False,84.1,103.0,121.5,105.0,False,17702.0,98.3,1823864.0
+2026020036,NYR,New York Rangers,30,42,2026-10-04,Sun,UTA,Utah Mammoth,True,83.8,104.7,121.5,,False,17377.0,96.5,1819180.0
+2026020696,NYR,New York Rangers,31,42,2027-01-07,Thu,CHI,Chicago Blackhawks,False,81.5,98.9,121.5,95.0,False,17884.0,99.3,1768211.0
+2026020788,NYR,New York Rangers,32,42,2027-01-19,Tue,PHI,Philadelphia Flyers,False,81.0,98.8,121.5,97.0,False,17776.0,98.7,1756850.0
+2026021245,NYR,New York Rangers,33,42,2027-03-29,Mon,MIN,Minnesota Wild,False,80.7,98.9,121.5,111.0,False,17701.0,98.3,1750440.0
+2026020095,NYR,New York Rangers,34,42,2026-10-13,Tue,TBL,Tampa Bay Lightning,True,79.7,101.3,121.5,,False,17076.0,94.8,1729470.0
+2026020185,NYR,New York Rangers,35,42,2026-10-26,Mon,LAK,Los Angeles Kings,True,79.0,95.2,121.5,,False,18006.0,100.0,1714330.0
+2026020240,NYR,New York Rangers,36,42,2026-11-03,Tue,STL,St. Louis Blues,True,78.4,100.4,121.5,,False,16950.0,94.1,1701541.0
+2026020137,NYR,New York Rangers,37,42,2026-10-19,Mon,ANA,Anaheim Ducks,True,77.9,93.8,121.5,,False,18006.0,100.0,1689702.0
+2026020670,NYR,New York Rangers,38,42,2027-01-03,Sun,CBJ,Columbus Blue Jackets,False,76.1,93.3,121.5,89.0,False,17706.0,98.3,1651904.0
+2026020847,NYR,New York Rangers,39,42,2027-01-27,Wed,FLA,Florida Panthers,False,73.5,90.6,121.5,89.0,False,17601.0,97.7,1595266.0
+2026020831,NYR,New York Rangers,40,42,2027-01-25,Mon,SEA,Seattle Kraken,False,66.7,81.8,121.5,86.0,False,17700.0,98.3,1447812.0
+2026021148,NYR,New York Rangers,41,42,2027-03-16,Tue,OTT,Ottawa Senators,False,66.6,82.2,121.5,86.0,False,17578.0,97.6,1445207.0
+2026020889,NYR,New York Rangers,42,42,2027-02-03,Wed,WPG,Winnipeg Jets,False,65.0,79.7,121.5,80.0,False,17675.0,98.2,1409574.0
+2026021126,OTT,Ottawa Senators,1,41,2027-03-13,Sat,MTL,Montréal Canadiens,False,247.1,122.8,52.1,157.0,False,17313.0,98.6,2125484.0
+2026021338,OTT,Ottawa Senators,2,41,2027-04-10,Sat,MTL,Montréal Canadiens,False,242.7,118.9,52.1,130.0,False,17556.0,100.0,2086950.0
+2026020918,OTT,Ottawa Senators,3,41,2027-02-13,Sat,TOR,Toronto Maple Leafs,False,211.1,105.5,52.1,136.0,False,17200.0,98.0,1815264.0
+2026021316,OTT,Ottawa Senators,4,41,2027-04-08,Thu,WSH,Washington Capitals,False,201.0,104.0,52.1,104.0,True,16619.0,94.7,1728376.0
+2026020520,OTT,Ottawa Senators,5,41,2026-12-12,Sat,EDM,Edmonton Oilers,True,146.8,69.9,52.1,,False,18056.0,100.0,1262682.0
+2026020642,OTT,Ottawa Senators,6,41,2026-12-31,Thu,PIT,Pittsburgh Penguins,False,143.7,72.5,52.1,86.0,False,17032.0,97.0,1235636.0
+2026020794,OTT,Ottawa Senators,7,41,2027-01-20,Wed,TOR,Toronto Maple Leafs,False,129.2,67.0,52.1,84.0,False,16592.0,94.5,1111243.0
+2026020171,OTT,Ottawa Senators,8,41,2026-10-24,Sat,NYR,New York Rangers,True,127.5,72.9,52.1,,False,15034.0,85.6,1096484.0
+2026020627,OTT,Ottawa Senators,9,41,2026-12-29,Tue,DAL,Dallas Stars,False,114.9,59.1,52.1,70.0,False,16721.0,95.2,988238.0
+2026020288,OTT,Ottawa Senators,10,41,2026-11-10,Tue,WSH,Washington Capitals,True,105.9,54.6,52.1,,False,16679.0,95.0,910840.0
+2026020870,OTT,Ottawa Senators,11,41,2027-01-30,Sat,NYR,New York Rangers,False,104.6,53.1,52.1,41.0,False,16935.0,96.5,899438.0
+2026020469,OTT,Ottawa Senators,12,41,2026-12-05,Sat,TBL,Tampa Bay Lightning,True,104.0,56.9,52.1,,False,15719.0,89.5,894444.0
+2026020269,OTT,Ottawa Senators,13,41,2026-11-07,Sat,UTA,Utah Mammoth,True,100.6,50.7,52.1,,False,17054.0,97.1,865287.0
+2026020076,OTT,Ottawa Senators,14,41,2026-10-10,Sat,NSH,Nashville Predators,True,96.3,55.1,52.1,,False,15025.0,85.6,827957.0
+2026020366,OTT,Ottawa Senators,15,41,2026-11-21,Sat,LAK,Los Angeles Kings,True,94.1,50.5,52.1,,False,16025.0,91.3,808995.0
+2026020059,OTT,Ottawa Senators,16,41,2026-10-08,Thu,PHI,Philadelphia Flyers,True,92.0,45.2,52.1,,False,17501.0,99.7,791454.0
+2026020153,OTT,Ottawa Senators,17,41,2026-10-21,Wed,FLA,Florida Panthers,True,91.6,46.3,52.1,,False,17010.0,96.9,788043.0
+2026020531,OTT,Ottawa Senators,18,41,2026-12-14,Mon,BUF,Buffalo Sabres,True,90.3,46.6,52.1,,False,16679.0,95.0,776588.0
+2026020301,OTT,Ottawa Senators,19,41,2026-11-12,Thu,COL,Colorado Avalanche,True,89.2,47.1,52.1,,False,16289.0,92.8,767334.0
+2026021073,OTT,Ottawa Senators,20,41,2027-03-06,Sat,SEA,Seattle Kraken,False,88.1,44.6,52.1,39.0,False,17008.0,96.9,757782.0
+2026021179,OTT,Ottawa Senators,21,41,2027-03-20,Sat,TBL,Tampa Bay Lightning,False,85.0,43.4,52.1,37.0,False,16828.0,95.8,731002.0
+2026020156,OTT,Ottawa Senators,22,41,2026-10-22,Thu,SJS,San Jose Sharks,True,82.7,46.0,52.1,,False,15469.0,88.1,711525.0
+2026021292,OTT,Ottawa Senators,23,41,2027-04-04,Sun,DET,Detroit Red Wings,False,81.3,41.7,52.1,30.0,False,16756.0,95.4,698948.0
+2026020501,OTT,Ottawa Senators,24,41,2026-12-10,Thu,VGK,Vegas Golden Knights,True,81.0,43.1,52.1,,False,16157.0,92.0,696788.0
+2026020813,OTT,Ottawa Senators,25,41,2027-01-23,Sat,CBJ,Columbus Blue Jackets,False,80.9,41.6,52.1,39.0,False,16739.0,95.3,695767.0
+2026020348,OTT,Ottawa Senators,26,41,2026-11-19,Thu,PHI,Philadelphia Flyers,True,79.4,43.5,52.1,,False,15701.0,89.4,682714.0
+2026021162,OTT,Ottawa Senators,27,41,2027-03-18,Thu,FLA,Florida Panthers,False,77.2,40.9,52.1,50.0,False,16244.0,92.5,663821.0
+2026020849,OTT,Ottawa Senators,28,41,2027-01-28,Thu,BOS,Boston Bruins,False,75.0,39.0,52.1,35.0,False,16550.0,94.3,645026.0
+2026021085,OTT,Ottawa Senators,29,41,2027-03-07,Sun,BUF,Buffalo Sabres,False,74.3,38.6,52.1,30.0,False,16546.0,94.2,638898.0
+2026020449,OTT,Ottawa Senators,30,41,2026-12-03,Thu,NJD,New Jersey Devils,True,73.9,41.2,52.1,,False,15409.0,87.8,635151.0
+2026020487,OTT,Ottawa Senators,31,41,2026-12-08,Tue,ANA,Anaheim Ducks,True,72.5,38.9,52.1,,False,16028.0,91.3,623348.0
+2026020380,OTT,Ottawa Senators,32,41,2026-11-23,Mon,CGY,Calgary Flames,True,71.0,37.2,52.1,,False,16413.0,93.5,610693.0
+2026021058,OTT,Ottawa Senators,33,41,2027-03-04,Thu,BOS,Boston Bruins,False,70.6,36.7,52.1,29.0,False,16564.0,94.3,607608.0
+2026020096,OTT,Ottawa Senators,34,41,2026-10-13,Tue,STL,St. Louis Blues,True,65.9,40.2,52.1,,False,14085.0,80.2,566445.0
+2026020109,OTT,Ottawa Senators,35,41,2026-10-15,Thu,NYI,New York Islanders,True,65.8,38.9,52.1,,False,14534.0,82.8,566037.0
+2026021136,OTT,Ottawa Senators,36,41,2027-03-14,Sun,VAN,Vancouver Canucks,False,64.9,34.2,52.1,30.0,False,16313.0,92.9,557990.0
+2026021107,OTT,Ottawa Senators,37,41,2027-03-11,Thu,MIN,Minnesota Wild,False,63.6,33.5,52.1,30.0,False,16308.0,92.9,546987.0
+2026021004,OTT,Ottawa Senators,38,41,2027-02-25,Thu,DET,Detroit Red Wings,False,61.7,32.4,52.1,28.0,False,16390.0,93.4,530388.0
+2026020832,OTT,Ottawa Senators,39,41,2027-01-25,Mon,CAR,Carolina Hurricanes,False,56.8,30.5,52.1,28.0,False,16002.0,91.1,488625.0
+2026020746,OTT,Ottawa Senators,40,41,2027-01-14,Thu,WPG,Winnipeg Jets,False,50.0,26.5,52.1,25.0,False,16221.0,92.4,429933.0
+2026020897,OTT,Ottawa Senators,41,41,2027-02-09,Tue,CBJ,Columbus Blue Jackets,False,45.9,24.8,52.1,25.0,False,15932.0,90.7,395101.0
+2026021329,PHI,Philadelphia Flyers,1,42,2027-04-10,Sat,WSH,Washington Capitals,False,243.4,146.2,61.7,164.0,False,19393.0,100.0,2835997.0
+2026020967,PHI,Philadelphia Flyers,2,42,2027-02-20,Sat,NYR,New York Rangers,False,165.6,99.5,61.7,90.0,False,19386.0,100.0,1928883.0
+2026021266,PHI,Philadelphia Flyers,3,42,2027-04-01,Thu,WSH,Washington Capitals,False,135.1,82.8,61.7,78.0,False,19014.0,98.0,1574401.0
+2026020423,PHI,Philadelphia Flyers,4,42,2026-11-28,Sat,NYI,New York Islanders,True,133.3,81.1,61.7,,False,19154.0,98.8,1552785.0
+2026020405,PHI,Philadelphia Flyers,5,42,2026-11-27,Fri,VAN,Vancouver Canucks,True,125.8,76.5,61.7,,False,19155.0,98.8,1465043.0
+2026020547,PHI,Philadelphia Flyers,6,42,2026-12-16,Wed,NYR,New York Rangers,True,122.2,76.4,61.7,,False,18619.0,96.0,1423103.0
+2026020820,PHI,Philadelphia Flyers,7,42,2027-01-23,Sat,NJD,New Jersey Devils,False,122.1,73.5,61.7,71.0,False,19347.0,99.8,1422116.0
+2026020326,PHI,Philadelphia Flyers,8,42,2026-11-15,Sun,EDM,Edmonton Oilers,True,121.4,74.8,61.7,,False,18903.0,97.5,1414436.0
+2026020025,PHI,Philadelphia Flyers,9,42,2026-10-03,Sat,CAR,Carolina Hurricanes,True,121.0,77.5,61.7,,False,18194.0,93.8,1409559.0
+2026020168,PHI,Philadelphia Flyers,10,42,2026-10-24,Sat,ANA,Anaheim Ducks,True,115.9,69.8,61.7,,False,19336.0,99.7,1350290.0
+2026020764,PHI,Philadelphia Flyers,11,42,2027-01-16,Sat,MTL,Montréal Canadiens,False,115.1,69.7,61.7,56.0,False,19237.0,99.2,1341193.0
+2026021023,PHI,Philadelphia Flyers,12,42,2027-02-27,Sat,SJS,San Jose Sharks,False,115.0,69.6,61.7,76.0,False,19252.0,99.3,1339530.0
+2026020006,PHI,Philadelphia Flyers,13,42,2026-09-30,Wed,PIT,Pittsburgh Penguins,True,114.6,67.1,61.7,,False,19902.0,100.0,1335474.0
+2026020923,PHI,Philadelphia Flyers,14,42,2027-02-13,Sat,NJD,New Jersey Devils,False,110.4,66.3,61.7,55.0,False,19393.0,100.0,1286386.0
+2026020086,PHI,Philadelphia Flyers,15,42,2026-10-11,Sun,CAR,Carolina Hurricanes,True,109.7,67.6,61.7,,False,18914.0,97.5,1277936.0
+2026020562,PHI,Philadelphia Flyers,16,42,2026-12-18,Fri,DET,Detroit Red Wings,True,107.2,65.2,61.7,,False,19172.0,98.9,1249151.0
+2026020128,PHI,Philadelphia Flyers,17,42,2026-10-17,Sat,OTT,Ottawa Senators,True,104.3,64.1,61.7,,False,18953.0,97.7,1214754.0
+2026020864,PHI,Philadelphia Flyers,18,42,2027-01-30,Sat,WPG,Winnipeg Jets,False,102.3,62.3,61.7,67.0,False,19126.0,98.6,1191244.0
+2026021166,PHI,Philadelphia Flyers,19,42,2027-03-18,Thu,BOS,Boston Bruins,False,94.5,58.1,61.7,57.0,False,18942.0,97.7,1100333.0
+2026021064,PHI,Philadelphia Flyers,20,42,2027-03-05,Fri,DAL,Dallas Stars,False,93.9,57.4,61.7,63.0,False,19054.0,98.3,1093723.0
+2026021081,PHI,Philadelphia Flyers,21,42,2027-03-07,Sun,STL,St. Louis Blues,False,92.0,56.6,61.7,60.0,False,18934.0,97.6,1071738.0
+2026020511,PHI,Philadelphia Flyers,22,42,2026-12-11,Fri,CGY,Calgary Flames,True,91.7,56.9,61.7,,False,18788.0,96.9,1068382.0
+2026020722,PHI,Philadelphia Flyers,23,42,2027-01-10,Sun,CHI,Chicago Blackhawks,False,90.7,55.6,61.7,49.0,False,19005.0,98.0,1056770.0
+2026020452,PHI,Philadelphia Flyers,24,42,2026-12-03,Thu,NYI,New York Islanders,True,89.4,57.0,61.7,,False,18268.0,94.2,1041303.0
+2026020697,PHI,Philadelphia Flyers,25,42,2027-01-07,Thu,TOR,Toronto Maple Leafs,False,88.2,54.1,61.7,52.0,False,18984.0,97.9,1027173.0
+2026020229,PHI,Philadelphia Flyers,26,42,2026-11-01,Sun,UTA,Utah Mammoth,True,86.1,54.6,61.7,,False,18378.0,94.8,1003407.0
+2026021253,PHI,Philadelphia Flyers,27,42,2027-03-30,Tue,PIT,Pittsburgh Penguins,False,85.5,52.7,61.7,,False,18889.0,97.4,995713.0
+2026020138,PHI,Philadelphia Flyers,28,42,2026-10-19,Mon,COL,Colorado Avalanche,True,83.9,53.3,61.7,,False,18353.0,94.6,977424.0
+2026020241,PHI,Philadelphia Flyers,29,42,2026-11-03,Tue,MIN,Minnesota Wild,True,81.4,53.0,61.7,,False,17889.0,92.2,948270.0
+2026020986,PHI,Philadelphia Flyers,30,42,2027-02-22,Mon,MTL,Montréal Canadiens,False,81.0,50.4,61.7,45.0,False,18721.0,96.5,943973.0
+2026020337,PHI,Philadelphia Flyers,31,42,2026-11-17,Tue,BUF,Buffalo Sabres,True,79.2,50.0,61.7,,False,18457.0,95.2,922456.0
+2026020532,PHI,Philadelphia Flyers,32,42,2026-12-14,Mon,FLA,Florida Panthers,True,76.0,49.6,61.7,,False,17843.0,92.0,885112.0
+2026021149,PHI,Philadelphia Flyers,33,42,2027-03-16,Tue,DET,Detroit Red Wings,False,74.8,46.4,61.7,50.0,False,18774.0,96.8,871526.0
+2026020188,PHI,Philadelphia Flyers,34,42,2026-10-27,Tue,CBJ,Columbus Blue Jackets,True,73.9,46.6,61.7,,False,18469.0,95.2,861165.0
+2026020890,PHI,Philadelphia Flyers,35,42,2027-02-03,Wed,TBL,Tampa Bay Lightning,False,73.8,45.9,61.7,47.0,False,18746.0,96.7,860194.0
+2026020094,PHI,Philadelphia Flyers,36,42,2026-10-13,Tue,SEA,Seattle Kraken,True,72.7,47.4,61.7,,False,17851.0,92.1,846800.0
+2026020999,PHI,Philadelphia Flyers,37,42,2027-02-24,Wed,BUF,Buffalo Sabres,False,71.9,44.6,61.7,50.0,False,18776.0,96.8,837586.0
+2026020587,PHI,Philadelphia Flyers,38,42,2026-12-21,Mon,CBJ,Columbus Blue Jackets,False,71.7,45.1,61.7,,False,18513.0,95.5,834970.0
+2026020802,PHI,Philadelphia Flyers,39,42,2027-01-21,Thu,NSH,Nashville Predators,False,68.3,42.4,61.7,47.0,False,18763.0,96.8,796069.0
+2026021046,PHI,Philadelphia Flyers,40,42,2027-03-02,Tue,VGK,Vegas Golden Knights,False,67.9,42.4,61.7,46.0,False,18648.0,96.2,790860.0
+2026020850,PHI,Philadelphia Flyers,41,42,2027-01-28,Thu,LAK,Los Angeles Kings,False,64.0,39.8,61.7,43.0,False,18731.0,96.6,746119.0
+2026020839,PHI,Philadelphia Flyers,42,42,2027-01-26,Tue,FLA,Florida Panthers,False,63.0,39.7,61.7,38.0,False,18483.0,95.3,733987.0
+2026021120,PIT,Pittsburgh Penguins,1,42,2027-03-13,Sat,WSH,Washington Capitals,False,219.9,153.3,73.5,183.0,False,17927.0,97.6,2749063.0
+2026020026,PIT,Pittsburgh Penguins,2,42,2026-10-03,Sat,MTL,Montréal Canadiens,True,189.8,129.1,73.5,,False,18382.0,100.0,2372807.0
+2026021285,PIT,Pittsburgh Penguins,3,42,2027-04-03,Sat,PHI,Philadelphia Flyers,False,176.7,120.9,73.5,163.0,False,18275.0,99.5,2208540.0
+2026020420,PIT,Pittsburgh Penguins,4,42,2026-11-28,Sat,TOR,Toronto Maple Leafs,True,165.6,117.8,73.5,,False,17566.0,95.6,2069699.0
+2026020780,PIT,Pittsburgh Penguins,5,42,2027-01-18,Mon,WSH,Washington Capitals,False,135.9,95.6,73.5,82.0,False,17775.0,96.8,1698866.0
+2026020172,PIT,Pittsburgh Penguins,6,42,2026-10-24,Sat,NSH,Nashville Predators,True,125.7,86.4,73.5,,False,18191.0,99.1,1571617.0
+2026021234,PIT,Pittsburgh Penguins,7,42,2027-03-27,Sat,CAR,Carolina Hurricanes,False,124.5,89.5,73.5,93.0,False,17380.0,94.6,1556126.0
+2026020077,PIT,Pittsburgh Penguins,8,42,2026-10-10,Sat,DAL,Dallas Stars,True,121.9,83.8,73.5,,False,18192.0,99.1,1523916.0
+2026020878,PIT,Pittsburgh Penguins,9,42,2027-01-31,Sun,PHI,Philadelphia Flyers,False,121.0,87.3,73.5,102.0,False,17323.0,94.3,1512110.0
+2026020862,PIT,Pittsburgh Penguins,10,42,2027-01-29,Fri,NYR,New York Rangers,False,118.6,85.0,73.5,86.0,False,17442.0,95.0,1482467.0
+2026021031,PIT,Pittsburgh Penguins,11,42,2027-02-28,Sun,NYR,New York Rangers,False,117.4,84.0,73.5,81.0,False,17470.0,95.1,1467386.0
+2026020654,PIT,Pittsburgh Penguins,12,42,2027-01-01,Fri,MIN,Minnesota Wild,False,116.8,82.6,73.5,75.0,False,17679.0,96.3,1459722.0
+2026020630,PIT,Pittsburgh Penguins,13,42,2026-12-29,Tue,CAR,Carolina Hurricanes,False,115.5,84.9,73.5,82.0,False,17011.0,92.6,1443391.0
+2026020816,PIT,Pittsburgh Penguins,14,42,2027-01-23,Sat,VAN,Vancouver Canucks,False,113.1,81.0,73.5,92.0,False,17438.0,95.0,1413317.0
+2026020317,PIT,Pittsburgh Penguins,15,42,2026-11-14,Sat,OTT,Ottawa Senators,True,112.1,76.3,73.5,,False,18363.0,100.0,1401336.0
+2026021005,PIT,Pittsburgh Penguins,16,42,2027-02-25,Thu,TOR,Toronto Maple Leafs,False,111.9,81.5,73.5,81.0,False,17171.0,93.5,1399410.0
+2026021134,PIT,Pittsburgh Penguins,17,42,2027-03-14,Sun,DET,Detroit Red Wings,False,109.0,78.6,73.5,80.0,False,17333.0,94.4,1362158.0
+2026020467,PIT,Pittsburgh Penguins,18,42,2026-12-05,Sat,NJD,New Jersey Devils,True,108.9,83.2,73.5,,False,16364.0,89.1,1361304.0
+2026020669,PIT,Pittsburgh Penguins,19,42,2027-01-03,Sun,EDM,Edmonton Oilers,False,101.0,71.8,73.5,64.0,False,17583.0,95.7,1262063.0
+2026020476,PIT,Pittsburgh Penguins,20,42,2026-12-06,Sun,SJS,San Jose Sharks,True,100.2,77.1,73.5,,False,16246.0,88.5,1253014.0
+2026020257,PIT,Pittsburgh Penguins,21,42,2026-11-05,Thu,BOS,Boston Bruins,True,95.8,69.2,73.5,,False,17316.0,94.3,1197528.0
+2026020563,PIT,Pittsburgh Penguins,22,42,2026-12-18,Fri,SEA,Seattle Kraken,True,90.4,69.0,73.5,,False,16369.0,89.1,1129741.0
+2026021109,PIT,Pittsburgh Penguins,23,42,2027-03-11,Thu,BOS,Boston Bruins,False,90.0,66.4,73.5,67.0,False,16947.0,92.3,1125235.0
+2026020158,PIT,Pittsburgh Penguins,24,42,2026-10-22,Thu,FLA,Florida Panthers,True,78.8,66.1,73.5,,False,14898.0,81.1,985114.0
+2026020593,PIT,Pittsburgh Penguins,25,42,2026-12-22,Tue,BUF,Buffalo Sabres,False,78.1,58.8,73.5,50.0,False,16605.0,90.4,976029.0
+2026020391,PIT,Pittsburgh Penguins,26,42,2026-11-25,Wed,CGY,Calgary Flames,True,77.8,56.7,73.5,,False,17137.0,93.3,972018.0
+2026020042,PIT,Pittsburgh Penguins,27,42,2026-10-05,Mon,WPG,Winnipeg Jets,True,77.6,54.6,73.5,,False,17767.0,96.7,969599.0
+2026020489,PIT,Pittsburgh Penguins,28,42,2026-12-08,Tue,CHI,Chicago Blackhawks,True,75.4,62.2,73.5,,False,15147.0,82.5,942204.0
+2026020242,PIT,Pittsburgh Penguins,29,42,2026-11-03,Tue,VGK,Vegas Golden Knights,True,75.3,59.8,73.5,,False,15740.0,85.7,940994.0
+2026020350,PIT,Pittsburgh Penguins,30,42,2026-11-19,Thu,STL,St. Louis Blues,True,74.3,60.3,73.5,,False,15396.0,83.8,928541.0
+2026021215,PIT,Pittsburgh Penguins,31,42,2027-03-25,Thu,NJD,New Jersey Devils,False,73.7,55.1,73.5,56.0,False,16724.0,91.1,921369.0
+2026020540,PIT,Pittsburgh Penguins,32,42,2026-12-15,Tue,TBL,Tampa Bay Lightning,True,70.9,58.2,73.5,,False,15229.0,82.9,886503.0
+2026020432,PIT,Pittsburgh Penguins,33,42,2026-11-30,Mon,CBJ,Columbus Blue Jackets,True,70.7,60.0,73.5,,False,14720.0,80.2,883549.0
+2026021267,PIT,Pittsburgh Penguins,34,42,2027-04-01,Thu,NYI,New York Islanders,False,70.4,53.2,73.5,56.0,False,16545.0,90.1,879846.0
+2026020554,PIT,Pittsburgh Penguins,35,42,2026-12-17,Thu,LAK,Los Angeles Kings,True,68.5,55.2,73.5,,False,15515.0,84.5,856244.0
+2026020730,PIT,Pittsburgh Penguins,36,42,2027-01-12,Tue,COL,Colorado Avalanche,False,65.3,49.7,73.5,45.0,False,16417.0,89.4,816735.0
+2026020205,PIT,Pittsburgh Penguins,37,42,2026-10-29,Thu,UTA,Utah Mammoth,True,64.9,52.7,73.5,,False,15383.0,83.8,810879.0
+2026021193,PIT,Pittsburgh Penguins,38,42,2027-03-22,Mon,CBJ,Columbus Blue Jackets,False,63.7,48.7,73.5,44.0,False,16354.0,89.0,796425.0
+2026020803,PIT,Pittsburgh Penguins,39,42,2027-01-21,Thu,ANA,Anaheim Ducks,False,60.0,46.1,73.5,,False,16272.0,88.6,750038.0
+2026021095,PIT,Pittsburgh Penguins,40,42,2027-03-09,Tue,OTT,Ottawa Senators,False,58.1,45.4,73.5,47.0,False,15989.0,87.1,726277.0
+2026020840,PIT,Pittsburgh Penguins,41,42,2027-01-26,Tue,NYI,New York Islanders,False,57.9,44.9,73.5,45.0,False,16106.0,87.7,723964.0
+2026020885,PIT,Pittsburgh Penguins,42,42,2027-02-02,Tue,TBL,Tampa Bay Lightning,False,57.5,45.0,73.5,40.0,False,15982.0,87.0,719012.0
+2026020427,SEA,Seattle Kraken,1,41,2026-11-28,Sat,EDM,Edmonton Oilers,True,155.2,117.9,76.0,,False,17151.0,100.0,2021759.0
+2026021133,SEA,Seattle Kraken,2,41,2027-03-13,Sat,EDM,Edmonton Oilers,False,142.3,108.0,76.0,102.0,False,17151.0,100.0,1852689.0
+2026020267,SEA,Seattle Kraken,3,41,2026-11-07,Sat,NYR,New York Rangers,True,140.6,106.8,76.0,,False,17151.0,100.0,1831626.0
+2026020179,SEA,Seattle Kraken,4,41,2026-10-24,Sat,MIN,Minnesota Wild,True,130.3,98.9,76.0,,False,17151.0,100.0,1696450.0
+2026020771,SEA,Seattle Kraken,5,41,2027-01-16,Sat,SJS,San Jose Sharks,False,127.7,97.0,76.0,103.0,False,17151.0,100.0,1663196.0
+2026021173,SEA,Seattle Kraken,6,41,2027-03-19,Fri,COL,Colorado Avalanche,False,124.1,94.2,76.0,108.0,False,17151.0,100.0,1615985.0
+2026020933,SEA,Seattle Kraken,7,41,2027-02-15,Mon,PIT,Pittsburgh Penguins,False,117.0,88.8,76.0,91.0,False,17151.0,100.0,1523420.0
+2026020509,SEA,Seattle Kraken,8,41,2026-12-10,Thu,WSH,Washington Capitals,True,116.2,88.3,76.0,,False,17151.0,100.0,1513666.0
+2026020038,SEA,Seattle Kraken,9,41,2026-10-04,Sun,CGY,Calgary Flames,True,115.0,87.3,76.0,,False,17151.0,100.0,1497741.0
+2026020526,SEA,Seattle Kraken,10,41,2026-12-12,Sat,NSH,Nashville Predators,True,114.2,86.7,76.0,,False,17151.0,100.0,1487534.0
+2026020926,SEA,Seattle Kraken,11,41,2027-02-13,Sat,STL,St. Louis Blues,False,113.9,86.5,76.0,93.0,False,17151.0,100.0,1483061.0
+2026020635,SEA,Seattle Kraken,12,41,2026-12-29,Tue,PHI,Philadelphia Flyers,False,112.3,85.3,76.0,91.0,False,17151.0,100.0,1462458.0
+2026020673,SEA,Seattle Kraken,13,41,2027-01-03,Sun,VAN,Vancouver Canucks,False,111.7,84.8,76.0,73.0,False,17151.0,100.0,1455088.0
+2026020357,SEA,Seattle Kraken,14,41,2026-11-19,Thu,VAN,Vancouver Canucks,True,109.2,82.9,76.0,,False,17151.0,100.0,1422477.0
+2026020668,SEA,Seattle Kraken,15,41,2027-01-02,Sat,NYI,New York Islanders,False,107.2,81.4,76.0,85.0,False,17151.0,100.0,1396517.0
+2026021028,SEA,Seattle Kraken,16,41,2027-02-27,Sat,WPG,Winnipeg Jets,False,105.1,79.8,76.0,83.0,False,17151.0,100.0,1368441.0
+2026020202,SEA,Seattle Kraken,17,41,2026-10-28,Wed,TOR,Toronto Maple Leafs,True,104.5,79.3,76.0,,False,17151.0,100.0,1360386.0
+2026021284,SEA,Seattle Kraken,18,41,2027-04-03,Sat,WPG,Winnipeg Jets,False,101.6,77.2,76.0,66.0,False,17151.0,100.0,1323319.0
+2026020879,SEA,Seattle Kraken,19,41,2027-01-31,Sun,NJD,New Jersey Devils,False,101.2,76.8,76.0,81.0,False,17151.0,100.0,1317940.0
+2026020894,SEA,Seattle Kraken,20,41,2027-02-03,Wed,MTL,Montréal Canadiens,False,100.9,76.7,76.0,67.0,False,17127.0,99.9,1314356.0
+2026020599,SEA,Seattle Kraken,21,41,2026-12-22,Tue,SJS,San Jose Sharks,False,100.4,76.3,76.0,74.0,False,17145.0,100.0,1307569.0
+2026020399,SEA,Seattle Kraken,22,41,2026-11-25,Wed,CHI,Chicago Blackhawks,True,98.3,74.6,76.0,,False,17151.0,100.0,1280292.0
+2026020481,SEA,Seattle Kraken,23,41,2026-12-06,Sun,BUF,Buffalo Sabres,True,97.5,74.0,76.0,,False,17151.0,100.0,1269685.0
+2026020990,SEA,Seattle Kraken,24,41,2027-02-22,Mon,BOS,Boston Bruins,False,94.9,72.1,76.0,80.0,False,17151.0,100.0,1235824.0
+2026020051,SEA,Seattle Kraken,25,41,2026-10-06,Tue,VGK,Vegas Golden Knights,True,93.9,71.3,76.0,,False,17151.0,100.0,1222636.0
+2026020149,SEA,Seattle Kraken,26,41,2026-10-20,Tue,DET,Detroit Red Wings,True,93.6,71.0,76.0,,False,17151.0,100.0,1218317.0
+2026020250,SEA,Seattle Kraken,27,41,2026-11-04,Wed,CGY,Calgary Flames,True,93.0,70.7,76.0,,False,17151.0,100.0,1211763.0
+2026021191,SEA,Seattle Kraken,28,41,2027-03-21,Sun,LAK,Los Angeles Kings,False,90.7,68.8,76.0,69.0,False,17151.0,100.0,1180844.0
+2026020457,SEA,Seattle Kraken,29,41,2026-12-03,Thu,DAL,Dallas Stars,True,88.4,67.1,76.0,,False,17151.0,100.0,1151289.0
+2026020383,SEA,Seattle Kraken,30,41,2026-11-23,Mon,ANA,Anaheim Ducks,True,87.2,66.2,76.0,,False,17151.0,100.0,1135379.0
+2026020442,SEA,Seattle Kraken,31,41,2026-12-01,Tue,DAL,Dallas Stars,True,85.7,65.1,76.0,,False,17151.0,100.0,1116137.0
+2026020164,SEA,Seattle Kraken,32,41,2026-10-22,Thu,UTA,Utah Mammoth,True,82.7,62.8,76.0,,False,17151.0,100.0,1077487.0
+2026021206,SEA,Seattle Kraken,33,41,2027-03-23,Tue,VGK,Vegas Golden Knights,False,82.2,62.6,76.0,70.0,False,17123.0,99.8,1071112.0
+2026020782,SEA,Seattle Kraken,34,41,2027-01-18,Mon,CBJ,Columbus Blue Jackets,False,78.8,59.9,76.0,62.0,False,17151.0,100.0,1026713.0
+2026021115,SEA,Seattle Kraken,35,41,2027-03-11,Thu,LAK,Los Angeles Kings,False,76.2,58.0,76.0,59.0,False,17114.0,99.8,992464.0
+2026021222,SEA,Seattle Kraken,36,41,2027-03-25,Thu,ANA,Anaheim Ducks,False,75.1,57.3,76.0,56.0,False,17082.0,99.6,978547.0
+2026021145,SEA,Seattle Kraken,37,41,2027-03-15,Mon,STL,St. Louis Blues,False,69.8,53.4,76.0,55.0,False,17029.0,99.3,908940.0
+2026020736,SEA,Seattle Kraken,38,41,2027-01-12,Tue,FLA,Florida Panthers,False,66.4,50.7,76.0,44.0,False,17041.0,99.4,864568.0
+2026020688,SEA,Seattle Kraken,39,41,2027-01-05,Tue,TBL,Tampa Bay Lightning,False,65.7,50.2,76.0,46.0,False,17065.0,99.5,856010.0
+2026021257,SEA,Seattle Kraken,40,41,2027-03-30,Tue,UTA,Utah Mammoth,False,64.6,49.3,76.0,50.0,False,17057.0,99.5,841690.0
+2026020950,SEA,Seattle Kraken,41,41,2027-02-17,Wed,OTT,Ottawa Senators,False,64.4,49.2,76.0,49.0,False,17026.0,99.3,838520.0
+2026020611,SJS,San Jose Sharks,1,42,2026-12-26,Sat,VGK,Vegas Golden Knights,False,177.8,102.8,61.2,108.0,False,17346.0,99.5,1782710.0
+2026020072,SJS,San Jose Sharks,2,42,2026-10-10,Sat,EDM,Edmonton Oilers,True,169.8,97.6,61.2,,False,17435.0,100.0,1702237.0
+2026020410,SJS,San Jose Sharks,3,42,2026-11-27,Fri,VGK,Vegas Golden Knights,True,155.1,89.2,61.2,,False,17435.0,100.0,1554916.0
+2026020663,SJS,San Jose Sharks,4,42,2027-01-02,Sat,TOR,Toronto Maple Leafs,False,153.9,90.8,61.2,99.0,False,16993.0,97.5,1543157.0
+2026020823,SJS,San Jose Sharks,5,42,2027-01-23,Sat,EDM,Edmonton Oilers,False,138.9,81.4,61.2,76.0,False,17103.0,98.1,1392314.0
+2026020867,SJS,San Jose Sharks,6,42,2027-01-30,Sat,CHI,Chicago Blackhawks,False,134.5,79.0,61.2,78.0,False,17072.0,97.9,1348580.0
+2026020034,SJS,San Jose Sharks,7,42,2026-10-03,Sat,LAK,Los Angeles Kings,True,133.0,76.5,61.2,,False,17435.0,100.0,1333376.0
+2026021185,SJS,San Jose Sharks,8,42,2027-03-20,Sat,CAR,Carolina Hurricanes,False,132.6,78.5,61.2,93.0,False,16935.0,97.1,1329791.0
+2026021331,SJS,San Jose Sharks,9,42,2027-04-10,Sat,ANA,Anaheim Ducks,False,130.4,75.5,61.2,70.0,False,17308.0,99.3,1307298.0
+2026020372,SJS,San Jose Sharks,10,42,2026-11-21,Sat,SEA,Seattle Kraken,True,128.1,73.7,61.2,,False,17435.0,100.0,1284554.0
+2026020721,SJS,San Jose Sharks,11,42,2027-01-09,Sat,NYR,New York Rangers,False,127.7,75.6,61.2,79.0,False,16930.0,97.1,1280383.0
+2026020653,SJS,San Jose Sharks,12,42,2027-01-01,Fri,PHI,Philadelphia Flyers,False,125.4,73.2,61.2,73.0,False,17168.0,98.5,1256693.0
+2026020708,SJS,San Jose Sharks,13,42,2027-01-08,Fri,WSH,Washington Capitals,False,124.8,75.6,61.2,84.0,False,16543.0,94.9,1251202.0
+2026021070,SJS,San Jose Sharks,14,42,2027-03-05,Fri,COL,Colorado Avalanche,False,114.4,69.6,61.2,76.0,False,16470.0,94.5,1146861.0
+2026020914,SJS,San Jose Sharks,15,42,2027-02-13,Sat,DET,Detroit Red Wings,False,113.6,66.9,61.2,66.0,False,17010.0,97.6,1138705.0
+2026021079,SJS,San Jose Sharks,16,42,2027-03-06,Sat,TBL,Tampa Bay Lightning,False,112.1,67.4,61.2,75.0,False,16689.0,95.7,1124187.0
+2026020298,SJS,San Jose Sharks,17,42,2026-11-11,Wed,PIT,Pittsburgh Penguins,True,108.9,62.6,61.2,,False,17435.0,100.0,1091488.0
+2026020513,SJS,San Jose Sharks,18,42,2026-12-11,Fri,LAK,Los Angeles Kings,True,108.4,62.4,61.2,,False,17435.0,100.0,1087095.0
+2026020222,SJS,San Jose Sharks,19,42,2026-10-31,Sat,OTT,Ottawa Senators,True,107.5,66.8,61.2,,False,16138.0,92.6,1077376.0
+2026020016,SJS,San Jose Sharks,20,42,2026-10-01,Thu,FLA,Florida Panthers,True,101.6,58.4,61.2,,False,17435.0,100.0,1019021.0
+2026020330,SJS,San Jose Sharks,21,42,2026-11-15,Sun,NSH,Nashville Predators,True,87.6,58.8,61.2,,False,14949.0,85.7,878542.0
+2026021295,SJS,San Jose Sharks,22,42,2027-04-04,Sun,STL,St. Louis Blues,False,87.3,54.0,61.2,53.0,False,16216.0,93.0,875514.0
+2026020213,SJS,San Jose Sharks,23,42,2026-10-29,Thu,VAN,Vancouver Canucks,True,85.9,55.8,61.2,,False,15442.0,88.6,861548.0
+2026020105,SJS,San Jose Sharks,24,42,2026-10-13,Tue,BOS,Boston Bruins,True,85.3,58.0,61.2,,False,14748.0,84.6,854673.0
+2026020384,SJS,San Jose Sharks,25,42,2026-11-23,Mon,MIN,Minnesota Wild,True,81.0,51.7,61.2,,False,15710.0,90.1,812441.0
+2026020535,SJS,San Jose Sharks,26,42,2026-12-14,Mon,VAN,Vancouver Canucks,True,80.6,51.0,61.2,,False,15852.0,90.9,807876.0
+2026020495,SJS,San Jose Sharks,27,42,2026-12-08,Tue,SEA,Seattle Kraken,True,79.2,50.7,61.2,,False,15660.0,89.8,793887.0
+2026021042,SJS,San Jose Sharks,28,42,2027-03-01,Mon,MTL,Montréal Canadiens,False,78.3,49.6,61.2,40.0,False,15804.0,90.6,784490.0
+2026020198,SJS,San Jose Sharks,29,42,2026-10-27,Tue,BUF,Buffalo Sabres,True,75.8,51.0,61.2,,False,14900.0,85.5,759993.0
+2026021323,SJS,San Jose Sharks,30,42,2027-04-08,Thu,MIN,Minnesota Wild,False,75.3,47.6,61.2,42.0,False,15870.0,91.0,755085.0
+2026020781,SJS,San Jose Sharks,31,42,2027-01-18,Mon,UTA,Utah Mammoth,False,74.3,45.7,61.2,48.0,False,16288.0,93.4,745129.0
+2026020935,SJS,San Jose Sharks,32,42,2027-02-15,Mon,WPG,Winnipeg Jets,False,73.0,45.6,61.2,45.0,False,16060.0,92.1,732273.0
+2026021247,SJS,San Jose Sharks,33,42,2027-03-29,Mon,COL,Colorado Avalanche,False,72.6,46.7,61.2,47.0,False,15567.0,89.3,727747.0
+2026020902,SJS,San Jose Sharks,34,42,2027-02-10,Wed,CHI,Chicago Blackhawks,False,71.7,44.4,61.2,36.0,False,16184.0,92.8,718832.0
+2026021210,SJS,San Jose Sharks,35,42,2027-03-24,Wed,ANA,Anaheim Ducks,False,70.8,45.2,61.2,45.0,False,15680.0,89.9,709509.0
+2026020343,SJS,San Jose Sharks,36,42,2026-11-17,Tue,CGY,Calgary Flames,True,66.6,48.1,61.2,,False,13876.0,79.6,668057.0
+2026020235,SJS,San Jose Sharks,37,42,2026-11-02,Mon,CGY,Calgary Flames,True,62.5,47.8,61.2,,False,13098.0,75.1,626371.0
+2026020860,SJS,San Jose Sharks,38,42,2027-01-28,Thu,NSH,Nashville Predators,False,62.1,39.8,61.2,41.0,False,15641.0,89.7,623034.0
+2026020693,SJS,San Jose Sharks,39,42,2027-01-06,Wed,DAL,Dallas Stars,False,62.1,40.2,61.2,42.0,False,15479.0,88.8,622441.0
+2026020285,SJS,San Jose Sharks,40,42,2026-11-09,Mon,NYI,New York Islanders,True,61.5,44.7,61.2,,False,13769.0,79.0,616079.0
+2026020680,SJS,San Jose Sharks,41,42,2027-01-04,Mon,NJD,New Jersey Devils,False,56.3,36.3,61.2,37.0,False,15522.0,89.0,564134.0
+2026021055,SJS,San Jose Sharks,42,42,2027-03-03,Wed,CBJ,Columbus Blue Jackets,False,51.5,34.0,61.2,33.0,False,15205.0,87.2,516746.0
+2026020614,STL,St. Louis Blues,1,42,2026-12-27,Sun,NYR,New York Rangers,False,179.3,78.3,44.0,86.0,False,17975.0,99.3,1407547.0
+2026020422,STL,St. Louis Blues,2,42,2026-11-28,Sat,WSH,Washington Capitals,True,171.4,74.4,44.0,,False,18096.0,100.0,1345999.0
+2026020403,STL,St. Louis Blues,3,42,2026-11-27,Fri,DAL,Dallas Stars,True,143.8,62.4,44.0,,False,18096.0,100.0,1128800.0
+2026021021,STL,St. Louis Blues,4,42,2027-02-27,Sat,MIN,Minnesota Wild,False,139.4,61.0,44.0,62.0,False,17928.0,99.1,1094372.0
+2026020175,STL,St. Louis Blues,5,42,2026-10-24,Sat,CAR,Carolina Hurricanes,True,135.1,58.6,44.0,,False,18096.0,100.0,1060882.0
+2026020320,STL,St. Louis Blues,6,42,2026-11-14,Sat,FLA,Florida Panthers,True,132.7,57.6,44.0,,False,18096.0,100.0,1041759.0
+2026020375,STL,St. Louis Blues,7,42,2026-11-22,Sun,EDM,Edmonton Oilers,True,132.5,57.5,44.0,,False,18096.0,100.0,1040086.0
+2026020461,STL,St. Louis Blues,8,42,2026-12-04,Fri,CHI,Chicago Blackhawks,True,131.3,57.0,44.0,,False,18096.0,100.0,1031340.0
+2026020818,STL,St. Louis Blues,9,42,2027-01-23,Sat,TOR,Toronto Maple Leafs,False,129.7,56.8,44.0,52.0,False,17931.0,99.1,1018127.0
+2026020767,STL,St. Louis Blues,10,42,2027-01-16,Sat,MIN,Minnesota Wild,False,127.7,55.9,44.0,57.0,False,17938.0,99.1,1002540.0
+2026020368,STL,St. Louis Blues,11,42,2026-11-21,Sat,NJD,New Jersey Devils,True,118.6,51.5,44.0,,False,18096.0,100.0,931137.0
+2026020079,STL,St. Louis Blues,12,42,2026-10-10,Sat,CBJ,Columbus Blue Jackets,True,114.0,49.5,44.0,,False,18096.0,100.0,895226.0
+2026020446,STL,St. Louis Blues,13,42,2026-12-02,Wed,PIT,Pittsburgh Penguins,True,113.7,49.3,44.0,,False,18096.0,100.0,892963.0
+2026020865,STL,St. Louis Blues,14,42,2027-01-30,Sat,VAN,Vancouver Canucks,False,112.0,49.1,44.0,49.0,False,17908.0,99.0,879281.0
+2026020530,STL,St. Louis Blues,15,42,2026-12-13,Sun,TBL,Tampa Bay Lightning,True,111.8,48.5,44.0,,False,18096.0,100.0,877708.0
+2026021123,STL,St. Louis Blues,16,42,2027-03-13,Sat,ANA,Anaheim Ducks,False,107.6,47.2,44.0,53.0,False,17880.0,98.8,844591.0
+2026020477,STL,St. Louis Blues,17,42,2026-12-06,Sun,NSH,Nashville Predators,True,106.1,50.6,44.0,,False,16449.0,90.9,832905.0
+2026021340,STL,St. Louis Blues,18,42,2027-04-10,Sat,UTA,Utah Mammoth,False,104.4,45.7,44.0,47.0,False,17927.0,99.1,819854.0
+2026020063,STL,St. Louis Blues,19,42,2026-10-08,Thu,SJS,San Jose Sharks,True,98.6,42.8,44.0,,False,18096.0,100.0,774118.0
+2026020207,STL,St. Louis Blues,20,42,2026-10-29,Thu,BOS,Boston Bruins,True,96.2,41.8,44.0,,False,18096.0,100.0,755779.0
+2026020671,STL,St. Louis Blues,21,42,2027-01-03,Sun,CGY,Calgary Flames,False,95.0,41.9,44.0,49.0,False,17795.0,98.3,746351.0
+2026020191,STL,St. Louis Blues,22,42,2026-10-27,Tue,MTL,Montréal Canadiens,True,94.2,45.6,44.0,,False,16234.0,89.7,739801.0
+2026021035,STL,St. Louis Blues,23,42,2027-02-28,Sun,DAL,Dallas Stars,False,93.7,41.3,44.0,42.0,False,17822.0,98.5,735943.0
+2026020290,STL,St. Louis Blues,24,42,2026-11-10,Tue,DET,Detroit Red Wings,True,90.4,39.2,44.0,,False,18096.0,100.0,710159.0
+2026020160,STL,St. Louis Blues,25,42,2026-10-22,Thu,VGK,Vegas Golden Knights,True,90.4,39.2,44.0,,False,18096.0,100.0,709863.0
+2026020705,STL,St. Louis Blues,26,42,2027-01-08,Fri,OTT,Ottawa Senators,False,89.7,39.4,44.0,48.0,False,17855.0,98.7,704130.0
+2026020491,STL,St. Louis Blues,27,42,2026-12-08,Tue,COL,Colorado Avalanche,True,88.3,42.0,44.0,,False,16508.0,91.2,693391.0
+2026020841,STL,St. Louis Blues,28,42,2027-01-26,Tue,CHI,Chicago Blackhawks,False,84.0,37.0,44.0,36.0,False,17834.0,98.6,659617.0
+2026020542,STL,St. Louis Blues,29,42,2026-12-15,Tue,WPG,Winnipeg Jets,True,80.3,34.8,44.0,,False,18096.0,100.0,630398.0
+2026020146,STL,St. Louis Blues,30,42,2026-10-20,Tue,WPG,Winnipeg Jets,True,79.9,34.7,44.0,,False,18096.0,100.0,627584.0
+2026020853,STL,St. Louis Blues,31,42,2027-01-28,Thu,COL,Colorado Avalanche,False,77.7,34.2,44.0,32.0,False,17826.0,98.5,610056.0
+2026021243,STL,St. Louis Blues,32,42,2027-03-28,Sun,BUF,Buffalo Sabres,False,76.3,33.6,44.0,30.0,False,17831.0,98.5,598867.0
+2026020982,STL,St. Louis Blues,33,42,2027-02-21,Sun,UTA,Utah Mammoth,False,74.5,32.8,44.0,33.0,False,17816.0,98.5,585249.0
+2026020339,STL,St. Louis Blues,34,42,2026-11-17,Tue,ANA,Anaheim Ducks,True,73.7,34.0,44.0,,False,17007.0,94.0,578975.0
+2026021111,STL,St. Louis Blues,35,42,2027-03-11,Thu,SJS,San Jose Sharks,False,72.3,31.9,44.0,31.0,False,17811.0,98.4,567945.0
+2026021321,STL,St. Louis Blues,36,42,2027-04-08,Thu,SEA,Seattle Kraken,False,69.2,30.5,44.0,30.0,False,17824.0,98.5,543559.0
+2026021218,STL,St. Louis Blues,37,42,2027-03-25,Thu,NYI,New York Islanders,False,66.0,29.1,44.0,31.0,False,17810.0,98.4,518115.0
+2026020936,STL,St. Louis Blues,38,42,2027-02-15,Mon,PHI,Philadelphia Flyers,False,64.2,28.0,44.0,21.0,False,17999.0,99.5,504422.0
+2026021269,STL,St. Louis Blues,39,42,2027-04-01,Thu,CGY,Calgary Flames,False,63.9,28.3,44.0,26.0,False,17761.0,98.1,501791.0
+2026021097,STL,St. Louis Blues,40,42,2027-03-09,Tue,NSH,Nashville Predators,False,60.8,26.9,44.0,25.0,False,17754.0,98.1,477216.0
+2026021008,STL,St. Louis Blues,41,42,2027-02-25,Thu,VAN,Vancouver Canucks,False,58.7,25.9,44.0,24.0,False,17787.0,98.3,461092.0
+2026020899,STL,St. Louis Blues,42,42,2027-02-09,Tue,LAK,Los Angeles Kings,False,51.0,22.6,44.0,19.0,False,17750.0,98.1,400537.0
+2026020024,TBL,Tampa Bay Lightning,1,42,2026-10-03,Sat,WSH,Washington Capitals,True,165.3,97.2,58.8,,False,19092.0,100.0,1856274.0
+2026020516,TBL,Tampa Bay Lightning,2,42,2026-12-12,Sat,PIT,Pittsburgh Penguins,True,154.9,91.1,58.8,,False,19092.0,100.0,1739187.0
+2026020644,TBL,Tampa Bay Lightning,3,42,2026-12-31,Thu,MTL,Montréal Canadiens,False,153.5,90.3,58.8,93.0,False,19092.0,100.0,1723237.0
+2026021341,TBL,Tampa Bay Lightning,4,42,2027-04-10,Sat,BOS,Boston Bruins,False,137.8,81.0,58.8,77.0,False,19092.0,100.0,1547289.0
+2026020316,TBL,Tampa Bay Lightning,5,42,2026-11-14,Sat,DET,Detroit Red Wings,True,135.4,79.7,58.8,,False,19092.0,100.0,1520872.0
+2026020973,TBL,Tampa Bay Lightning,6,42,2027-02-20,Sat,TOR,Toronto Maple Leafs,False,134.1,78.8,58.8,74.0,False,19092.0,100.0,1505244.0
+2026021233,TBL,Tampa Bay Lightning,7,42,2027-03-27,Sat,NYR,New York Rangers,False,133.1,78.3,58.8,87.0,False,19092.0,100.0,1494161.0
+2026020123,TBL,Tampa Bay Lightning,8,42,2026-10-17,Sat,VAN,Vancouver Canucks,True,131.1,77.1,58.8,,False,19092.0,100.0,1472004.0
+2026020919,TBL,Tampa Bay Lightning,9,42,2027-02-13,Sat,COL,Colorado Avalanche,False,125.3,73.7,58.8,80.0,False,19092.0,100.0,1407121.0
+2026020404,TBL,Tampa Bay Lightning,10,42,2026-11-27,Fri,OTT,Ottawa Senators,True,121.8,71.6,58.8,,False,19092.0,100.0,1367551.0
+2026020871,TBL,Tampa Bay Lightning,11,42,2027-01-30,Sat,NYI,New York Islanders,False,110.4,65.0,58.8,79.0,False,19092.0,100.0,1240040.0
+2026020657,TBL,Tampa Bay Lightning,12,42,2027-01-02,Sat,BUF,Buffalo Sabres,False,110.3,64.9,58.8,68.0,False,19092.0,100.0,1238657.0
+2026020334,TBL,Tampa Bay Lightning,13,42,2026-11-17,Tue,WSH,Washington Capitals,True,110.0,64.7,58.8,,False,19092.0,100.0,1235024.0
+2026020628,TBL,Tampa Bay Lightning,14,42,2026-12-29,Tue,NSH,Nashville Predators,False,109.1,64.2,58.8,67.0,False,19092.0,100.0,1225537.0
+2026020374,TBL,Tampa Bay Lightning,15,42,2026-11-22,Sun,BUF,Buffalo Sabres,True,109.0,64.1,58.8,,False,19092.0,100.0,1223498.0
+2026020349,TBL,Tampa Bay Lightning,16,42,2026-11-19,Thu,EDM,Edmonton Oilers,True,108.1,63.6,58.8,,False,19092.0,100.0,1213632.0
+2026020502,TBL,Tampa Bay Lightning,17,42,2026-12-10,Thu,BOS,Boston Bruins,True,104.5,61.5,58.8,,False,19092.0,100.0,1173842.0
+2026020253,TBL,Tampa Bay Lightning,18,42,2026-11-05,Thu,CHI,Chicago Blackhawks,True,102.2,60.1,58.8,,False,19092.0,100.0,1147709.0
+2026020388,TBL,Tampa Bay Lightning,19,42,2026-11-25,Wed,CAR,Carolina Hurricanes,True,97.8,57.5,58.8,,False,19092.0,100.0,1098073.0
+2026021317,TBL,Tampa Bay Lightning,20,42,2027-04-08,Thu,MTL,Montréal Canadiens,False,97.4,57.3,58.8,48.0,False,19092.0,100.0,1093957.0
+2026020060,TBL,Tampa Bay Lightning,21,42,2026-10-08,Thu,MIN,Minnesota Wild,True,96.4,56.7,58.8,,False,19092.0,100.0,1082011.0
+2026021127,TBL,Tampa Bay Lightning,22,42,2027-03-13,Sat,NYI,New York Islanders,False,95.8,56.3,58.8,58.0,False,19092.0,100.0,1075373.0
+2026020590,TBL,Tampa Bay Lightning,23,42,2026-12-22,Tue,STL,St. Louis Blues,False,95.7,56.4,58.8,65.0,False,19051.0,99.8,1074061.0
+2026020759,TBL,Tampa Bay Lightning,24,42,2027-01-16,Sat,OTT,Ottawa Senators,False,91.2,53.7,58.8,50.0,False,19092.0,100.0,1024584.0
+2026021197,TBL,Tampa Bay Lightning,25,42,2027-03-23,Tue,FLA,Florida Panthers,False,89.4,52.7,58.8,49.0,False,19050.0,99.8,1004118.0
+2026020940,TBL,Tampa Bay Lightning,26,42,2027-02-16,Tue,FLA,Florida Panthers,False,88.9,52.4,58.8,53.0,False,19042.0,99.7,997735.0
+2026020238,TBL,Tampa Bay Lightning,27,42,2026-11-03,Tue,DET,Detroit Red Wings,True,88.2,51.9,58.8,,False,19092.0,100.0,990168.0
+2026020907,TBL,Tampa Bay Lightning,28,42,2027-02-12,Fri,DAL,Dallas Stars,False,86.3,50.8,58.8,45.0,False,19092.0,100.0,969471.0
+2026021250,TBL,Tampa Bay Lightning,29,42,2027-03-30,Tue,TOR,Toronto Maple Leafs,False,85.2,50.1,58.8,49.0,False,19092.0,100.0,957212.0
+2026020204,TBL,Tampa Bay Lightning,30,42,2026-10-29,Thu,WPG,Winnipeg Jets,True,85.0,50.0,58.8,,False,19092.0,100.0,954580.0
+2026020040,TBL,Tampa Bay Lightning,31,42,2026-10-05,Mon,PHI,Philadelphia Flyers,True,84.4,49.6,58.8,,False,19092.0,100.0,947433.0
+2026020111,TBL,Tampa Bay Lightning,32,42,2026-10-15,Thu,SEA,Seattle Kraken,True,84.3,49.6,58.8,,False,19092.0,100.0,946184.0
+2026020552,TBL,Tampa Bay Lightning,33,42,2026-12-17,Thu,CGY,Calgary Flames,True,82.2,48.3,58.8,,False,19092.0,100.0,922759.0
+2026020483,TBL,Tampa Bay Lightning,34,42,2026-12-07,Mon,CBJ,Columbus Blue Jackets,True,75.2,44.2,58.8,,False,19092.0,100.0,844625.0
+2026020747,TBL,Tampa Bay Lightning,35,42,2027-01-14,Thu,VGK,Vegas Golden Knights,False,75.1,44.1,58.8,44.0,False,19092.0,100.0,842907.0
+2026021034,TBL,Tampa Bay Lightning,36,42,2027-02-28,Sun,UTA,Utah Mammoth,False,71.4,42.0,58.8,40.0,False,19092.0,100.0,801864.0
+2026021213,TBL,Tampa Bay Lightning,37,42,2027-03-25,Thu,PHI,Philadelphia Flyers,False,66.7,39.2,58.8,41.0,False,19092.0,100.0,748616.0
+2026020992,TBL,Tampa Bay Lightning,38,42,2027-02-23,Tue,SJS,San Jose Sharks,False,64.7,38.1,58.8,34.0,False,19084.0,100.0,726296.0
+2026021108,TBL,Tampa Bay Lightning,39,42,2027-03-11,Thu,NJD,New Jersey Devils,False,63.6,37.4,58.8,38.0,False,19092.0,100.0,713949.0
+2026021264,TBL,Tampa Bay Lightning,40,42,2027-04-01,Thu,CBJ,Columbus Blue Jackets,False,61.6,36.3,58.8,34.0,False,19034.0,99.7,691330.0
+2026020953,TBL,Tampa Bay Lightning,41,42,2027-02-18,Thu,ANA,Anaheim Ducks,False,59.7,35.1,58.8,32.0,False,19060.0,99.8,669872.0
+2026020837,TBL,Tampa Bay Lightning,42,42,2027-01-26,Tue,LAK,Los Angeles Kings,False,58.1,34.2,58.8,35.0,False,19074.0,99.9,652152.0
+2026020268,TOR,Toronto Maple Leafs,1,42,2026-11-07,Sat,MTL,Montréal Canadiens,True,170.1,200.7,120.6,,False,19253.0,100.0,3863865.0
+2026020762,TOR,Toronto Maple Leafs,2,42,2027-01-16,Sat,PIT,Pittsburgh Penguins,False,150.7,180.3,120.6,179.0,False,18988.0,99.5,3423447.0
+2026020314,TOR,Toronto Maple Leafs,3,42,2026-11-14,Sat,EDM,Edmonton Oilers,True,136.0,162.6,120.6,,False,19002.0,99.5,3089142.0
+2026021241,TOR,Toronto Maple Leafs,4,42,2027-03-28,Sun,WSH,Washington Capitals,False,131.8,158.8,120.6,166.0,False,18838.0,98.7,2992338.0
+2026020023,TOR,Toronto Maple Leafs,5,42,2026-10-03,Sat,OTT,Ottawa Senators,True,125.7,154.8,120.6,,False,18434.0,96.6,2854401.0
+2026021283,TOR,Toronto Maple Leafs,6,42,2027-04-03,Sat,BUF,Buffalo Sabres,False,122.7,146.6,120.6,134.0,False,19014.0,99.6,2786716.0
+2026020002,TOR,Toronto Maple Leafs,7,42,2026-09-29,Tue,MTL,Montréal Canadiens,True,120.8,143.7,120.6,,False,19088.0,100.0,2743779.0
+2026020519,TOR,Toronto Maple Leafs,8,42,2026-12-12,Sat,VGK,Vegas Golden Knights,True,119.9,144.3,120.6,,False,18859.0,98.8,2722242.0
+2026020713,TOR,Toronto Maple Leafs,9,42,2027-01-09,Sat,PHI,Philadelphia Flyers,False,117.0,140.4,120.6,143.0,False,18916.0,99.1,2656314.0
+2026020125,TOR,Toronto Maple Leafs,10,42,2026-10-17,Sat,NYI,New York Islanders,True,116.1,139.4,120.6,,False,18915.0,99.1,2637682.0
+2026020570,TOR,Toronto Maple Leafs,11,42,2026-12-19,Sat,TBL,Tampa Bay Lightning,True,115.3,139.1,120.6,,False,18838.0,98.7,2619427.0
+2026021298,TOR,Toronto Maple Leafs,12,42,2027-04-05,Mon,BOS,Boston Bruins,False,113.2,136.1,120.6,152.0,False,18895.0,99.0,2571998.0
+2026020108,TOR,Toronto Maple Leafs,13,42,2026-10-15,Thu,BUF,Buffalo Sabres,True,112.2,135.0,120.6,,False,18886.0,98.9,2548753.0
+2026020364,TOR,Toronto Maple Leafs,14,42,2026-11-21,Sat,CBJ,Columbus Blue Jackets,True,110.5,133.2,120.6,,False,18841.0,98.7,2509401.0
+2026020585,TOR,Toronto Maple Leafs,15,42,2026-12-21,Mon,WSH,Washington Capitals,True,109.0,129.7,120.6,,False,19088.0,100.0,2475135.0
+2026021231,TOR,Toronto Maple Leafs,16,42,2027-03-27,Sat,OTT,Ottawa Senators,False,106.8,128.6,120.6,115.0,False,18876.0,98.9,2426539.0
+2026021125,TOR,Toronto Maple Leafs,17,42,2027-03-13,Sat,VAN,Vancouver Canucks,False,104.3,125.2,120.6,123.0,False,18920.0,99.1,2369348.0
+2026020279,TOR,Toronto Maple Leafs,18,42,2026-11-08,Sun,NJD,New Jersey Devils,True,104.0,125.5,120.6,,False,18811.0,98.5,2361065.0
+2026020901,TOR,Toronto Maple Leafs,19,42,2027-02-10,Wed,BOS,Boston Bruins,False,103.8,125.1,120.6,130.0,False,18847.0,98.7,2356930.0
+2026020155,TOR,Toronto Maple Leafs,20,42,2026-10-22,Thu,NYR,New York Rangers,True,102.1,122.9,120.6,,False,18872.0,98.9,2319091.0
+2026020300,TOR,Toronto Maple Leafs,21,42,2026-11-12,Thu,MIN,Minnesota Wild,True,93.5,115.4,120.6,,False,18397.0,96.4,2122717.0
+2026020448,TOR,Toronto Maple Leafs,22,42,2026-12-03,Thu,FLA,Florida Panthers,True,93.3,112.8,120.6,,False,18772.0,98.3,2118084.0
+2026020286,TOR,Toronto Maple Leafs,23,42,2026-11-10,Tue,COL,Colorado Avalanche,True,92.8,111.8,120.6,,False,18853.0,98.8,2108274.0
+2026020529,TOR,Toronto Maple Leafs,24,42,2026-12-13,Sun,ANA,Anaheim Ducks,True,91.8,113.7,120.6,,False,18343.0,96.1,2085794.0
+2026020139,TOR,Toronto Maple Leafs,25,42,2026-10-19,Mon,SJS,San Jose Sharks,True,90.6,108.2,120.6,,False,19011.0,99.6,2057829.0
+2026020433,TOR,Toronto Maple Leafs,26,42,2026-11-30,Mon,PHI,Philadelphia Flyers,True,88.1,106.5,120.6,,False,18802.0,98.5,2002051.0
+2026020939,TOR,Toronto Maple Leafs,27,42,2027-02-16,Tue,CAR,Carolina Hurricanes,False,86.1,104.9,120.6,116.0,False,18638.0,97.6,1955516.0
+2026020745,TOR,Toronto Maple Leafs,28,42,2027-01-14,Thu,CHI,Chicago Blackhawks,False,85.5,103.1,120.6,100.0,False,18845.0,98.7,1942955.0
+2026021155,TOR,Toronto Maple Leafs,29,42,2027-03-17,Wed,TBL,Tampa Bay Lightning,False,85.5,103.8,120.6,121.0,False,18701.0,98.0,1941764.0
+2026020008,TOR,Toronto Maple Leafs,30,42,2026-09-30,Wed,NYI,New York Islanders,True,84.8,102.4,120.6,,False,18801.0,98.5,1925484.0
+2026020044,TOR,Toronto Maple Leafs,31,42,2026-10-06,Tue,NSH,Nashville Predators,True,83.5,100.9,120.6,,False,18792.0,98.4,1896111.0
+2026020347,TOR,Toronto Maple Leafs,32,42,2026-11-19,Thu,LAK,Los Angeles Kings,True,82.8,100.9,120.6,,False,18641.0,97.7,1881467.0
+2026021036,TOR,Toronto Maple Leafs,33,42,2027-03-01,Mon,DET,Detroit Red Wings,False,82.8,100.3,120.6,96.0,False,18754.0,98.3,1880195.0
+2026020783,TOR,Toronto Maple Leafs,34,42,2027-01-18,Mon,STL,St. Louis Blues,False,82.4,99.4,120.6,97.0,False,18835.0,98.7,1872572.0
+2026020991,TOR,Toronto Maple Leafs,35,42,2027-02-23,Tue,DET,Detroit Red Wings,False,81.2,98.3,120.6,90.0,False,18747.0,98.2,1843127.0
+2026020236,TOR,Toronto Maple Leafs,36,42,2026-11-03,Tue,UTA,Utah Mammoth,True,79.6,95.7,120.6,,False,18889.0,99.0,1808021.0
+2026021141,TOR,Toronto Maple Leafs,37,42,2027-03-15,Mon,FLA,Florida Panthers,False,78.0,95.2,120.6,102.0,False,18618.0,97.5,1771902.0
+2026021090,TOR,Toronto Maple Leafs,38,42,2027-03-08,Mon,DAL,Dallas Stars,False,70.5,85.9,120.6,91.0,False,18660.0,97.8,1602045.0
+2026020895,TOR,Toronto Maple Leafs,39,42,2027-02-08,Mon,CBJ,Columbus Blue Jackets,False,70.4,85.8,120.6,94.0,False,18636.0,97.6,1599833.0
+2026021048,TOR,Toronto Maple Leafs,40,42,2027-03-03,Wed,SEA,Seattle Kraken,False,69.6,84.5,120.6,86.0,False,18707.0,98.0,1581444.0
+2026020725,TOR,Toronto Maple Leafs,41,42,2027-01-11,Mon,WPG,Winnipeg Jets,False,69.1,84.3,120.6,100.0,False,18617.0,97.5,1568696.0
+2026020835,TOR,Toronto Maple Leafs,42,42,2027-01-26,Tue,CGY,Calgary Flames,False,65.9,80.1,120.6,,False,18685.0,97.9,1496356.0
+2026020133,UTA,Utah Mammoth,1,41,2026-10-17,Sat,EDM,Edmonton Oilers,True,162.8,130.3,80.1,,False,14111.0,100.0,1838650.0
+2026020822,UTA,Utah Mammoth,2,41,2027-01-23,Sat,BOS,Boston Bruins,False,158.5,126.9,80.1,150.0,False,14111.0,100.0,1790207.0
+2026020863,UTA,Utah Mammoth,3,41,2027-01-29,Fri,WSH,Washington Capitals,False,139.9,112.0,80.1,124.0,False,14111.0,100.0,1580734.0
+2026020323,UTA,Utah Mammoth,4,41,2026-11-14,Sat,SJS,San Jose Sharks,True,134.4,107.6,80.1,,False,14111.0,100.0,1517939.0
+2026021130,UTA,Utah Mammoth,5,41,2027-03-13,Sat,PHI,Philadelphia Flyers,False,127.4,102.0,80.1,112.0,False,14111.0,100.0,1439377.0
+2026020177,UTA,Utah Mammoth,6,41,2026-10-24,Sat,TBL,Tampa Bay Lightning,True,123.2,98.6,80.1,,False,14111.0,100.0,1391347.0
+2026020666,UTA,Utah Mammoth,7,41,2027-01-02,Sat,VAN,Vancouver Canucks,False,119.0,95.3,80.1,87.0,False,14111.0,100.0,1344831.0
+2026020634,UTA,Utah Mammoth,8,41,2026-12-29,Tue,NJD,New Jersey Devils,False,117.4,94.0,80.1,103.0,False,14111.0,100.0,1325766.0
+2026021286,UTA,Utah Mammoth,9,41,2027-04-03,Sat,VGK,Vegas Golden Knights,False,116.6,93.3,80.1,78.0,False,14111.0,100.0,1317139.0
+2026020370,UTA,Utah Mammoth,10,41,2026-11-21,Sat,ANA,Anaheim Ducks,True,116.2,93.1,80.1,,False,14111.0,100.0,1313137.0
+2026020013,UTA,Utah Mammoth,11,41,2026-10-01,Thu,CHI,Chicago Blackhawks,True,115.7,92.6,80.1,,False,14111.0,100.0,1306527.0
+2026020102,UTA,Utah Mammoth,12,41,2026-10-13,Tue,TOR,Toronto Maple Leafs,True,111.2,89.0,80.1,,False,14111.0,100.0,1256071.0
+2026020435,UTA,Utah Mammoth,13,41,2026-11-30,Mon,MTL,Montréal Canadiens,True,109.0,87.3,80.1,,False,14111.0,100.0,1231294.0
+2026021172,UTA,Utah Mammoth,14,41,2027-03-19,Fri,CHI,Chicago Blackhawks,False,107.5,86.1,80.1,78.0,False,14111.0,100.0,1214694.0
+2026020140,UTA,Utah Mammoth,15,41,2026-10-19,Mon,PIT,Pittsburgh Penguins,True,107.1,85.7,80.1,,False,14111.0,100.0,1209371.0
+2026020346,UTA,Utah Mammoth,16,41,2026-11-18,Wed,COL,Colorado Avalanche,True,104.7,83.8,80.1,,False,14111.0,100.0,1182773.0
+2026021017,UTA,Utah Mammoth,17,41,2027-02-26,Fri,FLA,Florida Panthers,False,103.3,82.7,80.1,86.0,False,14111.0,100.0,1166784.0
+2026020966,UTA,Utah Mammoth,18,41,2027-02-19,Fri,SEA,Seattle Kraken,False,103.3,82.7,80.1,85.0,False,14111.0,100.0,1166528.0
+2026020911,UTA,Utah Mammoth,19,41,2027-02-12,Fri,CGY,Calgary Flames,False,102.5,82.0,80.1,89.0,False,14111.0,100.0,1157481.0
+2026020195,UTA,Utah Mammoth,20,41,2026-10-27,Tue,MIN,Minnesota Wild,True,102.1,81.7,80.1,,False,14111.0,100.0,1153162.0
+2026020558,UTA,Utah Mammoth,21,41,2026-12-17,Thu,CAR,Carolina Hurricanes,True,100.4,80.4,80.1,,False,14111.0,100.0,1134281.0
+2026020757,UTA,Utah Mammoth,22,41,2027-01-15,Fri,LAK,Los Angeles Kings,False,100.3,80.3,80.1,92.0,False,14111.0,100.0,1133211.0
+2026020307,UTA,Utah Mammoth,23,41,2026-11-12,Thu,STL,St. Louis Blues,True,97.6,78.1,80.1,,False,14111.0,100.0,1102042.0
+2026021226,UTA,Utah Mammoth,24,41,2027-03-26,Fri,SJS,San Jose Sharks,False,94.0,75.3,80.1,62.0,False,14111.0,100.0,1062250.0
+2026020507,UTA,Utah Mammoth,25,41,2026-12-10,Thu,STL,St. Louis Blues,True,92.4,74.0,80.1,,False,14111.0,100.0,1044331.0
+2026020447,UTA,Utah Mammoth,26,41,2026-12-02,Wed,WPG,Winnipeg Jets,True,87.0,69.6,80.1,,False,14111.0,100.0,982698.0
+2026020880,UTA,Utah Mammoth,27,41,2027-01-31,Sun,NSH,Nashville Predators,False,86.9,69.6,80.1,68.0,False,14111.0,100.0,981866.0
+2026020833,UTA,Utah Mammoth,28,41,2027-01-25,Mon,MIN,Minnesota Wild,False,85.7,68.7,80.1,70.0,False,14078.0,99.8,967703.0
+2026020332,UTA,Utah Mammoth,29,41,2026-11-16,Mon,VAN,Vancouver Canucks,True,84.9,68.0,80.1,,False,14111.0,100.0,959361.0
+2026020545,UTA,Utah Mammoth,30,41,2026-12-15,Tue,NYI,New York Islanders,True,82.3,65.9,80.1,,False,14111.0,100.0,930284.0
+2026021102,UTA,Utah Mammoth,31,41,2027-03-09,Tue,NYR,New York Rangers,False,82.2,65.8,80.1,62.0,False,14111.0,100.0,928950.0
+2026021315,UTA,Utah Mammoth,32,41,2027-04-07,Wed,DAL,Dallas Stars,False,80.8,64.7,80.1,57.0,False,14106.0,100.0,913030.0
+2026021142,UTA,Utah Mammoth,33,41,2027-03-15,Mon,DAL,Dallas Stars,False,79.8,64.1,80.1,73.0,False,14065.0,99.7,901686.0
+2026021271,UTA,Utah Mammoth,34,41,2027-04-01,Thu,ANA,Anaheim Ducks,False,78.9,63.3,80.1,63.0,False,14087.0,99.8,891697.0
+2026020740,UTA,Utah Mammoth,35,41,2027-01-13,Wed,DET,Detroit Red Wings,False,74.9,60.0,80.1,57.0,False,14111.0,100.0,846272.0
+2026021000,UTA,Utah Mammoth,36,41,2027-02-24,Wed,CGY,Calgary Flames,False,73.7,59.1,80.1,,False,14082.0,99.8,832718.0
+2026020886,UTA,Utah Mammoth,37,41,2027-02-02,Tue,NSH,Nashville Predators,False,71.7,57.7,80.1,60.0,False,14049.0,99.6,809983.0
+2026021300,UTA,Utah Mammoth,38,41,2027-04-05,Mon,WPG,Winnipeg Jets,False,69.8,56.1,80.1,55.0,False,14054.0,99.6,788278.0
+2026020947,UTA,Utah Mammoth,39,41,2027-02-17,Wed,CBJ,Columbus Blue Jackets,False,68.1,54.8,80.1,58.0,False,14049.0,99.6,769316.0
+2026020686,UTA,Utah Mammoth,40,41,2027-01-05,Tue,OTT,Ottawa Senators,False,67.6,54.4,80.1,61.0,False,14034.0,99.5,764125.0
+2026020848,UTA,Utah Mammoth,41,41,2027-01-27,Wed,BUF,Buffalo Sabres,False,59.2,47.4,80.1,38.0,False,14097.0,99.9,668620.0
+2026020883,VAN,Vancouver Canucks,1,42,2027-02-01,Mon,MTL,Montréal Canadiens,False,176.4,102.0,56.8,102.0,True,17088.0,94.7,1742976.0
+2026020224,VAN,Vancouver Canucks,2,42,2026-10-31,Sat,TOR,Toronto Maple Leafs,True,156.0,86.2,56.8,,False,17867.0,99.0,1540961.0
+2026020015,VAN,Vancouver Canucks,3,42,2026-10-01,Thu,EDM,Edmonton Oilers,True,139.5,73.8,56.8,,False,18677.0,100.0,1378382.0
+2026021192,VAN,Vancouver Canucks,4,42,2027-03-21,Sun,EDM,Edmonton Oilers,False,136.8,77.3,56.8,96.0,False,17498.0,97.0,1352132.0
+2026020575,VAN,Vancouver Canucks,5,42,2026-12-19,Sat,SJS,San Jose Sharks,True,135.1,76.5,56.8,,False,17459.0,96.7,1335035.0
+2026021287,VAN,Vancouver Canucks,6,42,2027-04-03,Sat,SJS,San Jose Sharks,False,132.3,73.7,56.8,77.0,False,17733.0,98.3,1307465.0
+2026020371,VAN,Vancouver Canucks,7,42,2026-11-21,Sat,MIN,Minnesota Wild,True,130.8,75.4,56.8,,False,17145.0,95.0,1292416.0
+2026020377,VAN,Vancouver Canucks,8,42,2026-11-22,Sun,CHI,Chicago Blackhawks,True,122.4,68.0,56.8,,False,17775.0,98.5,1209280.0
+2026020975,VAN,Vancouver Canucks,9,42,2027-02-20,Sat,COL,Colorado Avalanche,False,122.0,68.4,56.8,68.0,False,17630.0,97.7,1205871.0
+2026020310,VAN,Vancouver Canucks,10,42,2026-11-13,Fri,NYR,New York Rangers,True,121.7,70.1,56.8,,False,17156.0,95.1,1202966.0
+2026020033,VAN,Vancouver Canucks,11,42,2026-10-03,Sat,CGY,Calgary Flames,True,121.6,72.4,56.8,,False,16591.0,91.9,1201847.0
+2026020184,VAN,Vancouver Canucks,12,42,2026-10-25,Sun,MIN,Minnesota Wild,True,117.8,66.3,56.8,,False,17560.0,97.3,1163853.0
+2026020640,VAN,Vancouver Canucks,13,42,2026-12-30,Wed,SEA,Seattle Kraken,False,116.3,65.9,56.8,58.0,False,17438.0,96.6,1149348.0
+2026020039,VAN,Vancouver Canucks,14,42,2026-10-04,Sun,VGK,Vegas Golden Knights,True,114.3,65.6,56.8,,False,17227.0,95.5,1129357.0
+2026020475,VAN,Vancouver Canucks,15,42,2026-12-05,Sat,DAL,Dallas Stars,True,111.5,64.6,56.8,,False,17045.0,94.4,1101380.0
+2026021030,VAN,Vancouver Canucks,16,42,2027-02-27,Sat,CGY,Calgary Flames,False,110.0,61.6,56.8,61.0,False,17633.0,97.7,1087014.0
+2026020625,VAN,Vancouver Canucks,17,42,2026-12-28,Mon,LAK,Los Angeles Kings,False,107.9,61.1,56.8,72.0,False,17453.0,96.7,1065863.0
+2026020485,VAN,Vancouver Canucks,18,42,2026-12-07,Mon,WSH,Washington Capitals,True,107.8,59.5,56.8,,False,17889.0,99.1,1064750.0
+2026021229,VAN,Vancouver Canucks,19,42,2027-03-27,Sat,ANA,Anaheim Ducks,False,107.4,60.1,56.8,60.0,False,17649.0,97.8,1060703.0
+2026020985,VAN,Vancouver Canucks,20,42,2027-02-21,Sun,BOS,Boston Bruins,False,106.4,60.2,56.8,58.0,False,17480.0,96.9,1051593.0
+2026020719,VAN,Vancouver Canucks,21,42,2027-01-09,Sat,FLA,Florida Panthers,False,104.1,58.3,56.8,57.0,False,17637.0,97.7,1028843.0
+2026020924,VAN,Vancouver Canucks,22,42,2027-02-13,Sat,WPG,Winnipeg Jets,False,103.1,57.7,56.8,63.0,False,17643.0,97.8,1018522.0
+2026020462,VAN,Vancouver Canucks,23,42,2026-12-04,Fri,BUF,Buffalo Sabres,True,102.2,58.9,56.8,,False,17125.0,94.9,1009326.0
+2026020150,VAN,Vancouver Canucks,24,42,2026-10-20,Tue,CAR,Carolina Hurricanes,True,94.6,54.2,56.8,,False,17250.0,95.6,934947.0
+2026020944,VAN,Vancouver Canucks,25,42,2027-02-16,Tue,PIT,Pittsburgh Penguins,False,90.0,51.7,56.8,67.0,False,17201.0,95.3,889360.0
+2026020165,VAN,Vancouver Canucks,26,42,2026-10-22,Thu,DET,Detroit Red Wings,True,87.2,49.2,56.8,,False,17523.0,97.1,861513.0
+2026020284,VAN,Vancouver Canucks,27,42,2026-11-09,Mon,PHI,Philadelphia Flyers,True,83.7,48.3,56.8,,False,17119.0,94.9,827310.0
+2026021053,VAN,Vancouver Canucks,28,42,2027-03-03,Wed,CHI,Chicago Blackhawks,False,83.4,48.0,56.8,49.0,False,17146.0,95.0,823704.0
+2026020770,VAN,Vancouver Canucks,29,42,2027-01-16,Sat,CBJ,Columbus Blue Jackets,False,83.0,46.6,56.8,44.0,False,17607.0,97.6,820040.0
+2026020246,VAN,Vancouver Canucks,30,42,2026-11-03,Tue,ANA,Anaheim Ducks,True,82.4,47.6,56.8,,False,17100.0,94.8,814182.0
+2026021183,VAN,Vancouver Canucks,31,42,2027-03-20,Sat,STL,St. Louis Blues,False,80.0,44.9,56.8,35.0,False,17603.0,97.5,790373.0
+2026020508,VAN,Vancouver Canucks,32,42,2026-12-10,Thu,NSH,Nashville Predators,True,78.3,45.0,56.8,,False,17195.0,95.3,773307.0
+2026020588,VAN,Vancouver Canucks,33,42,2026-12-21,Mon,UTA,Utah Mammoth,False,77.0,44.8,56.8,50.0,False,16990.0,94.1,760765.0
+2026021309,VAN,Vancouver Canucks,34,42,2027-04-06,Tue,COL,Colorado Avalanche,False,75.8,43.5,56.8,36.0,False,17216.0,95.4,749163.0
+2026020752,VAN,Vancouver Canucks,35,42,2027-01-14,Thu,SEA,Seattle Kraken,False,69.9,40.0,56.8,32.0,False,17257.0,95.6,690970.0
+2026021223,VAN,Vancouver Canucks,36,42,2027-03-25,Thu,VGK,Vegas Golden Knights,False,65.3,37.7,56.8,33.0,False,17115.0,94.8,645465.0
+2026020893,VAN,Vancouver Canucks,37,42,2027-02-03,Wed,NJD,New Jersey Devils,False,65.0,37.8,56.8,40.0,False,17007.0,94.2,642676.0
+2026020702,VAN,Vancouver Canucks,38,42,2027-01-07,Thu,TBL,Tampa Bay Lightning,False,61.2,35.4,56.8,34.0,False,17083.0,94.7,605086.0
+2026020959,VAN,Vancouver Canucks,39,42,2027-02-18,Thu,OTT,Ottawa Senators,False,60.3,35.0,56.8,39.0,False,16998.0,94.2,595779.0
+2026020687,VAN,Vancouver Canucks,40,42,2027-01-05,Tue,NYI,New York Islanders,False,55.9,32.4,56.8,36.0,False,17043.0,94.4,552572.0
+2026021158,VAN,Vancouver Canucks,41,42,2027-03-17,Wed,NSH,Nashville Predators,False,54.5,31.6,56.8,26.0,False,17038.0,94.4,538358.0
+2026021207,VAN,Vancouver Canucks,42,42,2027-03-23,Tue,LAK,Los Angeles Kings,False,49.0,28.4,56.8,22.0,False,17047.0,94.5,483726.0
+2026020415,VGK,Vegas Golden Knights,1,42,2026-11-28,Sat,MTL,Montréal Canadiens,True,176.9,119.9,70.6,,False,17657.0,99.9,2117488.0
+2026020134,VGK,Vegas Golden Knights,2,42,2026-10-17,Sat,PIT,Pittsburgh Penguins,True,158.8,109.0,70.6,,False,17437.0,98.7,1901359.0
+2026020876,VGK,Vegas Golden Knights,3,42,2027-01-30,Sat,WSH,Washington Capitals,False,137.0,95.3,70.6,90.0,False,17205.0,97.3,1640350.0
+2026020667,VGK,Vegas Golden Knights,4,42,2027-01-02,Sat,COL,Colorado Avalanche,False,136.5,95.0,70.6,101.0,False,17210.0,97.4,1634434.0
+2026020083,VGK,Vegas Golden Knights,5,42,2026-10-10,Sat,LAK,Los Angeles Kings,True,134.4,96.0,70.6,,False,16768.0,94.9,1608890.0
+2026020021,VGK,Vegas Golden Knights,6,42,2026-10-02,Fri,ANA,Anaheim Ducks,True,125.1,85.0,70.6,,False,17619.0,99.7,1497583.0
+2026021132,VGK,Vegas Golden Knights,7,42,2027-03-13,Sat,NYR,New York Rangers,False,122.7,85.6,70.6,87.0,False,17148.0,97.0,1468544.0
+2026020646,VGK,Vegas Golden Knights,8,42,2026-12-31,Thu,STL,St. Louis Blues,False,120.5,84.1,70.6,86.0,False,17152.0,97.0,1442992.0
+2026020811,VGK,Vegas Golden Knights,9,42,2027-01-22,Fri,BOS,Boston Bruins,False,119.1,83.3,70.6,87.0,False,17125.0,96.9,1425999.0
+2026021344,VGK,Vegas Golden Knights,10,42,2027-04-10,Sat,LAK,Los Angeles Kings,False,116.0,80.4,70.6,67.0,False,17289.0,97.8,1389459.0
+2026021276,VGK,Vegas Golden Knights,11,42,2027-04-02,Fri,EDM,Edmonton Oilers,False,114.8,80.1,70.6,73.0,False,17149.0,97.0,1374490.0
+2026020472,VGK,Vegas Golden Knights,12,42,2026-12-05,Sat,WPG,Winnipeg Jets,True,111.8,81.3,70.6,,False,16462.0,93.1,1338582.0
+2026020005,VGK,Vegas Golden Knights,13,42,2026-09-29,Tue,CHI,Chicago Blackhawks,True,111.6,74.9,70.6,,False,17838.0,100.0,1335673.0
+2026020329,VGK,Vegas Golden Knights,14,42,2026-11-15,Sun,VAN,Vancouver Canucks,True,108.3,79.4,70.6,,False,16336.0,92.4,1296449.0
+2026020214,VGK,Vegas Golden Knights,15,42,2026-10-30,Fri,NJD,New Jersey Devils,True,108.1,73.5,70.6,,False,17615.0,99.7,1294870.0
+2026020589,VGK,Vegas Golden Knights,16,42,2026-12-21,Mon,CAR,Carolina Hurricanes,False,106.9,76.1,70.6,99.0,False,16816.0,95.1,1279730.0
+2026021018,VGK,Vegas Golden Knights,17,42,2027-02-26,Fri,ANA,Anaheim Ducks,False,106.6,74.7,70.6,78.0,False,17083.0,96.6,1275747.0
+2026020797,VGK,Vegas Golden Knights,18,42,2027-01-20,Wed,EDM,Edmonton Oilers,False,106.0,74.5,70.6,82.0,False,17048.0,96.5,1269269.0
+2026020720,VGK,Vegas Golden Knights,19,42,2027-01-09,Sat,SEA,Seattle Kraken,False,104.4,72.6,70.6,70.0,False,17200.0,97.3,1249577.0
+2026020065,VGK,Vegas Golden Knights,20,42,2026-10-08,Thu,TOR,Toronto Maple Leafs,True,102.9,77.1,70.6,,False,15977.0,90.4,1232587.0
+2026020550,VGK,Vegas Golden Knights,21,42,2026-12-16,Wed,SJS,San Jose Sharks,True,102.0,74.5,70.6,,False,16393.0,92.7,1220986.0
+2026020311,VGK,Vegas Golden Knights,22,42,2026-11-13,Fri,NSH,Nashville Predators,True,99.7,71.7,70.6,,False,16641.0,94.1,1193455.0
+2026020925,VGK,Vegas Golden Knights,23,42,2027-02-13,Sat,CGY,Calgary Flames,False,97.5,67.9,70.6,60.0,False,17203.0,97.3,1167778.0
+2026020566,VGK,Vegas Golden Knights,24,42,2026-12-18,Fri,NYI,New York Islanders,True,96.0,68.7,70.6,,False,16731.0,94.7,1149483.0
+2026020118,VGK,Vegas Golden Knights,25,42,2026-10-15,Thu,CGY,Calgary Flames,True,87.6,63.8,70.6,,False,16433.0,93.0,1049244.0
+2026020358,VGK,Vegas Golden Knights,26,42,2026-11-19,Thu,DAL,Dallas Stars,True,86.6,63.9,70.6,,False,16238.0,91.9,1037128.0
+2026020937,VGK,Vegas Golden Knights,27,42,2027-02-15,Mon,DET,Detroit Red Wings,False,85.8,60.0,70.6,60.0,False,17107.0,96.8,1027275.0
+2026020296,VGK,Vegas Golden Knights,28,42,2026-11-11,Wed,UTA,Utah Mammoth,True,85.6,59.6,70.6,,False,17186.0,97.2,1024660.0
+2026020151,VGK,Vegas Golden Knights,29,42,2026-10-20,Tue,TBL,Tampa Bay Lightning,True,85.3,60.0,70.6,,False,17017.0,96.3,1021430.0
+2026020703,VGK,Vegas Golden Knights,30,42,2027-01-07,Thu,MIN,Minnesota Wild,False,83.9,59.3,70.6,63.0,False,16941.0,95.8,1004446.0
+2026020342,VGK,Vegas Golden Knights,31,42,2026-11-17,Tue,DAL,Dallas Stars,True,83.2,61.4,70.6,,False,16242.0,91.9,996762.0
+2026021103,VGK,Vegas Golden Knights,32,42,2027-03-09,Tue,SJS,San Jose Sharks,False,79.9,56.8,70.6,55.0,False,16860.0,95.4,957167.0
+2026020458,VGK,Vegas Golden Knights,33,42,2026-12-03,Thu,UTA,Utah Mammoth,True,78.4,57.5,70.6,,False,16312.0,92.3,938213.0
+2026020196,VGK,Vegas Golden Knights,34,42,2026-10-27,Tue,OTT,Ottawa Senators,True,75.3,54.1,70.6,,False,16663.0,94.3,901314.0
+2026021159,VGK,Vegas Golden Knights,35,42,2027-03-17,Wed,SEA,Seattle Kraken,False,75.2,53.5,70.6,56.0,False,16838.0,95.3,900731.0
+2026021262,VGK,Vegas Golden Knights,36,42,2027-03-31,Wed,VAN,Vancouver Canucks,False,74.4,52.6,70.6,50.0,False,16921.0,95.7,890566.0
+2026021310,VGK,Vegas Golden Knights,37,42,2027-04-06,Tue,STL,St. Louis Blues,False,70.8,50.5,70.6,48.0,False,16781.0,94.9,847997.0
+2026021116,VGK,Vegas Golden Knights,38,42,2027-03-11,Thu,PHI,Philadelphia Flyers,False,67.9,48.2,70.6,48.0,False,16872.0,95.5,813223.0
+2026021001,VGK,Vegas Golden Knights,39,42,2027-02-24,Wed,FLA,Florida Panthers,False,67.8,48.2,70.6,41.0,False,16840.0,95.3,811943.0
+2026020858,VGK,Vegas Golden Knights,40,42,2027-01-28,Thu,BUF,Buffalo Sabres,False,64.1,45.3,70.6,43.0,False,16952.0,95.9,767740.0
+2026020960,VGK,Vegas Golden Knights,41,42,2027-02-18,Thu,CBJ,Columbus Blue Jackets,False,63.5,45.3,70.6,51.0,False,16796.0,95.0,760508.0
+2026021146,VGK,Vegas Golden Knights,42,42,2027-03-15,Mon,WPG,Winnipeg Jets,False,61.1,43.7,70.6,46.0,False,16734.0,94.7,731144.0
+2026021112,WPG,Winnipeg Jets,1,41,2027-03-11,Thu,TOR,Toronto Maple Leafs,False,192.1,128.0,66.7,128.0,True,14026.0,92.2,1795328.0
+2026020019,WPG,Winnipeg Jets,2,41,2026-10-02,Fri,BOS,Boston Bruins,True,152.7,93.8,66.7,,False,15209.0,100.0,1427016.0
+2026021066,WPG,Winnipeg Jets,3,41,2027-03-05,Fri,WSH,Washington Capitals,False,145.7,95.0,66.7,115.0,False,14336.0,94.3,1362109.0
+2026020624,WPG,Winnipeg Jets,4,41,2026-12-28,Mon,SJS,San Jose Sharks,False,144.7,93.0,66.7,111.0,False,14542.0,95.6,1352242.0
+2026020122,WPG,Winnipeg Jets,5,41,2026-10-17,Sat,CAR,Carolina Hurricanes,True,136.1,88.2,66.7,,False,14415.0,94.8,1271868.0
+2026020369,WPG,Winnipeg Jets,6,41,2026-11-21,Sat,VGK,Vegas Golden Knights,True,130.1,86.2,66.7,,False,14107.0,92.8,1215798.0
+2026021314,WPG,Winnipeg Jets,7,41,2027-04-07,Wed,EDM,Edmonton Oilers,False,124.4,81.2,66.7,94.0,False,14314.0,94.1,1162769.0
+2026020574,WPG,Winnipeg Jets,8,41,2026-12-19,Sat,DAL,Dallas Stars,True,122.8,83.3,66.7,,False,13789.0,90.7,1148083.0
+2026020983,WPG,Winnipeg Jets,9,41,2027-02-21,Sun,PIT,Pittsburgh Penguins,False,121.6,79.4,66.7,82.0,False,14328.0,94.2,1137033.0
+2026020662,WPG,Winnipeg Jets,10,41,2027-01-02,Sat,CGY,Calgary Flames,False,117.8,76.7,66.7,77.0,False,14356.0,94.4,1101097.0
+2026020054,WPG,Winnipeg Jets,11,41,2026-10-07,Wed,COL,Colorado Avalanche,True,107.2,71.6,66.7,,False,14006.0,92.1,1002453.0
+2026021121,WPG,Winnipeg Jets,12,41,2027-03-13,Sat,NSH,Nashville Predators,False,106.2,69.3,66.7,64.0,False,14327.0,94.2,992604.0
+2026020280,WPG,Winnipeg Jets,13,41,2026-11-08,Sun,TBL,Tampa Bay Lightning,True,104.8,68.4,66.7,,False,14307.0,94.1,979133.0
+2026020580,WPG,Winnipeg Jets,14,41,2026-12-20,Sun,DAL,Dallas Stars,True,103.7,73.7,66.7,,False,13163.0,86.5,969764.0
+2026021327,WPG,Winnipeg Jets,15,41,2027-04-09,Fri,VAN,Vancouver Canucks,False,100.9,65.0,66.7,54.0,False,14513.0,95.4,943099.0
+2026020069,WPG,Winnipeg Jets,16,41,2026-10-09,Fri,ANA,Anaheim Ducks,True,100.8,68.8,66.7,,False,13693.0,90.0,942372.0
+2026020099,WPG,Winnipeg Jets,17,41,2026-10-13,Tue,MIN,Minnesota Wild,True,99.8,66.1,66.7,,False,14108.0,92.8,932815.0
+2026020434,WPG,Winnipeg Jets,18,41,2026-11-30,Mon,CHI,Chicago Blackhawks,True,98.9,67.0,66.7,,False,13804.0,90.8,924304.0
+2026020963,WPG,Winnipeg Jets,19,41,2027-02-19,Fri,STL,St. Louis Blues,False,96.7,64.0,66.7,66.0,False,14118.0,92.8,903839.0
+2026020716,WPG,Winnipeg Jets,20,41,2027-01-09,Sat,UTA,Utah Mammoth,False,94.3,61.1,66.7,57.0,False,14439.0,94.9,881583.0
+2026020768,WPG,Winnipeg Jets,21,41,2027-01-16,Sat,ANA,Anaheim Ducks,False,92.8,60.4,66.7,50.0,False,14361.0,94.4,867623.0
+2026020194,WPG,Winnipeg Jets,22,41,2026-10-27,Tue,FLA,Florida Panthers,True,92.7,60.5,66.7,,False,14336.0,94.3,866915.0
+2026020506,WPG,Winnipeg Jets,23,41,2026-12-10,Thu,CHI,Chicago Blackhawks,True,92.2,70.1,66.7,,False,12298.0,80.9,861563.0
+2026021181,WPG,Winnipeg Jets,24,41,2027-03-20,Sat,CBJ,Columbus Blue Jackets,False,91.5,60.2,66.7,57.0,False,14210.0,93.4,855579.0
+2026020291,WPG,Winnipeg Jets,25,41,2026-11-10,Tue,NJD,New Jersey Devils,True,90.8,55.8,66.7,,False,15209.0,100.0,848814.0
+2026021083,WPG,Winnipeg Jets,26,41,2027-03-07,Sun,CGY,Calgary Flames,False,88.8,59.3,66.7,55.0,False,13985.0,92.0,829724.0
+2026020824,WPG,Winnipeg Jets,27,41,2027-01-24,Sun,BUF,Buffalo Sabres,False,87.4,57.7,66.7,55.0,False,14165.0,93.1,817101.0
+2026020259,WPG,Winnipeg Jets,28,41,2026-11-05,Thu,VAN,Vancouver Canucks,True,87.1,61.2,66.7,,False,13312.0,87.5,814516.0
+2026021167,WPG,Winnipeg Jets,29,41,2027-03-18,Thu,SJS,San Jose Sharks,False,86.7,58.3,66.7,61.0,False,13910.0,91.5,810811.0
+2026020805,WPG,Winnipeg Jets,30,41,2027-01-21,Thu,NYR,New York Rangers,False,81.0,54.3,66.7,52.0,False,13924.0,91.5,756728.0
+2026020492,WPG,Winnipeg Jets,31,41,2026-12-08,Tue,PHI,Philadelphia Flyers,True,80.6,59.9,66.7,,False,12593.0,82.8,753709.0
+2026020341,WPG,Winnipeg Jets,32,41,2026-11-17,Tue,OTT,Ottawa Senators,True,77.1,53.4,66.7,,False,13516.0,88.9,721127.0
+2026020354,WPG,Winnipeg Jets,33,41,2026-11-19,Thu,NYI,New York Islanders,True,76.8,54.5,66.7,,False,13161.0,86.5,717896.0
+2026021219,WPG,Winnipeg Jets,34,41,2027-03-25,Thu,COL,Colorado Avalanche,False,76.8,51.5,66.7,45.0,False,13944.0,91.7,717879.0
+2026020382,WPG,Winnipeg Jets,35,41,2026-11-23,Mon,UTA,Utah Mammoth,True,74.9,52.7,66.7,,False,13290.0,87.4,700223.0
+2026020946,WPG,Winnipeg Jets,36,41,2027-02-17,Wed,LAK,Los Angeles Kings,False,74.9,50.4,66.7,57.0,False,13896.0,91.4,699854.0
+2026020790,WPG,Winnipeg Jets,37,41,2027-01-19,Tue,MIN,Minnesota Wild,False,73.0,49.5,66.7,45.0,False,13774.0,90.6,682126.0
+2026021099,WPG,Winnipeg Jets,38,41,2027-03-09,Tue,DET,Detroit Red Wings,False,72.7,49.6,66.7,51.0,False,13713.0,90.2,679894.0
+2026021203,WPG,Winnipeg Jets,39,41,2027-03-23,Tue,STL,St. Louis Blues,False,71.1,49.2,66.7,50.0,False,13506.0,88.8,664407.0
+2026021039,WPG,Winnipeg Jets,40,41,2027-03-01,Mon,SEA,Seattle Kraken,False,66.5,45.2,66.7,43.0,False,13747.0,90.4,621936.0
+2026020699,WPG,Winnipeg Jets,41,41,2027-01-07,Thu,NSH,Nashville Predators,False,63.1,42.9,66.7,41.0,False,13771.0,90.5,590196.0
+2026021293,WSH,Washington Capitals,1,42,2027-04-04,Sun,PIT,Pittsburgh Penguins,False,555.6,594.0,107.9,594.0,True,18094.0,98.6,10747836.0
+2026020748,WSH,Washington Capitals,2,42,2027-01-14,Thu,CAR,Carolina Hurricanes,False,172.4,186.0,107.9,186.0,True,17929.0,97.7,3334794.0
+2026020067,WSH,Washington Capitals,3,42,2026-10-09,Fri,NYR,New York Rangers,True,143.1,153.9,107.9,,False,17992.0,98.1,2768893.0
+2026020053,WSH,Washington Capitals,4,42,2026-10-07,Wed,PIT,Pittsburgh Penguins,True,140.0,147.7,107.9,,False,18347.0,100.0,2709187.0
+2026020121,WSH,Washington Capitals,5,42,2026-10-17,Sat,NJD,New Jersey Devils,True,122.5,140.7,107.9,,False,16834.0,91.8,2368969.0
+2026020406,WSH,Washington Capitals,6,42,2026-11-27,Fri,FLA,Florida Panthers,True,117.0,123.3,107.9,,False,18347.0,100.0,2263053.0
+2026020318,WSH,Washington Capitals,7,42,2026-11-14,Sat,NJD,New Jersey Devils,True,116.5,122.8,107.9,,False,18347.0,100.0,2253783.0
+2026020265,WSH,Washington Capitals,8,42,2026-11-07,Sat,FLA,Florida Panthers,True,112.2,118.4,107.9,,False,18347.0,100.0,2171397.0
+2026020605,WSH,Washington Capitals,9,42,2026-12-26,Sat,CBJ,Columbus Blue Jackets,False,111.2,118.5,107.9,,False,18155.0,99.0,2151399.0
+2026020622,WSH,Washington Capitals,10,42,2026-12-28,Mon,EDM,Edmonton Oilers,False,108.1,115.4,107.9,115.0,False,18115.0,98.7,2091361.0
+2026020228,WSH,Washington Capitals,11,42,2026-11-01,Sun,MIN,Minnesota Wild,True,105.6,117.5,107.9,,False,17393.0,94.8,2043346.0
+2026020173,WSH,Washington Capitals,12,42,2026-10-24,Sat,BUF,Buffalo Sabres,True,105.3,111.0,107.9,,False,18347.0,100.0,2037386.0
+2026020571,WSH,Washington Capitals,13,42,2026-12-19,Sat,STL,St. Louis Blues,True,104.7,110.4,107.9,,False,18347.0,100.0,2025398.0
+2026020765,WSH,Washington Capitals,14,42,2027-01-16,Sat,COL,Colorado Avalanche,False,103.4,110.4,107.9,116.0,False,18120.0,98.8,2000730.0
+2026020106,WSH,Washington Capitals,15,42,2026-10-14,Wed,MTL,Montréal Canadiens,True,103.0,119.2,107.9,,False,16719.0,91.1,1992944.0
+2026021224,WSH,Washington Capitals,16,42,2027-03-26,Fri,BOS,Boston Bruins,False,101.2,108.3,107.9,,False,18078.0,98.5,1958343.0
+2026020199,WSH,Washington Capitals,17,42,2026-10-28,Wed,PHI,Philadelphia Flyers,True,99.9,111.1,107.9,,False,17391.0,94.8,1932321.0
+2026020084,WSH,Washington Capitals,18,42,2026-10-11,Sun,SEA,Seattle Kraken,True,91.1,97.3,107.9,,False,18107.0,98.7,1762115.0
+2026020392,WSH,Washington Capitals,19,42,2026-11-25,Wed,PHI,Philadelphia Flyers,True,89.8,94.7,107.9,,False,18347.0,100.0,1737953.0
+2026021280,WSH,Washington Capitals,20,42,2027-04-03,Sat,CBJ,Columbus Blue Jackets,False,89.1,95.4,107.9,,False,18057.0,98.4,1722720.0
+2026020658,WSH,Washington Capitals,21,42,2027-01-02,Sat,OTT,Ottawa Senators,False,86.5,92.5,107.9,93.0,False,18099.0,98.6,1674133.0
+2026020555,WSH,Washington Capitals,22,42,2026-12-17,Thu,DET,Detroit Red Wings,True,86.3,91.0,107.9,,False,18347.0,100.0,1669323.0
+2026020994,WSH,Washington Capitals,23,42,2027-02-23,Tue,NYR,New York Rangers,False,83.7,90.2,107.9,83.0,False,17935.0,97.8,1618359.0
+2026020961,WSH,Washington Capitals,24,42,2027-02-19,Fri,SJS,San Jose Sharks,False,81.3,87.2,107.9,,False,18035.0,98.3,1572636.0
+2026021254,WSH,Washington Capitals,25,42,2027-03-30,Tue,CHI,Chicago Blackhawks,False,80.7,87.0,107.9,107.0,False,17932.0,97.7,1560764.0
+2026020808,WSH,Washington Capitals,26,42,2027-01-22,Fri,NYI,New York Islanders,False,79.7,85.6,107.9,78.0,False,18017.0,98.2,1542743.0
+2026020351,WSH,Washington Capitals,27,42,2026-11-19,Thu,BUF,Buffalo Sabres,True,76.2,80.4,107.9,,False,18347.0,100.0,1474526.0
+2026021050,WSH,Washington Capitals,28,42,2027-03-03,Wed,CAR,Carolina Hurricanes,False,75.6,81.6,107.9,74.0,False,17926.0,97.7,1462107.0
+2026020981,WSH,Washington Capitals,29,42,2027-02-21,Sun,NSH,Nashville Predators,False,74.7,80.4,107.9,84.0,False,17983.0,98.0,1445323.0
+2026020243,WSH,Washington Capitals,30,42,2026-11-03,Tue,DAL,Dallas Stars,True,74.5,84.9,107.9,,False,16956.0,92.4,1440259.0
+2026020928,WSH,Washington Capitals,31,42,2027-02-14,Sun,UTA,Utah Mammoth,False,69.5,74.5,107.9,,False,18033.0,98.3,1343674.0
+2026020439,WSH,Washington Capitals,32,42,2026-12-01,Tue,VAN,Vancouver Canucks,True,67.3,73.0,107.9,,False,17844.0,97.3,1302823.0
+2026020144,WSH,Washington Capitals,33,42,2026-10-20,Tue,LAK,Los Angeles Kings,True,66.6,79.6,107.9,,False,16182.0,88.2,1288831.0
+2026020676,WSH,Washington Capitals,34,42,2027-01-04,Mon,TOR,Toronto Maple Leafs,False,63.9,68.8,107.9,52.0,False,17965.0,97.9,1236483.0
+2026020789,WSH,Washington Capitals,35,42,2027-01-19,Tue,MTL,Montréal Canadiens,False,61.9,66.9,107.9,49.0,False,17908.0,97.6,1197790.0
+2026021154,WSH,Washington Capitals,36,42,2027-03-17,Wed,NYI,New York Islanders,False,61.2,66.1,107.9,58.0,False,17893.0,97.5,1183267.0
+2026021199,WSH,Washington Capitals,37,42,2027-03-23,Tue,DET,Detroit Red Wings,False,59.8,64.5,107.9,,False,17937.0,97.8,1156074.0
+2026020731,WSH,Washington Capitals,38,42,2027-01-12,Tue,VGK,Vegas Golden Knights,False,57.2,61.7,107.9,62.0,False,17944.0,97.8,1107132.0
+2026021138,WSH,Washington Capitals,39,42,2027-03-15,Mon,TBL,Tampa Bay Lightning,False,55.6,60.1,107.9,53.0,False,17900.0,97.6,1075386.0
+2026020941,WSH,Washington Capitals,40,42,2027-02-16,Tue,ANA,Anaheim Ducks,False,51.9,56.2,107.9,,False,17852.0,97.3,1003605.0
+2026021096,WSH,Washington Capitals,41,42,2027-03-09,Tue,CGY,Calgary Flames,False,49.3,53.4,107.9,52.0,False,17854.0,97.3,953945.0
+2026020884,WSH,Washington Capitals,42,42,2027-02-02,Tue,WPG,Winnipeg Jets,False,44.7,48.4,107.9,42.0,False,17884.0,97.5,865002.0
