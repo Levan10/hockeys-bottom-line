@@ -6,7 +6,7 @@ Created by Evan Lerman.
 
 A team's 10 best home games are 24% of its schedule but about 34% of its gate value. Six teams report a full building every night, yet their cheapest resale ticket costs 1.4 to 2.9 times as much at a high-demand game as at a low-demand one.
 
-[Website preview](https://claude.ai/artifact/NSgBheuXMQ1Mee3S2SJNWN) · [Dashboard](https://claude.ai/artifact/NX3enRKVxqqToutnoMsCaw) · [Executive summary](https://claude.ai/artifact/Q1VU6Ns6ovU4SxgvxrTPGH) · [Plain-English guide](https://claude.ai/artifact/F1ZC1Gnhr78kSs5Mj8QX86) (all private for now)
+**[See the website](https://hockeys-bottom-line.jumping-zaika.workers.dev)** for the executive summary, every team's best and worst games, and the findings.
 
 ```
 src/        data collection, models, ranking and exports (Python)
