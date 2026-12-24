@@ -84,4 +84,6 @@ python src/export_dashboard.py
 python src/export_site.py            # writes site/data.js for the website
 ```
 To view the website locally: `python -m http.server -d site 8000`.
+Cloudflare publishes the `site/` folder on every push to `main` (settings in `wrangler.jsonc`).
+
 The collected data is committed, so everything from `build_dataset.py` on runs without downloading anything.
