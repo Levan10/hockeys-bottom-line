@@ -6,6 +6,10 @@
 <title>Hockey's Bottom Line</title>
 <meta name="claude:search" content="A sports business analytics case study that ranks every NHL home game by ticket demand. Readers pick a team to see its best and worst games, try a pricing what-if, and read the findings, model tests, data sources and limits. White page with rink red and blue and a large heat map.">
 <meta name="description" content="How data can improve the business of hockey: which NHL home games are worth the most, and what teams should do about it. A sports business analytics case study by Evan Lerman.">
+<meta property="og:title" content="Hockey's Bottom Line">
+<meta property="og:description" content="Not every sellout is worth the same. Which NHL home games are worth the most, and what should teams do about it?">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314181d'/%3E%3Crect x='6' y='19' width='5' height='7' fill='%231d5c9f'/%3E%3Crect x='13.5' y='13' width='5' height='13' fill='%23e9edf0'/%3E%3Crect x='21' y='6' width='5' height='20' fill='%23c8102e'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -64,6 +68,9 @@ tr.on td{font-weight:600}
 .what{background:var(--ink);color:#fff;border-radius:8px;padding:clamp(20px,3vw,34px);margin-top:36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:center}
 .what .fig{color:#fff}.what p{color:#ced5dc}
 .what label{margin-top:14px}
+dl.sum{margin:44px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}
+.sum dt{font:700 23px/1.15 "Barlow Condensed","Arial Narrow",Arial,sans-serif}
+.sum dd{margin:6px 0 0}
 ol.rec{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}
 ol.rec li{border-top:3px solid var(--red);padding-top:14px}
 ol.rec p{margin-top:8px}
@@ -73,12 +80,12 @@ summary{cursor:pointer;font-weight:600;padding:14px 0;min-height:44px}
 pre{margin:0;overflow-x:auto;background:var(--ink);color:#e8edf1;padding:18px;border-radius:8px;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace}
 footer{background:var(--ink);color:#fff;padding-block:40px}
 footer p{color:#ced5dc;margin-top:8px}
-@media(max-width:820px){.top,.two,.what{grid-template-columns:minmax(0,1fr)}ol.rec{grid-template-columns:minmax(0,1fr)}nav .w{gap:18px}}
+@media(max-width:820px){.top,.two,.what{grid-template-columns:minmax(0,1fr)}ol.rec,dl.sum{grid-template-columns:minmax(0,1fr)}nav .w{gap:18px}}
 @media(max-width:600px){body{font-size:16px}.figs{grid-template-columns:minmax(0,1fr)}.figs div,.figs div+div{padding:16px 0;border-left:0;border-bottom:1px solid var(--line)}table{font-size:15px}select{width:100%}}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><div class="w"><a class="b" href="#top">Hockey's Bottom Line</a><a href="#teams">Teams</a><a href="#findings">Findings</a><a href="#actions">Actions</a><a href="#model">Model</a><a href="#data">Data</a></div></nav>
+<nav aria-label="Main"><div class="w"><a class="b" href="#top">Hockey's Bottom Line</a><a href="#summary">Summary</a><a href="#teams">Teams</a><a href="#findings">Findings</a><a href="#actions">Actions</a><a href="#model">Model</a><a href="#data">Data</a></div></nav>
 
 <main>
 <div class="w top" id="top">
@@ -95,15 +102,23 @@ footer p{color:#ced5dc;margin-top:8px}
   <p class="sm mute" style="margin-top:10px">Each square is one home game, colored against that team's own average. Select a row to open the team.</p>
 </div>
 
-<section>
+<section id="summary">
   <div class="w">
-    <h2>A third of the value sits in a quarter of the games</h2>
-    <p class="lead">Teams that set prices by attendance miss this. Six teams report a full building every night, yet their cheapest resale seat costs 1.4 to 2.9 times as much at a high-demand game as at a low one.</p>
+    <h2>Executive summary</h2>
+    <p class="lead">A third of a team's gate value sits in a quarter of its home games. Attendance hides this, but resale ticket prices show it.</p>
     <div class="figs">
       <div><span class="fig" id="f-share"></span>of a team's gate value comes from its 10 best home games, which are 24% of the schedule</div>
       <div><span class="fig" id="f-sat"></span>higher price on a Saturday than Monday to Thursday, for the same matchup</div>
       <div><span class="fig" id="f-mtl"></span>higher price when Montréal visits, the strongest draw in the league</div>
     </div>
+    <dl class="sum">
+      <div><dt>Problem</dt><dd>Teams need to know which home games are worth the most, but revenue by game isn't public. Six teams report a full building every night, so attendance can't tell them.</dd></div>
+      <div><dt>Approach</dt><dd>I estimated the cheapest resale ticket and the expected crowd for every 2026-27 home game. Multiplied together, they give each game's gate value.</dd></div>
+      <div><dt>Finding</dt><dd>The day and the visitor drive much of the difference. Even at the six full buildings, the cheapest seat costs 1.4 to 2.9 times as much at a high-demand game as at a low one.</dd></div>
+      <div><dt>Recommendation</dt><dd>Set price tiers from resale demand, not attendance. Raise prices on the top 10 games, and bundle the bottom 10 instead of discounting them.</dd></div>
+      <div><dt>Potential</dt><dd>About $0.5 million a season for the median team, if it can reprice 25% of seats and capture half of the price gap. Most teams already vary prices, so the real gain is smaller.</dd></div>
+      <div><dt>Confidence</dt><dd>On games the model hadn't seen, the typical price error was 17%. It measures demand, not booked revenue, and prices come from a single day.</dd></div>
+    </dl>
   </div>
 </section>
 
